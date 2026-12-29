@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Boucherie du Plan des 4 Seigneurs, boucherie-charcuterie à Montpellier</title>
+<meta name="description" content="Maquette de démonstration pour la Boucherie du Plan des 4 Seigneurs, 1003 avenue Abbé Paul Parguel à Montpellier.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Rokkitt:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--nuit:#1f2d47;--rouge:#b0213a;--email:#fbfcfd;--acier:#dbe3ec;--papier:#f2d9d5;--texte:#1c2433}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 "Libre Franklin",system-ui,sans-serif;color:var(--texte);background:var(--email);padding-bottom:76px}
+h1,h2,h3{font-family:Rokkitt,Georgia,serif;font-weight:800;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(2.1rem,8vw,3.3rem);margin-bottom:.5em;color:var(--nuit)}
+h3{font-size:1.5rem;color:var(--nuit)}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--rouge);outline-offset:3px}
+.w{width:min(1100px,100% - 40px);margin-inline:auto}
+section{padding:60px 0;overflow:hidden;position:relative}
+.demo{background:var(--nuit);color:#fff;text-align:center;font-size:.86rem;font-weight:600;padding:9px 16px;line-height:1.35}
+/* facade */
+.store{height:46px;background:repeating-linear-gradient(90deg,var(--rouge) 0 34px,#fff 34px 68px);-webkit-mask:radial-gradient(17px at 17px 29px,#000 98%,#0000) 0 0/34px 100%,linear-gradient(#000 0 0) 0 0/100% 29px no-repeat;mask:radial-gradient(17px at 17px 29px,#000 98%,#0000) 0 0/34px 100%,linear-gradient(#000 0 0) 0 0/100% 29px no-repeat;border-top:0}
+header{overflow:hidden;position:relative}
+.facade{display:grid}
+.pil{background:var(--nuit);color:#fff;text-align:center;font-weight:600;list-style:none;padding:16px 20px;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;font-size:.98rem}
+.pil.b{display:none}
+.vit{padding:26px 20px 44px;display:grid;gap:22px;justify-items:center;text-align:center}
+.blason{width:128px}
+.vit h1{color:var(--rouge);font-size:clamp(4rem,19vw,8.6rem);letter-spacing:-.02em;line-height:.8}
+.vit h1 span{display:block;color:var(--nuit);font-size:.335em;letter-spacing:.005em;line-height:1.1;margin-top:.45em}
+.acc{font-size:1.15rem;max-width:34ch}
+.note b{font:800 1.9rem/1 Rokkitt,serif;color:var(--rouge);margin-right:8px}
+.note{font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.b0{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:700;text-decoration:none;border:2px solid var(--rouge);background:var(--rouge);color:#fff}
+.b1{background:none;color:var(--nuit);border-color:var(--nuit)}
+.b0:hover{filter:brightness(1.1)}
+/* statut */
+.stat{padding:24px 0;background:var(--papier)}
+.stat .w{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between;align-items:center}
+.stat strong{font:800 1.7rem/1.1 Rokkitt,serif;color:var(--nuit)}
+.stat strong i{display:inline-block;width:14px;height:14px;background:var(--rouge);margin-right:12px;transform:rotate(45deg)}
+.stat.on strong i{background:#23814b}
+/* quartiers */
+.etal{background:var(--nuit);color:#fff}
+.etal h2,.etal h3{color:#fff}
+.quart{display:grid;grid-template-columns:1fr 1fr;border:3px solid #fff;margin:26px 0;border-radius:4px 4px 70px 70px;overflow:hidden}
+.quart button{font:800 1.25rem/1.1 Rokkitt,serif;color:#fff;background:none;border:0;min-height:108px;padding:14px 8px;cursor:pointer;display:grid;justify-items:center;align-content:center;gap:8px}
+.quart button:nth-child(odd){border-right:3px solid #fff}.quart button:nth-child(-n+2){border-bottom:3px solid #fff}
+.quart svg{width:44px;height:36px}
+.quart [aria-selected=true]{background:var(--rouge)}
+.quart button:focus-visible{outline-color:#fff;outline-offset:-7px}
+.li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #52617e}
+.li small{display:block;color:#c4cede}
+.li span{white-space:nowrap;font-weight:700}
+.aide{margin-top:16px;font-size:.95rem;opacity:.85}
+/* guide */
+.guide{background:var(--acier)}
+.q{display:grid;gap:10px;margin-bottom:20px}
+.q button{font:600 1.03rem "Libre Franklin",sans-serif;text-align:left;min-height:54px;padding:10px 18px;background:#fff;color:var(--nuit);border:2px solid #fff;cursor:pointer}
+.q [aria-selected=true]{border-color:var(--rouge);color:var(--rouge)}
+.rep{background:#fff;padding:26px 22px;border-left:8px solid var(--rouge)}
+.rep h3{margin-bottom:8px}
+.deux{display:grid;gap:36px}
+.ph{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.ph div{min-height:140px;background:var(--acier);outline:2px dashed #7185a1;outline-offset:-9px;display:grid;place-content:center;text-align:center;font-weight:600;font-size:.93rem;padding:16px;color:var(--nuit)}
+.ph div:nth-child(1){grid-row:span 2}
+.avis{background:var(--papier)}
+.avis blockquote+blockquote{margin-top:28px}
+.avis p.t{font:800 1.65rem/1.15 Rokkitt,serif;color:var(--nuit)}
+.avis cite{font-style:normal;font-size:.93rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td{padding:11px 10px;border-bottom:1px solid #c3cddb;vertical-align:top}td:last-child{text-align:right}
+tr.auj td{background:var(--nuit);color:#fff;font-weight:700}
+.infos{list-style:none;padding:0;margin-bottom:22px}.infos li{padding:12px 0;border-bottom:1px solid #c3cddb}
+footer{background:var(--nuit);color:#dbe3ec;padding:34px 0;font-size:.95rem}
+.fix{position:fixed;inset:auto 0 0;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 14px #1c243333;z-index:9}.fix a{flex:1}
+@media(min-width:840px){
+ body{padding-bottom:0}.fix{display:none}section{padding:84px 0}
+ .facade{grid-template-columns:200px 1fr 200px}
+ .pil,.pil.b{display:flex;flex-direction:column;flex-wrap:nowrap;justify-content:space-evenly;align-items:center;padding:30px 20px;font-size:1.12rem;line-height:1.3}
+ .pil li+li::before{content:"";display:block;width:9px;height:9px;background:var(--rouge);transform:rotate(45deg);margin:0 auto 34px}
+ .vit{padding:36px 40px 60px}.blason{width:150px}
+ .etal .w{display:grid;grid-template-columns:400px 1fr;gap:0 72px}.etal h2,.etal .int{grid-column:1/-1}
+ .quart button{min-height:160px;font-size:1.5rem}.quart{align-self:start;border-radius:4px 4px 130px 130px}.quart svg{width:62px;height:50px}
+ .deux{grid-template-columns:1fr 1fr;gap:64px}
+ .guide .g{display:grid;grid-template-columns:340px 1fr;gap:28px}.q{margin:0;align-content:start}.rep{height:100%;padding:36px}
+ .avis .g{display:grid;grid-template-columns:repeat(3,1fr);gap:44px}.avis blockquote+blockquote{margin:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="boeuf" viewBox="0 0 60 48"><path fill="currentColor" d="M4 6c2 7 7 10 13 10h26c6 0 11-3 13-10 5 9 1 17-8 19l-3 1-4 16c-1 4-6 6-11 6s-10-2-11-6l-4-16-3-1C3 23-1 15 4 6z"/></symbol>
+<symbol id="porc" viewBox="0 0 60 48"><path fill="currentColor" d="M8 20c-5 1-6-3-4-6 1 3 3 3 5 2 5-8 14-10 23-9 5-3 9-4 12-3l-1 6c4 2 6 5 7 8l6 2v8l-7 2c-2 3-4 5-7 6v10h-7v-8H22v8h-7V34c-5-3-8-8-7-14z"/></symbol>
+<symbol id="toque" viewBox="0 0 60 48"><path fill="currentColor" d="M5 26h50c0 9-5 16-13 18v3H18v-3C10 42 5 35 5 26zM18 21c-4-5 4-8 0-14 7 4 1 9 5 14zM29 21c-4-5 4-9 0-16 8 5 1 11 5 16zM40 21c-4-5 4-8 0-14 7 4 1 9 5 14z"/></symbol>
+<symbol id="poule" viewBox="0 0 60 48"><path fill="currentColor" d="M44 3c4 0 6 3 6 6l6 3-6 2c1 14-6 24-17 26v5h5v3H27v-8C13 40 4 29 4 12c6 8 14 10 21 9 9-1 11-7 12-12 1-4 4-6 7-6z"/></symbol></defs></svg>
+<p class="demo">Maquette de démonstration — proposition de site, non officielle</p>
+<header>
+ <div class="store" aria-hidden="true"></div>
+ <div class="facade" style="margin-top:-17px">
+ <ul class="pil" style="padding-top:34px"><li>Volailles fermières</li><li>Viandes 100 % françaises</li><li>Traiteur</li></ul>
+ <div class="vit">
+  <svg class="blason" viewBox="0 0 150 174" aria-hidden="true"><path d="M5 5h140v84c0 44-34 68-70 80C39 157 5 133 5 89z" fill="#1f2d47"/><path d="M75 5h70v82H75z" fill="#b0213a"/><path d="M5 87h70v82C39 157 5 133 5 89z" fill="#b0213a"/><path d="M5 5h140v84c0 44-34 68-70 80C39 157 5 133 5 89zM75 5v164M5 87h140" fill="none" stroke="#1f2d47" stroke-width="5"/><g color="#fff"><use href="#boeuf" x="17" y="26" width="46" height="40"/><use href="#porc" x="87" y="26" width="46" height="40"/><use href="#toque" x="22" y="99" width="44" height="38"/><use href="#poule" x="85" y="99" width="42" height="38"/></g></svg>
+  <h1>Boucherie<span>du Plan des 4 Seigneurs</span></h1>
+  <p class="acc">Boucherie, charcuterie artisanale et traiteur au nord de Montpellier. Ouvert aussi le dimanche matin.</p>
+  <p class="note"><b>4,8/5</b>59 avis Google</p>
+  <p>« Produits d'exception, très frais qui ont du goût. »</p>
+  <div class="btns"><a class="b0" href="tel:+33499656851">Appeler</a><a class="b0 b1" href="https://www.google.com/maps/dir/?api=1&amp;destination=Boucherie+du+plan+des+4+Seigneurs+1003+Avenue+Abb%C3%A9+Paul+Parguel+34090+Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+ </div>
+ <ul class="pil b" style="padding-top:34px"><li>Jambon cuit maison</li><li>Charcuterie artisanale</li><li>Plats cuisinés</li></ul>
+ </div>
+</header>
+<section class="stat" id="stat" aria-live="polite"><div class="w"><strong><i></i><span id="s1">Aujourd'hui</span></strong><p id="s2">Du mardi au dimanche, dès 8h</p></div></section>
+
+<section class="etal"><div class="w"><h2>Quatre quartiers, un seul étal</h2><p class="int">Touchez un quartier du blason pour voir ce qu'il contient.</p>
+ <div class="quart" role="tablist" aria-label="Rayons"><button role="tab" id="t0" aria-controls="p0" aria-selected="true"><svg aria-hidden="true"><use href="#boeuf"/></svg>Viandes</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#porc"/></svg>Charcuterie</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#toque"/></svg>Traiteur</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#poule"/></svg>Volailles</button></div>
+ <div>
+ <div role="tabpanel" id="p0" aria-labelledby="t0"><h3>Viandes</h3><div class="li"><p>Bœuf charolais</p><span>— €</span></div><div class="li"><p>Tresses de bœuf<small>Citées dans les avis</small></p><span>— €</span></div><div class="li"><p>Viande hachée</p><span>— €</span></div><div class="li"><p>Brochettes</p><span>— €</span></div><div class="li"><p>Boulettes kefta</p><span>— €</span></div><div class="li"><p>Triperie</p><span>— €</span></div></div>
+ <div role="tabpanel" id="p1" aria-labelledby="t1" hidden><h3>Charcuterie</h3><div class="li"><p>Jambon cuit maison</p><span>— €</span></div><div class="li"><p>Saucisse fraîche</p><span>— €</span></div><div class="li"><p>Chipolatas</p><span>— €</span></div><div class="li"><p>Merguez</p><span>— €</span></div><div class="li"><p>Chorizo à griller maison</p><span>— €</span></div></div>
+ <div role="tabpanel" id="p2" aria-labelledby="t2" hidden><h3>Traiteur</h3><div class="li"><p>Plats cuisinés<small>Ils varient en semaine</small></p><span>— €</span></div><div class="li"><p>Sandwichs</p><span>— €</span></div><div class="li"><p>Foie gras maison<small>Selon la saison (à confirmer)</small></p><span>— €</span></div><div class="li"><p>Réceptions privées ou professionnelles</p><span>Sur demande</span></div></div>
+ <div role="tabpanel" id="p3" aria-labelledby="t3" hidden><h3>Volailles</h3><div class="li"><p>Volailles fermières</p><span>— €</span></div><div class="li"><p>Poulets rôtis<small>Jours de cuisson (à compléter)</small></p><span>— €</span></div></div>
+ <p class="aide">Prix au kilo ou à la pièce (à compléter).</p></div>
+</div></section>
+
+<section><div class="w deux"><div><h2>Des viandes choisies, un boucher qui conseille</h2><p>Bœuf, volailles, saucisses préparées dans l'atelier : ici, les viandes viennent surtout de Lozère et d'Aveyron. Dites ce que vous voulez cuisiner et pour combien de personnes, la boucherie vous oriente vers le bon morceau.</p><p class="aide">Texte d'exemple, à remplacer par vos mots. L'histoire de la boucherie (à compléter).</p></div>
+ <div class="ph"><div>Votre photo ici<br>la vitrine</div><div>Votre photo ici<br>l'étal</div><div>Votre photo ici<br>les plats du jour</div></div></div></section>
+
+<section class="guide"><div class="w"><h2>Vous cuisinez quoi ?</h2><div class="g">
+ <div class="q" role="tablist" aria-label="Choisir une occasion"><button role="tab" id="u0" aria-controls="r0" aria-selected="true">Une grillade entre amis</button><button role="tab" id="u1" aria-controls="r1" aria-selected="false" tabindex="-1">Le repas du dimanche</button><button role="tab" id="u2" aria-controls="r2" aria-selected="false" tabindex="-1">Un midi sans cuisiner</button><button role="tab" id="u3" aria-controls="r3" aria-selected="false" tabindex="-1">Une réception</button></div>
+ <div><div class="rep" role="tabpanel" id="r0" aria-labelledby="u0"><h3>Brochettes, merguez, chorizo à griller</h3><p>Ajoutez quelques chipolatas ou des tresses de bœuf. Appelez avant de passer si vous êtes nombreux.</p></div>
+ <div class="rep" role="tabpanel" id="r1" aria-labelledby="u1" hidden><h3>Un poulet rôti ou une volaille fermière</h3><p>La boutique est ouverte le dimanche de 8h à 12h30. Un coup de fil avant permet de vérifier ce qu'il reste.</p></div>
+ <div class="rep" role="tabpanel" id="r2" aria-labelledby="u2" hidden><h3>Le plat cuisiné du jour ou un sandwich</h3><p>Les plats changent en semaine. Plats du jour (à compléter).</p></div>
+ <div class="rep" role="tabpanel" id="r3" aria-labelledby="u3" hidden><h3>Le service traiteur</h3><p>Pour un événement privé ou professionnel, appelez avec la date et le nombre d'invités. Délai de commande (à compléter).</p></div></div>
+</div></div></section>
+
+<section class="avis"><div class="w"><h2>La parole aux clients</h2><div class="g"><blockquote><p class="t">« Le boucher est à l'écoute de la clientèle. »</p><cite>Avis Google, juillet 2025</cite></blockquote><blockquote><p class="t">« Mention spéciale pour les tresses de bœuf, un régal. »</p><cite>Avis Google</cite></blockquote><blockquote><p class="t">« Très bons produits de qualité, bon rapport qualité/prix. »</p><cite>Avis Google, avril 2022</cite></blockquote></div></div></section>
+
+<section><div class="w deux"><div><h2>Horaires</h2><table id="h"><tbody><tr data-d="1"><td>Lundi</td><td>Fermé</td></tr><tr data-d="2"><td>Mardi</td><td>8h à 12h30<br>16h à 19h30</td></tr><tr data-d="3"><td>Mercredi</td><td>8h à 12h30<br>16h à 19h30</td></tr><tr data-d="4"><td>Jeudi</td><td>8h à 12h30<br>16h à 19h30</td></tr><tr data-d="5"><td>Vendredi</td><td>8h à 12h30<br>16h à 19h30</td></tr><tr data-d="6"><td>Samedi</td><td>8h à 12h30<br>16h à 19h30</td></tr><tr data-d="0"><td>Dimanche</td><td>8h à 12h30</td></tr></tbody></table><p class="aide">Horaires habituels, hors jours fériés et congés.</p></div>
+ <div><h2>Venir à la boucherie</h2><ul class="infos"><li><b>1003 avenue Abbé Paul Parguel, 34090 Montpellier</b><br>Au Plan des 4 Seigneurs</li><li><b>En voiture</b><br>Un parking facilite l'accès</li><li><b>Accessibilité</b><br>Entrée accessible en fauteuil</li><li><b>Téléphone</b><br><a href="tel:+33499656851">04 99 65 68 51</a></li></ul><a class="b0" href="https://www.google.com/maps/search/?api=1&amp;query=Boucherie+du+plan+des+4+Seigneurs+1003+Avenue+Abb%C3%A9+Paul+Parguel+34090+Montpellier" target="_blank" rel="noopener">Voir sur Google Maps</a></div></div></section>
+<footer><div class="w"><p>Boucherie du Plan des 4 Seigneurs, 1003 avenue Abbé Paul Parguel, 34090 Montpellier</p><p>Maquette de démonstration réalisée par Célian Khadri. Mentions légales (à compléter).</p></div></footer>
+<nav class="fix" aria-label="Contact rapide"><a class="b0" href="tel:+33499656851">Appeler</a><a class="b0 b1" href="https://www.google.com/maps/dir/?api=1&amp;destination=Boucherie+du+plan+des+4+Seigneurs+1003+Avenue+Abb%C3%A9+Paul+Parguel+34090+Montpellier" target="_blank" rel="noopener">Itinéraire</a></nav>
+<script>
+const S=[[480,750],[960,1170]],H={0:[[480,750]],1:[],2:S,3:S,4:S,5:S,6:S};
+const J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],f=m=>Math.floor(m/60)+'h'+(m%60?String(m%60).padStart(2,'0'):'');
+function maj(){const o={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(p=>o[p.type]=p.value);
+const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),m=o.hour*60+ +o.minute,c=H[d].find(x=>m>=x[0]&&m<x[1]),n=H[d].find(x=>m<x[0]);let t,s;
+if(c){t="Aujourd'hui : ouvert";s="Jusqu'à "+f(c[1])}else{t="Aujourd'hui : fermé"+(H[d].length?' en ce moment':'');if(n)s='Ouvre à '+f(n[0]);else{let k=1;while(!H[(d+k)%7].length)k++;s='Prochaine ouverture : '+(k==1?'demain':J[(d+k)%7])+' à '+f(H[(d+k)%7][0][0])}}
+s1.textContent=t;s2.textContent=s;stat.classList.toggle('on',!!c);document.querySelectorAll('#h tr').forEach(r=>r.classList.toggle('auj',r.dataset.d==d))}
+const s1=document.getElementById('s1'),s2=document.getElementById('s2'),stat=document.getElementById('stat');maj();setInterval(maj,60000);
+document.querySelectorAll('[role=tablist]').forEach(l=>{const b=[...l.querySelectorAll('[role=tab]')],go=i=>b.forEach((x,k)=>{const a=k==i;x.setAttribute('aria-selected',a);x.tabIndex=a?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!a});
+b.forEach((x,i)=>{x.onclick=()=>go(i);x.onkeydown=e=>{const v=e.key=='ArrowRight'?1:e.key=='ArrowLeft'?-1:0;if(v){const n=(i+v+b.length)%b.length;go(n);b[n].focus()}}})});
+
+</script>
+</body></html>
