@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Le Relais du Soleil, restaurant à Saint-Jean-de-Védas (maquette)</title>
+<meta name="description" content="Maquette de démonstration pour Le Relais du Soleil, restaurant route de Sète à Saint-Jean-de-Védas : carte, horaires, accès.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Overpass:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--soleil:#F6B91A;--orange:#D9560F;--tomette:#9C3B20;--ardoise:#22302F;--creme:#FCF5E6;--texte:#2A2320}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--texte);font:400 1.05rem/1.6 Overpass,Arial,sans-serif;padding-bottom:72px}
+h1,h2,h3{font-weight:900;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.75rem,5vw,2.6rem);margin-bottom:.6rem}
+p{margin:0 0 1rem}
+a{color:var(--tomette)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.demo{background:var(--texte);color:#fff;text-align:center;font-size:.85rem;font-weight:600;padding:9px 16px;line-height:1.35}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:8px;font-weight:800;text-decoration:none;line-height:1.2}
+.b1{background:var(--ardoise);color:#fff}.b2{background:#fff;color:var(--ardoise);border:2px solid var(--ardoise)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* accueil : le soleil au bout de la route */
+.hero{position:relative;overflow:hidden;background:var(--soleil)}
+.hero .wrap{position:relative;z-index:2;padding-top:40px;padding-bottom:230px}
+.hero h1{font-size:clamp(2.9rem,12vw,6.2rem);letter-spacing:-.03em;color:var(--ardoise);max-width:8ch}
+.lead{font-size:1.2rem;font-weight:600;max-width:30ch;margin:18px 0 22px}
+.lieu{display:inline-block;background:#fff;border:2px solid var(--ardoise);border-radius:6px;padding:5px 12px 3px;font-weight:800;font-size:.92rem;margin-bottom:18px}
+.note{margin:22px 0 0;font-weight:600;max-width:36ch}
+.note b{font-weight:900;font-size:1.35rem}
+.scene{position:absolute;left:0;right:0;bottom:0;width:100%;height:215px;z-index:1;display:block}
+
+/* borne kilométrique */
+.bornebar{background:var(--ardoise);color:#fff}
+.bornebar .wrap{display:grid;gap:26px;padding-top:34px;padding-bottom:34px;align-items:center}
+.borne{width:210px;margin:0 auto;border-radius:105px 105px 6px 6px;overflow:hidden;background:#fff;color:var(--ardoise);text-align:center}
+.borne div:first-child{background:var(--soleil);padding:34px 10px 8px;font-weight:900;font-size:1.25rem}
+.borne div:last-child{padding:14px 12px 18px;font-weight:800;line-height:1.3}
+.etat{font-size:clamp(1.4rem,4.6vw,2rem);font-weight:900;line-height:1.2;margin-bottom:8px}
+.etat .p{display:inline-block;width:.62em;height:.62em;border-radius:50%;margin-right:.35em;background:#F08A6B}
+.etat.on .p{background:#8FD694}
+.bornebar p:last-child{margin:0;opacity:.9}
+
+section{padding:64px 0}
+.duo{display:grid;gap:32px}
+.ph{border:2px dashed var(--tomette);border-radius:10px;min-height:220px;display:grid;place-items:center;text-align:center;padding:20px;font-weight:600;color:var(--tomette);background:#fff}
+.ex{font-size:.88rem;color:#6A5B50}
+
+/* ardoise */
+.ardoise{background:var(--tomette);color:#fff}
+.ardoise .ex{color:#FBE4D4}
+.onglets{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+.onglets button{font:800 1rem Overpass,Arial,sans-serif;min-height:46px;padding:10px 18px 8px;border:0;border-radius:8px 8px 0 0;background:#7D2C16;color:#fff;cursor:pointer}
+.onglets button[aria-selected=true]{background:var(--ardoise);color:var(--soleil)}
+.tableau{background:var(--ardoise);border-radius:0 10px 10px 10px;padding:26px 22px 20px;font-family:Kalam,cursive;font-size:1.22rem;line-height:1.45}
+.tableau ul{list-style:none;margin:0;padding:0;display:grid;gap:0 44px}
+.tableau li{display:flex;justify-content:space-between;gap:16px;padding:10px 0 8px;border-bottom:1px solid #4A5C5A}
+.tableau li span:last-child{white-space:nowrap;color:var(--soleil)}
+
+/* guide */
+.envies{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.envies button{font:800 1rem Overpass,Arial,sans-serif;min-height:48px;padding:12px 20px 10px;border-radius:999px;border:2px solid var(--ardoise);background:transparent;color:var(--ardoise);cursor:pointer}
+.envies button[aria-pressed=true]{background:var(--soleil)}
+.reponse{background:#fff;border-radius:10px;padding:24px;min-height:150px}
+.reponse h3{font-size:1.35rem;margin-bottom:8px;color:var(--tomette)}
+.reponse p{margin:0}
+
+.avis{background:var(--soleil)}
+.avis .grille{display:grid;gap:26px}
+blockquote{margin:0;font-size:1.3rem;font-weight:800;line-height:1.32}
+blockquote footer{font-size:.92rem;font-weight:600;margin-top:8px}
+
+table{width:100%;border-collapse:collapse;font-size:1.08rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:12px 10px 9px;border-bottom:1px solid #E3D3B6}
+td{text-align:right;font-weight:600}
+tr.auj{background:var(--soleil)}tr.auj th,tr.auj td{font-weight:900}
+.pratique{list-style:none;margin:0 0 22px;padding:0}
+.pratique li{padding:10px 0 8px;border-bottom:1px solid #E3D3B6}
+footer.pied{background:var(--ardoise);color:#fff;padding:36px 0;font-size:.95rem}
+footer.pied a{color:var(--soleil)}
+.barre{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr;background:#fff;box-shadow:0 -2px 12px #0003;padding:9px 12px calc(9px + env(safe-area-inset-bottom));gap:10px}
+.barre .btn{padding:10px}
+@media(max-width:420px){.onglets{gap:6px}.onglets button{padding:10px 11px 8px;font-size:.95rem}}
+@media(min-width:760px){
+ body{padding-bottom:0}.barre{display:none}
+ .hero .wrap{padding-top:64px;padding-bottom:250px}.scene{height:250px}
+ .bornebar .wrap{grid-template-columns:210px 1fr;gap:48px}
+ .duo{grid-template-columns:1fr 1fr;gap:56px}
+ .tableau{padding:34px 38px 30px}.tableau ul{grid-template-columns:1fr 1fr}
+ .avis .grille{grid-template-columns:repeat(3,1fr);gap:40px}
+ section{padding:88px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration — proposition de site, non officielle</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="lieu">Route de Sète, Saint-Jean-de-Védas</span>
+    <h1>Le Relais du Soleil</h1>
+    <p class="lead">Un vrai restaurant de route, où le tartare se prépare devant vous.</p>
+    <div class="actions">
+      <a class="btn b1" href="tel:+33467508653">Appeler le 04 67 50 86 53</a>
+      <a class="btn b2" href="https://www.google.com/maps/dir/?api=1&amp;destination=Le+Relais+du+Soleil+2396+Route+de+S%C3%A8te+34430+Saint-Jean-de-V%C3%A9das" target="_blank" rel="noopener">Itinéraire</a>
+    </div>
+    <p class="note"><b>4,2 / 5</b> sur Google, 1 094 avis<br>« On y mange très bien. »</p>
+  </div>
+  <svg class="scene" viewBox="0 0 1200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="600" cy="170" r="128" fill="#D9560F"/>
+    <path d="M0 170H1200V250H0Z" fill="#9C3B20"/>
+    <path d="M588 170h24L760 250H440Z" fill="#22302F"/>
+    <path d="M598.5 176h3l1 9h-5zM597 194h6l1.500 15h-9zM595 220h10l3 30h-16z" fill="#FCF5E6"/>
+  </svg>
+</header>
+
+<div class="bornebar">
+  <div class="wrap">
+    <div class="borne" aria-hidden="true"><div>M 612</div><div>Route de Sète<br>n° 2396</div></div>
+    <div>
+      <p class="etat" id="etat"><span class="p"></span><span id="etat-t">Aujourd'hui : voir les horaires</span></p>
+      <p id="etat-d">Un doute avant de prendre la route ? Un appel suffit.</p>
+    </div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap duo">
+    <div>
+      <h2>Une halte simple et copieuse</h2>
+      <p>À la sortie de Saint-Jean-de-Védas, sur la route de Sète, Le Relais du Soleil accueille les routiers, les équipes de chantier, les voisins et les vacanciers de passage.</p>
+      <p>On se sert au buffet d'entrées, on choisit son plat à l'ardoise, et on finit au buffet de desserts. La spécialité de la maison reste le tartare de bœuf, assaisonné sous vos yeux.</p>
+      <p>Quand le temps s'y prête, les chaises jaunes et orange de la terrasse sont de sortie.</p>
+      <p class="ex">Texte d'exemple, à remplacer par l'histoire de la maison (à compléter).</p>
+    </div>
+    <div class="ph">Votre photo ici<br>la terrasse et la façade</div>
+  </div>
+</section>
+
+<section class="ardoise" id="carte">
+  <div class="wrap">
+    <h2>À l'ardoise</h2>
+    <p class="ex">Plats relevés dans vos publications et vos avis. Carte et prix à compléter avec vous.</p>
+    <div class="onglets" role="tablist" aria-label="La carte">
+      <button role="tab" id="o0" aria-controls="tab" aria-selected="true">Entrées</button>
+      <button role="tab" id="o1" aria-controls="tab" aria-selected="false" tabindex="-1">Viandes</button>
+      <button role="tab" id="o2" aria-controls="tab" aria-selected="false" tabindex="-1">Plats</button>
+      <button role="tab" id="o3" aria-controls="tab" aria-selected="false" tabindex="-1">Desserts</button>
+    </div>
+    <div class="tableau" id="tab" role="tabpanel" aria-labelledby="o0"><ul id="liste"></ul></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap duo">
+    <div>
+      <h2>Qu'est-ce qui vous ferait plaisir ?</h2>
+      <p>Dites-nous votre envie du jour, on vous oriente vers le bon plat.</p>
+      <div class="envies" id="envies">
+        <button aria-pressed="true">Une belle viande</button>
+        <button aria-pressed="false">Un goût de mer</button>
+        <button aria-pressed="false">Un plat mijoté</button>
+        <button aria-pressed="false">Quelque chose de sucré</button>
+      </div>
+    </div>
+    <div class="reponse" id="reponse" aria-live="polite"><h3></h3><p></p></div>
+  </div>
+</section>
+
+<section class="avis">
+  <div class="wrap">
+    <h2>Ce qu'en disent les clients</h2>
+    <div class="grille" style="margin-top:26px">
+      <blockquote>« Super accueil, serveuse très agréable. »<footer>Avis Google</footer></blockquote>
+      <blockquote>« Le tartare est fait devant vous et il est sublime ! »<footer>Avis Tripadvisor</footer></blockquote>
+      <blockquote>« C'est copieux le service il est rapide. »<footer>Avis Google</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap duo">
+    <div class="ph">Votre photo ici<br>le tartare préparé à table</div>
+    <div class="ph">Votre photo ici<br>le buffet et la salle</div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="horaires">
+  <div class="wrap duo">
+    <div>
+      <h2>Horaires</h2>
+      <table id="h"><tbody></tbody></table>
+      <p class="ex" style="margin-top:14px">Horaires habituels trouvés en ligne, à confirmer avec le restaurant : ils varient selon les sites.</p>
+    </div>
+    <div>
+      <h2>Venir au Relais</h2>
+      <ul class="pratique">
+        <li><strong>2396 route de Sète, 34430 Saint-Jean-de-Védas</strong></li>
+        <li>Au bord de la M612, à la sortie de Saint-Jean-de-Védas</li>
+        <li>Parking gratuit sur place</li>
+        <li>Terrasse, entrée et salle accessibles en fauteuil roulant</li>
+        <li>Chaises hautes et menu enfant</li>
+        <li>Titres restaurant et carte bancaire acceptés</li>
+        <li>Stationnement poids lourds et douches : (à compléter)</li>
+      </ul>
+      <div class="actions">
+        <a class="btn b1" href="https://www.google.com/maps/search/?api=1&amp;query=Le+Relais+du+Soleil+2396+Route+de+S%C3%A8te+34430+Saint-Jean-de-V%C3%A9das" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>
+        <a class="btn b2" href="tel:+33467508653">Appeler pour réserver</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied"><div class="wrap">
+  <p><strong>Le Relais du Soleil</strong><br>2396 route de Sète, 34430 Saint-Jean-de-Védas<br><a href="tel:+33467508653">04 67 50 86 53</a></p>
+  <p style="margin:0">Maquette de démonstration réalisée par Célian Khadri. Note Google relevée le 29 décembre 2026.</p>
+</div></footer>
+
+<nav class="barre" aria-label="Accès rapide">
+  <a class="btn b1" href="tel:+33467508653">Appeler</a>
+  <a class="btn b2" href="https://www.google.com/maps/dir/?api=1&amp;destination=Le+Relais+du+Soleil+2396+Route+de+S%C3%A8te+34430+Saint-Jean-de-V%C3%A9das" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var carte=[
+ ["Buffet d'entrées à volonté","Soupe de poisson","Moules gratinées","Camembert rôti","Chèvre chaud","Salade repas normande"],
+ ["Tartare de bœuf préparé devant vous","Côte de bœuf","Entrecôte, frites, salade","Brochettes poulet et bœuf","Parillada de viande","Burgers"],
+ ["Couscous du chef","Pot-au-feu","Rouille de seiche","Escalope de volaille, crème et champignons","Plat du jour (à compléter)"],
+ ["Buffet de desserts","Pain perdu brioché","Profiteroles","Tarte Tatin","Vacherin glacé","Coupe pêche Melba"]];
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+function montre(n,f){
+ tabs.forEach(function(t,i){t.setAttribute('aria-selected',i===n);t.tabIndex=i===n?0:-1});
+ $('tab').setAttribute('aria-labelledby','o'+n);
+ $('liste').innerHTML=carte[n].map(function(x){return '<li><span>'+x+'</span><span>— €</span></li>'}).join('');
+ if(f)tabs[n].focus();
+}
+tabs.forEach(function(t,i){
+ t.onclick=function(){montre(i)};
+ t.onkeydown=function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();montre((i+d+tabs.length)%tabs.length,true)}};
+});
+montre(0);
+
+var rep=[
+ ["Le tartare, sans hésiter","C'est la spécialité de la maison, préparée devant vous. Sinon, regardez du côté de la côte de bœuf ou de l'entrecôte frites salade."],
+ ["Cap sur Sète","Rouille de seiche, soupe de poisson ou moules gratinées : la mer n'est pas loin, elle est aussi à l'ardoise."],
+ ["Le réconfort en cocotte","Pot-au-feu ou couscous du chef. Appelez pour savoir ce qui est servi aujourd'hui."],
+ ["Gardez une petite place","Pain perdu brioché, profiteroles, tarte Tatin, ou un tour au buffet de desserts."]];
+var env=[].slice.call($('envies').children);
+function envie(n){env.forEach(function(b,i){b.setAttribute('aria-pressed',i===n)});$('reponse').children[0].textContent=rep[n][0];$('reponse').children[1].textContent=rep[n][1]}
+env.forEach(function(b,i){b.onclick=function(){envie(i)}});envie(0);
+
+/* minutes depuis minuit, 0 = dimanche */
+var jours=['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
+var H={0:null,1:[540,1350],2:[360,1350],3:[360,1350],4:[540,1350],5:[540,840],6:null};
+var conge=['2026-12-29','2027-01-03'];
+function hm(m){var a=Math.floor(m/60),b=m%60;return a+' h'+(b?' '+(b<10?'0':'')+b:'')}
+var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+var iso=p.year+'-'+p.month+'-'+p.day,j=new Date(iso+'T12:00:00Z').getUTCDay(),m=+p.hour*60+ +p.minute,o=H[j],t,d="Horaires à confirmer. Un doute avant de prendre la route ? Un appel suffit.",on=false;
+if(iso>=conge[0]&&iso<=conge[1]){t="Aujourd'hui : fermé";d="Fermeture de fin d'année indiquée sur Google. Réouverture lundi 4 janvier à 9 h."}
+else if(o&&m>=o[0]&&m<o[1]){on=true;t="Aujourd'hui : ouvert jusqu'à "+hm(o[1])}
+else if(o&&m<o[0]){t="Aujourd'hui : ouvre à "+hm(o[0])}
+else{var k=1;while(!H[(j+k)%7])k++;t="Aujourd'hui : "+(o?'fermé à cette heure':'fermé');d="Prochaine ouverture : "+(k===1?'demain':jours[(j+k)%7].toLowerCase())+" à "+hm(H[(j+k)%7][0])+". Horaires à confirmer."}
+$('etat-t').textContent=t;$('etat-d').textContent=d;if(on)$('etat').className='etat on';
+$('h').tBodies[0].innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<tr'+(i===j?' class="auj"':'')+'><th scope="row">'+jours[i]+'</th><td>'+(H[i]?hm(H[i][0])+' à '+hm(H[i][1]):'Fermé')+'</td></tr>'}).join('');
+})();
+</script>
+</body>
+</html>
