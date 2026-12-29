@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>À l'Origine, cantine et salon de thé à Montpellier</title>
+<meta name="description" content="Maquette de démonstration pour À l'Origine, 6 rue de l'Herberie à Montpellier, le long des Halles Castellane.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{--palme:#1d3a2e;--mousse:#4d7355;--moutarde:#e0a92e;--orange:#bf5a24;--clair:#f3f4ea;--encre:#1b2620}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 Figtree,system-ui,sans-serif;color:var(--encre);background:var(--clair);padding-bottom:76px}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance}
+h2{font-size:clamp(1.8rem,6vw,2.7rem);margin-bottom:.6em}
+h3{font-size:1.25rem}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.w{width:min(1080px,100% - 40px);margin-inline:auto}
+section{padding:64px 0;overflow:hidden;position:relative}
+.demo{background:var(--moutarde);color:var(--encre);text-align:center;font-size:.86rem;font-weight:600;padding:9px 16px;line-height:1.35}
+/* accueil */
+.hero{background:var(--palme);color:#fff;padding:0 0 56px;position:relative;overflow:hidden}
+.feuilles{position:absolute;right:-60px;bottom:-30px;width:300px;opacity:.55}
+.lampes{height:120px;display:flex;justify-content:flex-end;gap:26px;padding-right:18px}
+.lampes svg{width:58px;height:auto;flex:none}
+.lampes svg:nth-child(2){margin-top:-26px}
+.hero .w{position:relative}
+.hero h1{font-size:clamp(3.1rem,15vw,6.6rem);margin:18px 0 14px}
+.acc{font-size:1.2rem;max-width:30ch;color:#e4ecdf}
+.note{display:inline-flex;gap:10px;align-items:baseline;margin:22px 0 6px;font-weight:600}
+.note b{font:400 2rem/1 "Young Serif",serif;color:var(--moutarde)}
+.cit{max-width:40ch;color:#e4ecdf}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:6px;font-weight:700;text-decoration:none}
+.b1{background:var(--moutarde);color:var(--encre)}
+.b2{border:2px solid #b9cbb6;color:#fff}
+.b3{background:var(--palme);color:#fff}
+.b:hover{filter:brightness(1.08)}
+/* carreaux de ciment */
+.sol{height:56px;background-color:#e7dcc0;background-size:56px 56px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56'%3E%3Cpath d='M0 0h56v56H0z' fill='%23e7dcc0'/%3E%3Cpath d='M28 4 52 28 28 52 4 28z' fill='%23bf5a24'/%3E%3Cpath d='M28 13 43 28 28 43 13 28z' fill='%23e7dcc0'/%3E%3Cpath d='M28 19c4 5 4 5 9 9-5 4-5 4-9 9-4-5-4-5-9-9 5-4 5-4 9-9z' fill='%231d3a2e'/%3E%3Cpath d='M0 0h14A14 14 0 0 1 0 14zM56 0v14A14 14 0 0 1 42 0zM0 56V42a14 14 0 0 1 14 14zM56 56H42a14 14 0 0 1 14-14z' fill='%234d7355'/%3E%3C/svg%3E")}
+/* statut */
+.stat{padding:30px 0;background:#fff}
+.stat .w{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between}
+.stat strong{font:400 1.45rem/1.25 "Young Serif",serif;display:flex;gap:12px;align-items:center}
+.pt{width:14px;height:14px;border-radius:50%;background:#a33a22;flex:none}
+.on .pt{background:#2f8a4f}
+.stat p{color:#4a574f}
+/* tableau */
+.jour{background:var(--mousse);color:#fff}
+.ardoise{background:#16231c;border:10px solid #c79a5a;border-radius:4px;padding:28px 24px;margin-top:28px}
+.ardoise h3{color:var(--moutarde);margin-bottom:12px}
+.ardoise dl{display:grid;gap:0}
+.ardoise div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px dashed #4b6153}
+.ardoise div:last-child{border:0}
+.ardoise dt{font-weight:600}.ardoise dd{color:#c9d6cb;text-align:right}
+.pas{display:grid;gap:20px;list-style:none;padding:0;margin-top:30px}
+.pas li{border-top:3px solid var(--moutarde);padding-top:12px}
+/* carte */
+.tabs{display:flex;gap:8px;overflow-x:auto;margin-bottom:22px;padding:4px}
+.tabs button{font:600 1rem Figtree,sans-serif;border:2px solid var(--palme);background:none;color:var(--palme);border-radius:6px;min-height:46px;padding:0 18px;white-space:nowrap;cursor:pointer}
+.tabs [aria-selected=true]{background:var(--palme);color:#fff}
+.li{display:flex;gap:14px;align-items:baseline;justify-content:space-between;padding:15px 0;border-bottom:1px solid #cfd6c3}
+.li small{display:block;color:#56635a;font-size:.92rem}
+.li span{white-space:nowrap;font-weight:600;color:var(--orange)}
+.aide{margin-top:16px;color:#4a574f;font-size:.95rem}
+/* lieu */
+.deux{display:grid;gap:32px}
+.ph{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.ph div{min-height:150px;border:2px dashed var(--mousse);border-radius:6px;background:#e4ead9;display:grid;place-content:center;text-align:center;padding:12px;font-weight:600;font-size:.93rem;color:#2f4b38}
+.ph div:first-child{grid-column:1/-1;min-height:210px}
+.avis{background:#fff}
+.avis blockquote{padding:24px 0;border-top:1px solid #cfd6c3}
+.avis blockquote p{font:400 1.4rem/1.35 "Young Serif",serif;color:var(--palme)}
+.avis cite{font-style:normal;color:#56635a;font-size:.93rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td{padding:12px 10px;border-bottom:1px solid #cfd6c3}
+td:last-child{text-align:right}
+tr.auj td{background:var(--moutarde);font-weight:700}
+.infos{list-style:none;padding:0}.infos li{padding:12px 0;border-bottom:1px solid #cfd6c3}
+footer{background:var(--palme);color:#dfe8da;padding:36px 0;font-size:.95rem}
+.fix{position:fixed;inset:auto 0 0;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 14px #1b262033;z-index:9}
+.fix .b{flex:1}
+.fix .b2{border-color:var(--palme);color:var(--palme)}
+@media(min-width:800px){
+ body{padding-bottom:0}.fix{display:none}section{padding:88px 0}
+ .feuilles{width:560px;right:-40px;bottom:-60px;opacity:1}
+ .lampes{height:150px;gap:60px;padding-right:12%}.lampes svg{width:86px}
+ .deux{grid-template-columns:1fr 1fr;gap:64px}.pas{grid-template-columns:repeat(3,1fr);gap:32px}
+ .avis .g{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+ .jour .deux{align-items:center}.ardoise{margin-top:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<p class="demo">Maquette de démonstration — proposition de site, non officielle</p>
+<header class="hero">
+ <svg class="feuilles" viewBox="0 0 400 400" aria-hidden="true"><defs><g id="p"><path d="M0 0C40-30 120-50 190-20 130-22 60-14 0 0z"/><path d="M0 0C30-55 95-105 165-110 110-80 50-40 0 0z"/><path d="M0 0C10-60 45-130 105-165 70-110 35-55 0 0z"/><path d="M0 0C-10-60 0-130 30-185 28-120 18-60 0 0z"/><path d="M0 0C-30-50-50-110-45-170-25-110-12-60 0 0z"/><path d="M0 0C-50-30-95-80-110-130-70-85-35-40 0 0z"/></g></defs><use href="#p" x="215" y="400" fill="#4d7355"/><use href="#p" transform="translate(330 330) rotate(-38) scale(1.15)" fill="#35594433"/><use href="#p" transform="translate(330 390) rotate(-30)" fill="#6b8f5e"/><use href="#p" transform="translate(120 420) rotate(18) scale(.7)" fill="#2c5341"/></svg>
+ <div class="lampes" aria-hidden="true">
+  <svg viewBox="0 0 60 120"><path d="M30 0v66" stroke="#c79a5a" stroke-width="2"/><path d="M22 66h16l14 38H8z" fill="#c79a5a"/><path d="M20 72h20M17 82h26M13 92h34M26 66l-7 38M34 66l7 38M30 66v38" stroke="#8a6330" stroke-width="1.6"/><ellipse cx="30" cy="104" rx="22" ry="5" fill="#ffe3a0"/></svg>
+  <svg viewBox="0 0 60 120"><path d="M30 0v66" stroke="#c79a5a" stroke-width="2"/><path d="M22 66h16l14 38H8z" fill="#c79a5a"/><path d="M20 72h20M17 82h26M13 92h34M26 66l-7 38M34 66l7 38M30 66v38" stroke="#8a6330" stroke-width="1.6"/><ellipse cx="30" cy="104" rx="22" ry="5" fill="#ffe3a0"/></svg>
+  <svg viewBox="0 0 60 120"><path d="M30 0v66" stroke="#c79a5a" stroke-width="2"/><path d="M22 66h16l14 38H8z" fill="#c79a5a"/><path d="M20 72h20M17 82h26M13 92h34M26 66l-7 38M34 66l7 38M30 66v38" stroke="#8a6330" stroke-width="1.6"/><ellipse cx="30" cy="104" rx="22" ry="5" fill="#ffe3a0"/></svg>
+ </div>
+ <div class="w">
+  <h1>À l'Origine</h1>
+  <p class="acc">Cantine et salon de thé fait maison, le long des Halles Castellane à Montpellier.</p>
+  <p class="note"><b>4,7/5</b> 357 avis Google</p>
+  <p class="cit">« Tous les plats sont en visus, faits maison, généreux. »</p>
+  <div class="btns"><a class="b b1" href="tel:+33685502069">Appeler</a><a class="b b2" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C3%80+l%27Origine+6+Rue+de+l%27Herberie+34000+Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+ </div>
+</header>
+<div class="sol" aria-hidden="true"></div>
+<section class="stat" id="stat" aria-live="polite"><div class="w"><strong><i class="pt"></i><span id="s1">Aujourd'hui</span></strong><p id="s2">Du mardi au samedi, dès 11h30</p></div></section>
+
+<section><div class="w deux">
+ <div><h2>Une cuisine qui change chaque jour</h2>
+ <p>Depuis décembre 2017, À l'Origine cuisine sur place des produits frais de saison, surtout locaux et bio. La carte est courte et bouge souvent : viande, poisson ou végétarien, puis des desserts maison jusqu'à la fin de l'après-midi.</p>
+ <p style="margin-top:14px">On s'installe en salle, sous les feuilles de palmier, ou en terrasse. On peut aussi tout emporter.</p>
+ <p class="aide">Texte d'exemple, à remplacer par vos mots.</p></div>
+ <div class="ph"><div>Votre photo ici<br>la salle</div><div>Votre photo ici<br>le comptoir</div><div>Votre photo ici<br>un dessert</div></div>
+</div></section>
+
+<section class="jour"><div class="w">
+ <div class="deux"><div><h2>Le comptoir du jour</h2><p>Vos plats changent tous les jours : cette ardoise peut changer avec eux. Vos clients la consultent avant de venir.</p></div>
+ <div class="ardoise"><h3>Aujourd'hui au comptoir</h3><dl><div><dt>Plat du jour</dt><dd>(à compléter)</dd></div><div><dt>Plat végétarien</dt><dd>(à compléter)</dd></div><div><dt>Tarte salée</dt><dd>(à compléter)</dd></div><div><dt>Dessert</dt><dd>(à compléter)</dd></div></dl></div></div>
+ <ol class="pas"><li><h3>Regardez</h3><p>Les plats sont présentés au comptoir.</p></li><li><h3>Choisissez</h3><p>Composez votre repas avant de vous asseoir.</p></li><li><h3>Installez-vous</h3><p>En salle, en terrasse, ou repartez avec.</p></li></ol>
+</div></section>
+
+<section id="carte"><div class="w"><h2>À la carte</h2>
+ <div class="tabs" role="tablist" aria-label="La carte"><button role="tab" id="t0" aria-controls="p0" aria-selected="true">Le midi</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Le goûter</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">À boire</button></div>
+ <div role="tabpanel" id="p0" aria-labelledby="t0"><div class="li"><p>Plats du jour<small>Viande, poisson ou végétarien</small></p><span>— €</span></div><div class="li"><p>Tarte à l'avocat<small>Souvent citée dans les avis</small></p><span>— €</span></div><div class="li"><p>Quiches et tartes salées</p><span>— €</span></div><div class="li"><p>Salades</p><span>— €</span></div><div class="li"><p>Soupes</p><span>— €</span></div></div>
+ <div role="tabpanel" id="p1" aria-labelledby="t1" hidden><div class="li"><p>Carrot cake</p><span>— €</span></div><div class="li"><p>Cheesecake<small>Notamment avocat et citron</small></p><span>— €</span></div><div class="li"><p>Tarte au chocolat noir et mendiants</p><span>— €</span></div><div class="li"><p>Tarte amandine aux fruits du moment</p><span>— €</span></div><div class="li"><p>Moelleux aux marrons</p><span>— €</span></div></div>
+ <div role="tabpanel" id="p2" aria-labelledby="t2" hidden><div class="li"><p>Chocolats chauds maison</p><span>— €</span></div><div class="li"><p>Thés</p><span>— €</span></div><div class="li"><p>Cafés</p><span>— €</span></div><div class="li"><p>Smoothies</p><span>— €</span></div><div class="li"><p>Jus de fruits</p><span>— €</span></div></div>
+ <p class="aide">La carte varie selon la saison. Prix et formules (à compléter). Une allergie ou un régime particulier : demandez conseil par téléphone.</p>
+</div></section>
+
+<section class="avis"><div class="w"><h2>Ce qu'en disent les clients</h2><div class="g">
+ <blockquote><p>« Mon endroit préféré pour manger copieux, sain et délicieux. »</p><cite>Avis Google, avril 2026</cite></blockquote>
+ <blockquote><p>« Mention spéciale pour la tarte à l'avocat. »</p><cite>Avis Google, septembre 2026</cite></blockquote>
+ <blockquote><p>« Ambiance calme et accueillante. »</p><cite>Avis Google, septembre 2025</cite></blockquote></div>
+</div></section>
+<div class="sol" aria-hidden="true"></div>
+
+<section id="venir"><div class="w deux">
+ <div><h2>Horaires</h2><table id="h"><tbody><tr data-d="1"><td>Lundi</td><td>Fermé</td></tr><tr data-d="2"><td>Mardi</td><td>11h30 à 18h</td></tr><tr data-d="3"><td>Mercredi</td><td>11h30 à 18h</td></tr><tr data-d="4"><td>Jeudi</td><td>11h30 à 18h</td></tr><tr data-d="5"><td>Vendredi</td><td>11h30 à 18h</td></tr><tr data-d="6"><td>Samedi</td><td>11h30 à 18h30</td></tr><tr data-d="0"><td>Dimanche</td><td>Fermé</td></tr></tbody></table><p class="aide">Horaires habituels, hors jours fériés et congés.</p></div>
+ <div><h2>Nous trouver</h2><ul class="infos"><li><b>6 rue de l'Herberie, 34000 Montpellier</b><br>Le long des Halles Castellane, près de la Préfecture</li><li><b>À pied</b><br>Environ 10 minutes depuis la gare Saint-Roch</li><li><b>Tram</b><br>Arrêt Comédie, puis quelques minutes de marche</li><li><b>Paiement</b><br>Carte, espèces, titres-restaurant</li><li><b>Téléphone</b><br><a href="tel:+33685502069">06 85 50 20 69</a></li></ul>
+ <div class="btns"><a class="b b3" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%80+l%27Origine+6+Rue+de+l%27Herberie+34000+Montpellier" target="_blank" rel="noopener">Voir sur Google Maps</a></div></div>
+</div></section>
+<footer><div class="w"><p>À l'Origine, 6 rue de l'Herberie, 34000 Montpellier</p><p>Maquette de démonstration réalisée par Célian Khadri. Mentions légales (à compléter).</p></div></footer>
+<nav class="fix" aria-label="Contact rapide"><a class="b b1" href="tel:+33685502069">Appeler</a><a class="b b2" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C3%80+l%27Origine+6+Rue+de+l%27Herberie+34000+Montpellier" target="_blank" rel="noopener">Itinéraire</a></nav>
+<script>
+const H={0:[],1:[],2:[[690,1080]],3:[[690,1080]],4:[[690,1080]],5:[[690,1080]],6:[[690,1110]]};
+const J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],f=m=>Math.floor(m/60)+'h'+(m%60?String(m%60).padStart(2,'0'):'');
+function maj(){const o={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(p=>o[p.type]=p.value);
+const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),m=o.hour*60+ +o.minute,c=H[d].find(x=>m>=x[0]&&m<x[1]),n=H[d].find(x=>m<x[0]);let t,s;
+if(c){t="Aujourd'hui : ouvert";s="Jusqu'à "+f(c[1])}else{t="Aujourd'hui : fermé"+(H[d].length?' en ce moment':'');if(n)s='Ouvre à '+f(n[0]);else{let k=1;while(!H[(d+k)%7].length)k++;s='Prochaine ouverture : '+(k==1?'demain':J[(d+k)%7])+' à '+f(H[(d+k)%7][0][0])}}
+s1.textContent=t;s2.textContent=s;stat.classList.toggle('on',!!c);document.querySelectorAll('#h tr').forEach(r=>r.classList.toggle('auj',r.dataset.d==d))}
+const s1=document.getElementById('s1'),s2=document.getElementById('s2'),stat=document.getElementById('stat');maj();setInterval(maj,60000);
+document.querySelectorAll('[role=tablist]').forEach(l=>{const b=[...l.querySelectorAll('[role=tab]')],go=i=>b.forEach((x,k)=>{const a=k==i;x.setAttribute('aria-selected',a);x.tabIndex=a?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!a});
+b.forEach((x,i)=>{x.onclick=()=>go(i);x.onkeydown=e=>{const v=e.key=='ArrowRight'?1:e.key=='ArrowLeft'?-1:0;if(v){const n=(i+v+b.length)%b.length;go(n);b[n].focus()}}})});
+
+</script>
+</body></html>
