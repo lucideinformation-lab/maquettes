@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Magic Pizza, pizzeria à Grabels (maquette)</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;800&family=Caveat+Brush&display=swap" rel="stylesheet">
+<style>
+:root{--v:#1f3f2d;--k:#dccb9f;--p:#f8f1df;--r:#9d2a24;--n:#211d17}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:400 18px/1.5 Barlow,Arial,sans-serif;color:var(--n);background:var(--p);padding-bottom:66px}
+h1,h2,.br{font-family:"Caveat Brush",cursive;font-weight:400;line-height:1}
+h2{font-size:clamp(2.3rem,7vw,3.3rem);margin-bottom:.35em;text-wrap:balance}
+.w{max-width:1080px;margin:auto;padding:0 20px}section{padding:54px 0;overflow:hidden}a{color:inherit}
+.demo{background:var(--n);color:#fff;text-align:center;font-size:.85rem;padding:8px 14px}
+.hero{background:var(--v);color:var(--p);padding:40px 0;overflow:hidden}
+.hero h1{font-size:clamp(4.4rem,20vw,8.6rem);line-height:.82}
+.hero p{max-width:30em;margin-top:18px;font-size:1.15rem}.hero .no{font-weight:800}
+.bt{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.b{display:inline-block;background:var(--r);color:#fff;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:30px}.b.k{background:var(--k);color:var(--n)}
+.b:focus-visible,button:focus-visible,.sl:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+.auj{background:var(--r);color:#fff;padding:16px 0}.auj .w{display:flex;flex-wrap:wrap;gap:2px 18px;align-items:baseline}.auj b{font-size:1.25rem}
+.ch{background:var(--k)}.two{display:grid;gap:30px;align-items:start;grid-template-columns:minmax(0,1fr)}#hp{display:none}.hero .w{position:relative}
+#pz{width:100%;max-width:440px;margin:auto;display:block;overflow:visible}.sl{cursor:pointer;transition:transform .2s}
+.sl text{font:800 15px Barlow,Arial,sans-serif;text-anchor:middle;fill:var(--n);pointer-events:none}.sl[aria-pressed=true] .pa{fill:#f2b33d}.sl .pa{fill:#f3dfae;stroke:var(--n);stroke-width:2.5}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.tabs button{font:600 1rem Barlow,Arial,sans-serif;padding:10px 17px;border:2px solid var(--v);border-radius:30px;background:none;color:var(--v);cursor:pointer}.tabs button[aria-pressed=true]{background:var(--v);color:#fff}
+.c{list-style:none;padding:0}.c li{padding:11px 0;border-bottom:2px dotted #8c7b52;break-inside:avoid;display:flex;justify-content:space-between;gap:14px}.c b{text-transform:uppercase;letter-spacing:.02em}.c small{display:block;font-size:.93rem;color:#57503f}.c span+span{white-space:nowrap}
+.ex{font-size:.94rem;color:#57503f;margin-top:14px}
+.av{background:var(--v);color:var(--p)}.av .g{display:grid;gap:24px}.av q{font:400 1.75rem/1.1 "Caveat Brush",cursive;quotes:"« " " »"}
+.ph{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}.ph div{aspect-ratio:1;border-radius:50%;border:3px dashed var(--r);display:grid;place-items:center;text-align:center;font-size:.86rem;padding:8px}
+table{border-collapse:collapse;width:100%;max-width:460px}td{padding:9px 8px;border-bottom:1px solid var(--k)}td:last-child{text-align:right}tr.j{background:var(--v);color:#fff;font-weight:800}
+footer{background:var(--n);color:var(--k);padding:28px 0;font-size:.95rem}
+.bar{position:fixed;inset:auto 0 0;display:flex;z-index:9}.bar a{flex:1;text-align:center;padding:16px;background:var(--r);color:#fff;font-weight:800;text-decoration:none}.bar a+a{background:var(--k);color:var(--n)}
+@media(min-width:800px){body{padding-bottom:0}.bar{display:none}.two{grid-template-columns:1fr 1fr;gap:56px}#ca{columns:2;column-gap:56px}.av .g{grid-template-columns:repeat(3,1fr)}section{padding:74px 0}.hero{padding:72px 0}#hp{display:block;position:absolute;right:-90px;top:-70px;width:600px}.ph{max-width:720px}}
+</style></head><body>
+<div class="demo">Maquette de démonstration — proposition de site, non officielle</div>
+<header class="hero"><div class="w"><svg id="hp" viewBox="-110 -110 220 220" fill="none" stroke="#dccb9f" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"></svg><h1>Magic<br>Pizza</h1>
+<p>Pizzeria artisanale à Grabels. Sur place, à emporter ou en livraison, sept jours sur sept.</p>
+<p class="no">4,3 sur 5 pour 211 avis Google</p><p>« Les pizzas sont bien garnies et savoureuses »</p>
+<div class="bt"><a class="b" href="tel:+33467608858">Appeler pour commander</a><a class="b k" href="https://www.google.com/maps/dir/?api=1&destination=Magic+Pizza+2+Rue+Nicolas+Appert+34790+Grabels">Itinéraire</a></div></div></header>
+<div class="auj"><div class="w"><b id="st"></b><span id="sd"></span></div></div>
+
+<section class="ch"><div class="w two"><div><h2>Prenez une part, on vous dit laquelle choisir</h2><p>Touchez la part qui vous fait envie.</p>
+<svg id="pz" viewBox="-225 -225 450 450" role="group" aria-label="Choisir une envie" style="margin-top:22px"></svg></div>
+<div><p class="br" id="gn" style="font-size:2rem;margin-bottom:8px" aria-live="polite"></p><ul class="c" id="gl"></ul></div></div></section>
+
+<section><div class="w"><h2>La carte</h2><div class="tabs" id="ct"></div><ul class="c" id="ca"></ul>
+<p class="ex">Carte relevée sur le menu affiché en avril 2025, pizzas de 33 cm. Recettes, prix et allergènes à confirmer avec la pizzeria.</p></div></section>
+
+<section class="av"><div class="w"><h2>Ils en reprennent</h2><div class="g"><q>la pâte est excellente !</q><q>des pizza très bonne et un prix abordable</q><q>Personnel accueillant et sympathique</q></div><p style="margin-top:20px">Extraits d'avis Google</p></div></section>
+
+<section><div class="w two"><div><h2>La pizzeria</h2><p>Une carte d'une quarantaine de pizzas, en base tomate ou crème fraîche, des classiques aux sucrées-salées. La maison affiche une fabrication artisanale.</p><p class="ex">Texte d'exemple. L'histoire de la pizzeria et la préparation de la pâte (à compléter).</p></div>
+<div><h2>Bon à savoir</h2><p>Paiement par carte et titres restaurant acceptés. Parking gratuit et entrée accessible en fauteuil roulant.</p><p style="margin-top:10px">Zone de livraison, minimum de commande et carte de fidélité (à compléter).</p></div></div></section>
+
+<section style="padding-top:0"><div class="w"><h2>En images</h2><div class="ph"><div>Votre photo ici<br>(une pizza)</div><div>Votre photo ici<br>(le four)</div><div>Votre photo ici<br>(la boutique)</div></div></div></section>
+
+<section style="padding-top:0"><div class="w two"><div><h2>Horaires</h2><table id="h"></table><p class="ex">Horaires Google, à confirmer. Jours fériés : appeler avant de venir.</p></div>
+<div><h2>Nous trouver</h2><p><b>2 rue Nicolas Appert, 34790 Grabels</b><br>Tout près de la rue de la Valsière. Stationnement facile et gratuit.</p><p style="margin-top:10px">Téléphone : <a href="tel:+33467608858">04 67 60 88 58</a></p>
+<div class="bt"><a class="b" href="https://www.google.com/maps/search/?api=1&query=Magic+Pizza+2+Rue+Nicolas+Appert+34790+Grabels">Voir sur Google Maps</a></div></div></div></section>
+<footer><div class="w">Magic Pizza, 2 rue Nicolas Appert, 34790 Grabels, 04 67 60 88 58<br>Maquette de démonstration réalisée par Célian Khadri</div></footer>
+<nav class="bar" aria-label="Accès rapide"><a href="tel:+33467608858">Appeler</a><a href="https://www.google.com/maps/dir/?api=1&destination=Magic+Pizza+2+Rue+Nicolas+Appert+34790+Grabels">Itinéraire</a></nav>
+<script>
+const $=i=>document.getElementById(i),J=["Dimanche","Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi"],A=[[11.5,13.5],[17.5,22]],H=[[[17.5,22]],A,A,A,A,A,A],
+f=x=>Math.floor(x)+" h"+(x%1?" "+Math.round(x%1*60):""),s=p=>f(p[0])+" à "+f(p[1]);
+const n=new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Paris"})),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,o=H[d].find(p=>t>=p[0]&&t<p[1]),x=H[d].find(p=>t<p[0]);
+$("st").textContent="Aujourd'hui : "+(o?"ouvert":"fermé");$("sd").textContent=o?"Jusqu'à "+f(o[1]):x?"Ouvre à "+f(x[0]):"Réouverture demain à "+f(H[(d+1)%7][0][0]);
+$("h").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i==d?"j":""}"><td>${J[i]}</td><td>${H[i].map(s).join("<br>")}</td></tr>`).join("");
+const T=`Fromage:
+Jambon:jambon
+Forestière:champignons
+Chèvre:chèvre (base tomate ou crème)
+Capri:anchois, câpres
+Catalane:thon, poivrons
+Chorizo:chorizo, poivrons
+Orientale:merguez, poivrons
+Royale:jambon, champignons, œuf
+Reblochon:reblochon, pointe de crème fraîche
+Mozzarella:mozzarella, tomates séchées, sauce italienne
+Chèvre miel:chèvre, miel
+Raclette:jambon, raclette, pointe de crème fraîche
+Disparition:lardons, chèvre, pointe de crème fraîche
+Sicilia:jambon, jambon cru, tomates séchées, mozzarella, sauce italienne, pointe de crème fraîche
+Buffalo:merguez, bœuf haché, champignons, poivrons
+Bolognaise:bœuf haché, tomates séchées, sauce italienne, oignons
+4 fromages:chèvre, gorgonzola, reblochon
+Spéciale:chorizo, merguez, champignons
+Tex-Mex:bœuf haché, oignons, poivrons, œuf
+Végétarienne:pommes de terre, champignons, poivrons, tomates séchées, oignons, sauce italienne
+Extra:chorizo, merguez, lardons, bœuf haché, mozzarella, sauce barbecue, pointe de crème fraîche
+Mega:saucisse de Francfort, chorizo, kebab, merguez, poulet, bœuf haché, lardons, jambon, champignons, oignons, sauce barbecue`,
+C=`Kefta:bœuf haché, cumin, oignons (base crème ou tomate)
+Indienne:poulet, curry, tomates séchées, pommes de terre, poivrons
+Paysanne:lardons, pommes de terre, reblochon
+Campagnarde:lardons, camembert, pommes de terre
+Alsacienne:saucisse de Francfort, reblochon
+Fermière:champignons, poulet, mozzarella, oignons, sauce barbecue
+Kebab:kebab, tomates séchées, oignons
+Savoyarde:pommes de terre, raclette, jambon cru
+Australienne:poulet, bœuf haché, mozzarella, sauce barbecue
+Ensorceleuse:lardons, œuf, oignons
+Hawaïenne:jambon, ananas
+Exotique:poulet, ananas, pesto, chèvre, miel, oignons
+Montagnarde:pommes de terre, lardons, jambon, jambon cru, raclette, oignons, œuf
+Norvégienne:saumon, pommes de terre, tomates séchées, oignons
+Magic Pizza:jambon, lardons, saucisse de Francfort, pommes de terre, reblochon
+6 fromages:chèvre, reblochon, mozzarella, gorgonzola, camembert
+Pizza à la noix:chèvre, figue, noix, oignons, miel
+Gourmande:poulet, curry, pommes de terre, chèvre, oignons crispy, miel`,
+P=(z,b)=>z.split("\n").map(l=>{const[a,i]=l.split(":");return{a,b,i:(b=="t"?"Tomate":"Crème fraîche")+", emmental, "+(i?i+", ":"")+"olives"}}),L=[...P(T,"t"),...P(C,"c")],
+li=(p,e)=>`<li><span><b>${p.a}</b><small>${p.i}</small></span>${e?"<span>— €</span>":""}</li>`;
+const B=["Base tomate","Base crème","Boissons"],D=["Sodas","Bouteille de soda 1,5 L","Bière","Vin Côtes de Thau, rouge, blanc ou rosé"];
+B.forEach((e,i)=>{const c=document.createElement("button");c.textContent=e;c.onclick=()=>{[...$("ct").children].forEach(z=>z.setAttribute("aria-pressed",z==c));$("ca").innerHTML=i<2?L.filter(p=>p.b=="tc"[i]).map(p=>li(p,1)).join(""):D.map(z=>`<li><span>${z}</span><span>— €</span></li>`).join("")};$("ct").append(c)});$("ct").children[0].click();
+const V=/jambon|chorizo|merguez|lardon|bœuf|poulet|kebab|saucisse/,M=/thon|saumon|anchois/,
+W=[["Fromages",/chèvre.*(reblochon|gorgonzola)|^.*(raclette|camembert)/],["Poulet",/poulet/],["Bœuf",/bœuf/],["Piquant",/chorizo|merguez/],["Jambon",/jambon/],["Poisson",M],["Sans viande",{test:i=>!V.test(i)&&!M.test(i)}],["Sucré-salé",/miel|ananas/]],
+N=["Pour les amateurs de fromage","Avec du poulet","Avec du bœuf haché","Avec chorizo ou merguez","Avec du jambon","Côté mer","Sans viande ni poisson","Sucré-salé"];
+$("pz").innerHTML='<circle r="207" fill="#c98a3c" stroke="#211d17" stroke-width="3"/>'+W.map((w,i)=>{const a=i*45-112.5,r=g=>g*Math.PI/180,X=(g,k)=>(Math.cos(r(g))*k).toFixed(1)+" "+(Math.sin(r(g))*k).toFixed(1),m=a+22.5;
+return`<g class="sl" tabindex="0" role="button" aria-label="${w[0]}" data-m="${m}"><path class="pa" d="M0 0L${X(a,188)}A188 188 0 0 1 ${X(a+45,188)}z"/>${[[a+13,95],[a+34,168],[a+9,170],[a+27,62]].map((q,z)=>`<circle cx="${X(...q).split(" ")[0]}" cy="${X(...q).split(" ")[1]}" r="${z==3?6:10}" fill="${z%2?"#211d17":"#9d2a24"}"/>`).join("")}<text x="${X(m,130).split(" ")[0]}" y="${+X(m,130).split(" ")[1]+5}">${w[0]}</text></g>`}).join("");
+const S=[...document.querySelectorAll(".sl")],go=i=>{S.forEach((e,k)=>{const g=e.dataset.m*Math.PI/180;e.setAttribute("aria-pressed",k==i);e.style.transform=k==i?`translate(${Math.cos(g)*16}px,${Math.sin(g)*16}px)`:""});$("gn").textContent=N[i];$("gl").innerHTML=L.filter(p=>W[i][1].test(p.i)).slice(0,8).map(p=>li(p)).join("")};
+S.forEach((e,i)=>{e.onclick=()=>go(i);e.onkeydown=k=>{if(k.key=="Enter"||k.key==" "){k.preventDefault();go(i)}}});go(0);
+// pizza dessinée au trait, comme sur la carte papier
+let u='<circle r="104"/><circle r="93"/>';for(let i=0;i<8;i++){const a=i*45+6;u+=`<g transform="rotate(${a})"><path d="M0 0H93M34 18a8 8 0 0 1 14 5l-4 1 1 8h-5l0-8-6-1zM68 14l9 4M62 40l3-9"/><circle cx="74" cy="34" r="8"/><circle cx="72" cy="32" r="1"/><circle cx="77" cy="37" r="1"/><circle cx="58" cy="15" r="3.6"/><circle cx="58" cy="15" r="1.2"/></g>`}$("hp").innerHTML=u;
+</script></body></html>
