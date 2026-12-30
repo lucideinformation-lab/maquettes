@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Léon Le Caméléon, décoration à Montpellier (maquette)</title>
+<meta name="description" content="Maquette de démonstration pour Léon Le Caméléon, boutique de décoration, 17 boulevard Louis Blanc à Montpellier.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Gloock&display=swap" rel="stylesheet">
+<style>
+:root{--lead:#0878a8;--deep:#075778;--ink:#1c2830;--pierre:#efe8da;--clair:#fbf8f1;--fer:#66584a;--filet:#d5cab5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--clair);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,46px)}p{margin:0 0 1em}a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+.demo{background:var(--ink);color:#fff;text-align:center;font-size:14px;line-height:1.4;padding:9px 16px}
+.vitrine{background:var(--lead);color:#fff;position:relative;overflow:hidden;transition:background .5s}
+.vitrine .w{position:relative;padding-top:44px;padding-bottom:0}
+.lieu{font-weight:500;margin:0 0 14px}
+h1{font-size:clamp(54px,12.5vw,136px);letter-spacing:-.02em;line-height:.92}
+.acc{font-size:clamp(19px,2.6vw,25px);line-height:1.4;max-width:25em;margin:20px 0 18px}
+.note{font-weight:500;margin:0 0 24px}.note b{font-size:1.25em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 6px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid transparent}
+.b1{background:#fff;color:var(--ink)}.b2{border-color:#fff;color:#fff}.b3{background:var(--lead);color:#fff;transition:background .5s}
+a:focus-visible,button:focus-visible{outline:3px solid #e2a21c;outline-offset:3px}
+.scene{display:block;width:100%;max-width:640px;margin:4px 0 0 auto}
+.cam{fill:var(--cam,#8fc34a);transition:fill .5s}.camt{stroke:var(--cam,#8fc34a);transition:stroke .5s}
+.fers{position:absolute;right:0;top:0;width:44%;height:62%;pointer-events:none}
+.bas{background:var(--pierre);border-bottom:1px solid var(--filet)}
+.bas .w{display:flex;gap:14px 40px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
+.statut{display:flex;align-items:center;gap:14px}.statut:before{content:"";width:14px;height:14px;border-radius:50%;background:#a33c22;flex:none}.statut.ouvert:before{background:#2e8b4f}
+.statut b{display:block;font-size:19px;line-height:1.3}
+section{padding:64px 0}
+.duo{display:grid;gap:28px}.duo p{max-width:62ch}
+.ex{color:#5c6970;font-size:15px}
+.tabs{display:flex;gap:4px;overflow-x:auto;margin:26px 0 0;border-bottom:2px solid var(--ink);scrollbar-width:thin}
+.tabs button{font:700 16px Figtree,sans-serif;background:none;border:0;padding:13px 16px;min-height:48px;color:var(--ink);cursor:pointer;white-space:nowrap;border-radius:4px 4px 0 0}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.liste{list-style:none;margin:0;padding:0}.liste li{display:flex;justify-content:space-between;gap:20px;padding:15px 4px;border-bottom:1px solid var(--filet)}
+.liste span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}.liste small{display:block;color:#5c6970;font-size:15px}
+.mue{background:var(--pierre)}
+.nuances{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}
+.nuances button{font:700 15px/1.25 Figtree,sans-serif;color:#fff;min-height:74px;border:3px solid transparent;border-radius:4px;cursor:pointer;padding:8px}
+.nuances button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 3px #fff}
+.conseil{background:var(--clair);padding:22px;border-radius:4px;min-height:130px}.conseil h3{font-size:25px;margin-bottom:8px}.conseil p{margin:0}
+.avis{display:grid;gap:30px;margin-top:30px}.avis blockquote{margin:0;font:400 25px/1.25 Gloock,Georgia,serif}
+.photos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+.ph{background:var(--pierre);border:1px dashed var(--fer);border-radius:4px;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;font-size:15px;line-height:1.35}
+.ph b{display:block}.ph:first-child{grid-column:1/-1;min-height:220px}
+table{border-collapse:collapse;width:100%;margin-top:20px}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--filet);font-weight:400;vertical-align:top}td{text-align:right;white-space:pre}
+.auj th,.auj td{font-weight:700;background:var(--pierre)}
+footer{background:var(--ink);color:#e9e4d8;padding:38px 0;font-size:15px}footer p{margin:0 0 6px}
+.barre{position:fixed;left:0;right:0;bottom:0;z-index:9;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--clair);border-top:1px solid var(--filet)}
+.barre .b{min-height:50px;padding:8px}.barre .c{border-color:var(--ink);color:var(--ink)}
+@media(max-width:759px){.fers{width:46%;height:200px;opacity:.55}.fers .petit{display:none}}
+@media(min-width:760px){body{padding-bottom:0}.barre{display:none}.duo{grid-template-columns:1fr 1.25fr;gap:60px}.avis{grid-template-columns:repeat(3,1fr);gap:44px}.photos{grid-template-columns:2fr 1fr 1fr}.ph:first-child{grid-column:auto;grid-row:span 2;min-height:332px}.nuances{grid-template-columns:repeat(6,1fr)}section{padding:88px 0}.scene{margin-top:-96px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration — proposition de site, non officielle</div>
+<header class="vitrine">
+  <svg class="fers" viewBox="0 0 460 420" preserveAspectRatio="xMaxYMin meet" aria-hidden="true">
+    <defs><path id="et" d="M0-50 14-17 48-15 21 7 30 41 0 22-30 41-21 7-48-15-14-17Z"/></defs>
+    <g fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2"><path d="M330 0V96M190 0V42M420 0V190"/></g>
+    <g fill="#fff" fill-opacity=".2"><use href="#et" transform="translate(330 148)"/><use class="petit" href="#et" transform="translate(190 78) scale(.68) rotate(10)"/></g>
+    <g class="petit" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="6"><circle cx="404" cy="240" r="46"/><circle cx="404" cy="240" r="17"/><path d="M404 194v29M404 257v29M358 240h29M421 240h29M371 207l21 21M416 252l21 21M371 273l21-21M416 228l21-21"/></g>
+  </svg>
+  <div class="w">
+    <p class="lieu">Décoration, mobilier, luminaires à Montpellier</p>
+    <h1>Léon<br>Le Caméléon</h1>
+    <p class="acc">Derrière la façade bleue du boulevard Louis Blanc, des objets de déco que vous ne verrez pas ailleurs.</p>
+    <p class="note"><b>4,7/5</b> sur Google, 47 avis. « Accueil au top ! »</p>
+    <div class="cta"><a class="b b1" href="tel:+33499581127">Appeler</a><a class="b b2" href="https://www.google.com/maps/dir/?api=1&amp;destination=L%C3%A9on+Le+Cam%C3%A9l%C3%A9on+17+Boulevard+Louis+Blanc+34000+Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+    <svg class="scene" viewBox="0 0 560 250" role="img" aria-label="Dessin d'un caméléon posé sur une branche">
+      <path d="M0 226C120 214 230 232 340 220S500 214 560 222" fill="none" stroke="#2b2119" stroke-width="13" stroke-linecap="round"/>
+      <path d="M470 218c14-22 34-30 56-32M58 222C48 206 34 200 16 200" fill="none" stroke="#2b2119" stroke-width="7" stroke-linecap="round"/>
+      <g fill="none" class="camt" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke-width="24" d="M392 140C436 140 470 126 486 98"/>
+        <path stroke-width="18" d="M484 102C502 66 474 30 436 36 404 42 398 82 424 92 444 98 458 78 446 66"/>
+        <path stroke-width="17" d="M232 158C214 176 240 190 226 212M364 156C392 174 352 188 372 212"/>
+        <path stroke-width="13" d="M210 215h34M354 215h36"/>
+      </g>
+      <path class="cam" d="M88 146C104 124 128 104 152 74c8-10 20-9 25 3 7 19 19 24 37 17C264 70 352 66 398 118c16 20 16 40-6 48-54 16-120 14-176 0-22-6-36-6-56-6-30 0-58-2-72-14Z"/>
+      <g fill="#fff" fill-opacity=".26"><path d="M246 86c-12 24-13 52-3 80l16 3c-9-30-7-60 6-88ZM296 76c-10 28-10 62 0 96l17-1c-8-34-7-66 3-95ZM346 86c-4 26-3 54 6 81l15-4c-8-24-9-46-5-69Z"/></g>
+      <path d="M92 149c26 7 50 7 80-3" fill="none" stroke="#1c2830" stroke-opacity=".55" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="147" cy="119" r="20" fill="#1c2830" fill-opacity=".22"/><circle cx="145" cy="119" r="13" fill="#fff" fill-opacity=".85"/><circle cx="142" cy="119" r="6" fill="#1c2830"/>
+    </svg>
+  </div>
+</header>
+<div class="bas"><div class="w"><div class="statut" id="statut" role="status"><div><b id="st-t">Aujourd’hui</b><span id="st-s">Voir les horaires ci-dessous</span></div></div><div>17 boulevard Louis Blanc, 34000 Montpellier<br><a href="tel:+33499581127">04 99 58 11 27</a></div></div></div>
+<main>
+<section><div class="w duo">
+  <h2>On entre par hasard, on revient exprès</h2>
+  <div><p>Des petits objets et des grandes pièces, des idées cadeaux, du mobilier, des luminaires. Chez Léon Le Caméléon, on prend le temps de regarder, et il y a quelque chose à voir partout où l’on pose les yeux.</p>
+  <p>Plusieurs clients y passent à chaque séjour à Montpellier. Ils parlent d’une caverne d’Ali Baba, de conseils avisés et d’un accueil sans pression, même quand on repart les mains vides.</p>
+  <p class="ex">Texte d’exemple, à remplacer par l’histoire de la boutique (à compléter).</p></div>
+</div></section>
+<section style="padding-top:0"><div class="w">
+  <h2>Dans la boutique</h2>
+  <div class="tabs" role="tablist" aria-label="Rayons">
+    <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Objets déco</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Mobilier</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Luminaires</button><button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Idées cadeaux</button>
+  </div>
+  <div role="tabpanel" id="p1" aria-labelledby="t1"><ul class="liste"><li><span>Cache-pots<small>Un grand choix, selon les clients</small></span><span>— €</span></li><li><span>Assiettes<small>Dont les « étoile de mer » remarquées dans un avis (disponibilité à confirmer)</small></span><span>— €</span></li><li><span>Autres objets<small>(à compléter)</small></span><span>— €</span></li></ul></div>
+  <div role="tabpanel" id="p2" aria-labelledby="t2" hidden><ul class="liste"><li><span>Mobilier<small>Pièces en boutique (à compléter)</small></span><span>— €</span></li><li><span>Meubles repeints ou customisés<small>Service cité dans un guide, toujours proposé ? (à confirmer)</small></span><span>— €</span></li></ul></div>
+  <div role="tabpanel" id="p3" aria-labelledby="t3" hidden><ul class="liste"><li><span>Luminaires<small>Modèles et formats (à compléter)</small></span><span>— €</span></li></ul></div>
+  <div role="tabpanel" id="p4" aria-labelledby="t4" hidden><ul class="liste"><li><span>Petits cadeaux<small>(à compléter)</small></span><span>— €</span></li><li><span>Belles pièces à offrir<small>(à compléter)</small></span><span>— €</span></li></ul></div>
+</div></section>
+<section class="mue"><div class="w">
+  <h2>De quelle couleur est votre pièce ?</h2>
+  <p style="max-width:58ch;margin-top:14px">Choisissez la teinte la plus proche de vos murs. Le caméléon s’adapte, et le site aussi. En boutique, il ne reste qu’à montrer votre couleur.</p>
+  <div class="nuances" id="nu"></div>
+  <div class="conseil" aria-live="polite"><h3 id="c-t"></h3><p id="c-p"></p></div>
+  <p class="ex" style="margin-top:12px">Conseils d’exemple, à valider ou à réécrire par la boutique.</p>
+</div></section>
+<section><div class="w">
+  <h2>Ce qu’en disent les clients</h2>
+  <div class="avis"><blockquote>« Des merveilles à chaque fois que l’on tourne le regard ! »</blockquote><blockquote>« Ce qu’il y a là, vous ne le verrez pas ailleurs. »</blockquote><blockquote>« Un accueil très agréable et de bons conseils »</blockquote></div>
+  <p class="ex" style="margin-top:24px">Extraits d’avis Google.</p>
+  <div class="photos"><div class="ph"><b>Votre photo ici</b>La façade bleue</div><div class="ph"><b>Votre photo ici</b>Une vitrine</div><div class="ph"><b>Votre photo ici</b>Un luminaire</div><div class="ph"><b>Votre photo ici</b>Un meuble</div><div class="ph"><b>Votre photo ici</b>Un détail</div></div>
+</div></section>
+<section id="venir" style="padding-top:0"><div class="w duo">
+  <div><h2>Horaires</h2><table><tbody id="jours"></tbody></table><p class="ex" style="margin-top:12px">Horaires relevés sur Google, à confirmer (surtout le lundi et le samedi soir).</p></div>
+  <div><h2>Venir</h2><p style="margin-top:20px">17 boulevard Louis Blanc<br>34000 Montpellier</p><p>L’arrêt de tram Corum est à deux pas. En voiture, le parking Le Corum est juste à côté.</p><p><a class="b b3" href="https://www.google.com/maps/search/?api=1&amp;query=L%C3%A9on+Le+Cam%C3%A9l%C3%A9on+17+Boulevard+Louis+Blanc+34000+Montpellier" target="_blank" rel="noopener">Voir sur Google Maps</a></p><p>Téléphone : <a href="tel:+33499581127">04 99 58 11 27</a><br>E-mail : <a href="mailto:leon.deco@orange.fr">leon.deco@orange.fr</a><br><a href="https://www.facebook.com/p/L%C3%A9on-le-Came%CC%81le%CC%81on-100083103284030/" target="_blank" rel="noopener">Page Facebook</a></p></div>
+</div></section>
+</main>
+<footer><div class="w"><p><strong>Léon Le Caméléon</strong>, 17 boulevard Louis Blanc, 34000 Montpellier</p><p>Maquette de démonstration réalisée par Célian Khadri</p></div></footer>
+<nav class="barre" aria-label="Contact rapide"><a class="b b3" href="tel:+33499581127">Appeler</a><a class="b c" href="https://www.google.com/maps/dir/?api=1&amp;destination=L%C3%A9on+Le+Cam%C3%A9l%C3%A9on+17+Boulevard+Louis+Blanc+34000+Montpellier" target="_blank" rel="noopener">Itinéraire</a></nav>
+<script>
+var H=[[],[],[['10:30','19:00']],[['10:30','19:00']],[['10:30','19:00']],[['10:30','19:00']],[['10:30','19:30']]];
+(function(){
+  var J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+  var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+  var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=+p.hour*60+ +p.minute;
+  function mn(h){var a=h.split(':');return +a[0]*60+ +a[1]}
+  function fr(h){return h.replace(/^0/,'').replace(':00','\u00a0h').replace(':','\u00a0h\u00a0')}
+  function pl(l){return l.map(function(c){return fr(c[0])+' à\u00a0'+fr(c[1])}).join('\n')}
+  var tb=document.getElementById('jours');
+  [1,2,3,4,5,6,0].forEach(function(i){var r=document.createElement('tr');if(i===d)r.className='auj';
+    var a=document.createElement('th');a.scope='row';a.textContent=J[i].charAt(0).toUpperCase()+J[i].slice(1)+(i===d?' (aujourd\u2019hui)':'');
+    var b=document.createElement('td');b.textContent=H[i].length?pl(H[i]):'Fermé';r.appendChild(a);r.appendChild(b);tb.appendChild(r)});
+  var box=document.getElementById('statut'),t=document.getElementById('st-t'),s=document.getElementById('st-s');
+  var ferie=['1/1','1/5','8/5','14/7','15/8','1/11','11/11','25/12'].indexOf(p.day+'/'+p.month)>-1;
+  function prochain(){for(var k=1;k<8;k++){var j=(d+k)%7;if(H[j].length)return (k===1?'demain':J[j])+' à '+fr(H[j][0][0])}}
+  var ouv=null,sui=null;H[d].forEach(function(c){if(m>=mn(c[0])&&m<mn(c[1]))ouv=c;else if(m<mn(c[0])&&!sui)sui=c});
+  if(ferie){t.textContent='Aujourd\u2019hui : jour férié';s.textContent='Horaires à vérifier par téléphone';box.className='statut ferme'}
+  else if(ouv){t.textContent='Aujourd\u2019hui : ouvert';s.textContent='Jusqu\u2019à '+fr(ouv[1]);box.className='statut ouvert'}
+  else{t.textContent='Aujourd\u2019hui : fermé'+(H[d].length?' pour le moment':'');s.textContent='Ouvre '+(sui?'à '+fr(sui[0]):prochain());box.className='statut ferme'}
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function act(x,f){tabs.forEach(function(q){var o=q===x;q.setAttribute('aria-selected',o);q.tabIndex=o?0:-1;document.getElementById(q.getAttribute('aria-controls')).hidden=!o});if(f)x.focus()}
+  tabs.forEach(function(x,i){x.addEventListener('click',function(){act(x)});x.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();act(tabs[(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length],true)}})});
+})();
+
+(function(){
+  var N=[['Bleu façade','#0878a8','#8fc34a','Le bois brut, le métal patiné et le blanc cassé réchauffent un mur bleu. Une touche d’ocre suffit pour le réveiller.'],
+  ['Vert jardin','#2f7a4d','#f0b43c','Le rotin, la terre cuite et le laiton vont bien avec le vert. Gardez les grandes pièces dans des tons naturels.'],
+  ['Terre cuite','#a8481f','#5fc0c4','Sur un mur chaud, le bleu canard et le bois clair apportent de l’équilibre. Le noir mat souligne les formes.'],
+  ['Prune','#7a3157','#c5d86d','Le prune aime les matières douces, le doré discret et le gris. Un seul objet clair attire tout de suite l’œil.'],
+  ['Moutarde','#866100','#7fb7e6','Le bleu nuit et le bois foncé calment le jaune. Le blanc le rend plus léger.'],
+  ['Gris zinc','#55626a','#f08a4b','Le gris accepte presque tout. C’est le bon fond pour une pièce forte, en couleur ou en métal.']];
+  var z=document.getElementById('nu'),r=document.documentElement;
+  function set(i){var n=N[i];r.style.setProperty('--lead',n[1]);r.style.setProperty('--cam',n[2]);document.getElementById('c-t').textContent=n[0];document.getElementById('c-p').textContent=n[3];[].forEach.call(z.children,function(b,k){b.setAttribute('aria-pressed',k===i)})}
+  N.forEach(function(n,i){var b=document.createElement('button');b.type='button';b.textContent=n[0];b.style.background=n[1];b.addEventListener('click',function(){set(i)});z.appendChild(b)});set(0);
+})();
+</script>
+</body></html>
