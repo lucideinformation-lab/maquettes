@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ami Chien, toilettage à Montpellier (maquette)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--eau:#c9e6e2;--nuit:#14344a;--spitz:#d8792b;--mousse:#fffdf8;--langue:#f3b9ac}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 Figtree,system-ui,sans-serif;color:var(--nuit);background:var(--mousse);padding-bottom:78px}
+h1,h2,h3{font-family:Grandstander,sans-serif;font-weight:800;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(1.8rem,5vw,2.7rem);margin-bottom:.6em}
+h3{font-size:1.25rem;margin-bottom:.3em}
+a{color:inherit}
+.w{max-width:1060px;margin:auto;padding:0 20px}
+section{padding:60px 0}
+.demo{background:var(--nuit);color:#fff;text-align:center;font-size:.85rem;padding:8px 16px}
+.hero{background:var(--eau);position:relative;overflow:hidden;padding:36px 0 90px}
+.hero .w{display:grid;gap:12px;position:relative}
+.hero h1{font-size:clamp(3.4rem,16vw,7rem);line-height:.9;margin-bottom:.22em}
+.hero p.a{font-size:1.22rem;line-height:1.45;max-width:25em}
+.q{font:600 1.15rem/1.35 Grandstander,sans-serif;margin:18px 0 4px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:26px;text-decoration:none;font-weight:600;background:var(--nuit);color:#fff;border:2px solid var(--nuit)}
+.b.s{background:transparent;color:var(--nuit)}
+.b:hover{background:#0b2131;color:#fff}
+:focus-visible{outline:3px solid var(--spitz);outline-offset:3px}
+.ecume{position:absolute;left:0;right:0;bottom:-1px;height:44px;background:radial-gradient(circle at 26px 44px,var(--mousse) 25px,transparent 26px) 0 0/52px 44px repeat-x}
+.chien{width:100%;max-width:400px;margin:auto;display:block}
+.jour{margin-top:22px}
+.jour div{background:var(--langue);border-radius:26px;padding:18px 24px;display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline}
+.jour strong{font:800 1.35rem Grandstander,sans-serif}
+.deux{display:grid;gap:30px}
+.ex{font-size:.9rem;opacity:.8;margin-top:14px}
+.guide{background:var(--nuit);color:#fff;overflow:hidden}
+.guide .ch{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.guide button{min-height:56px;padding:8px 12px;border-radius:18px;border:2px solid var(--eau);background:none;color:#fff;font:600 1rem/1.2 Figtree,sans-serif;cursor:pointer}
+.guide button[aria-pressed=true]{background:var(--eau);color:var(--nuit)}
+.res{background:var(--mousse);color:var(--nuit);border-radius:26px;padding:24px;display:grid;gap:8px}
+.res ul{padding-left:20px}
+.pre{list-style:none;padding:0}
+.pre li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:15px 0;border-bottom:2px dashed #9cc7c1}
+.pre b{font:600 1.15rem Grandstander,sans-serif}
+.pre small{grid-column:1/-1;font-size:.98rem}
+.avis{background:var(--eau)}
+.avis .g{display:grid;gap:18px}
+.avis blockquote{background:var(--mousse);border-radius:26px 26px 26px 4px;padding:22px;font:600 1.18rem/1.4 Grandstander,sans-serif}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ph{border:2px dashed #7fb1ab;border-radius:26px;min-height:170px;display:grid;place-items:center;text-align:center;padding:14px;background:#eef7f5}
+.ck{list-style:none;padding:0;display:grid;gap:10px}
+.ck label{display:flex;gap:14px;align-items:center;min-height:44px;cursor:pointer}
+.ck input{width:24px;height:24px;flex:none;accent-color:var(--nuit)}
+.ck input:checked+span{text-decoration:line-through;opacity:.65}
+table{width:100%;border-collapse:collapse}
+td{padding:11px 14px;border-bottom:1px solid #cfe3e0}
+td:last-child{text-align:right}
+tr.on td{background:var(--langue);font-weight:600;border:0}
+tr.on td:first-child{border-radius:16px 0 0 16px}tr.on td:last-child{border-radius:0 16px 16px 0}
+footer{background:var(--nuit);color:#fff;padding:36px 0;font-size:.95rem}
+.bar{position:fixed;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:9px;background:var(--mousse);border-top:1px solid #cfe3e0;z-index:9}
+.bar .b{padding:0}
+@media(min-width:820px){
+body{padding-bottom:0}.bar{display:none}section{padding:88px 0}.hero{padding:56px 0 110px}
+.hero .w{grid-template-columns:1.15fr 1fr;align-items:center}
+.jour{padding-bottom:0}.deux{grid-template-columns:1fr 1fr;gap:64px}
+.avis .g{grid-template-columns:repeat(3,1fr)}.photos{grid-template-columns:repeat(4,1fr)}.ph{min-height:220px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration : proposition de site, non officielle</div>
+<header class="hero"><div class="w">
+<div>
+<h1>Ami Chien</h1>
+<p class="a">Salon de toilettage au 18 rue du Faubourg Boutonnet, à Montpellier. Bain, démêlage, coupe adaptée à la race et finition aux ciseaux.</p>
+<p class="q">« Toiletteuse très sympathique et très douce avec les animaux. »</p>
+<p>Avis Google. Note du salon : 4,6 sur 5 (112 avis)</p>
+<div class="btns"><a class="b" href="tel:+33467633102">Appeler</a><a class="b s" href="https://www.google.com/maps/dir/?api=1&destination=Ami+Chien+18+Rue+du+Faubourg+Boutonnet+Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+</div>
+<svg class="chien" id="c" viewBox="0 0 400 340" role="img" aria-label="Dessin d'un chien dans son bain moussant"></svg>
+</div><div class="ecume"></div></header>
+
+<div class="jour w" aria-live="polite"><div><strong id="et">Horaires du jour</strong><span id="det"></span></div></div>
+
+<section><div class="w deux">
+<h2>Petits, moyens et gros chiens, chacun à son rythme</h2>
+<div><p>Chez Ami Chien, l’hygiène du chien passe d’abord par un bain avec un shampoing adapté à son poil. Viennent ensuite le séchage, le démêlage et le brossage, puis une coupe adaptée à la race. Le salon propose aussi un choix d’accessoires pour chiens et chats.</p>
+<p class="ex">Texte d’exemple, à remplacer par le vôtre (votre parcours, votre façon de travailler avec les chiens inquiets).</p></div>
+</div></section>
+
+<section class="guide"><div class="w deux">
+<div><h2>Quel poil a votre chien ?</h2>
+<p>Choisissez, et voyez ce que vous pouvez demander au salon.</p>
+<div class="ch" id="g"></div></div>
+<div class="res" aria-live="polite"><svg id="m" viewBox="60 60 280 215" style="width:100%;max-width:230px;margin:auto" aria-hidden="true"></svg><h3 id="rt"></h3><ul id="rl"></ul><p class="ex" style="margin:6px 0 12px">Indications générales, à valider avec la toiletteuse.</p><a class="b" href="tel:+33467633102">Appeler pour réserver</a></div>
+</div></section>
+
+<section id="soins"><div class="w">
+<h2>Les soins du salon</h2>
+<ul class="pre">
+<li><b>Bain</b><span>— €</span><small>Shampoing adapté au poil, séchage, démêlage et brossage.</small></li>
+<li><b>Coupe selon la race</b><span>— €</span><small>Coupe adaptée, finition aux ciseaux.</small></li>
+<li><b>Tonte</b><span>— €</span><small>Longueur à choisir ensemble (à compléter).</small></li>
+<li><b>Épilation et trimming</b><span>— €</span><small>Pour les poils qui s’épilent plutôt qu’ils ne se coupent.</small></li>
+<li><b>Coupe des griffes</b><span>— €</span><small>Seule ou avec un toilettage (à compléter).</small></li>
+<li><b>Nettoyage des yeux</b><span>— €</span><small>Détail du soin (à compléter).</small></li>
+<li><b>Accessoires</b><span>— €</span><small>Pour les chiens et les chats, en vente au salon.</small></li>
+</ul>
+<p class="ex">Tarifs par taille de chien (à compléter).</p>
+</div></section>
+
+<section class="avis"><div class="w"><h2>Ce que disent les maîtres</h2><div class="g">
+<blockquote>« Très professionnelle, douce et agréable, je recommande vivement »</blockquote>
+<blockquote>« Elle ressort toujours avec un poil magnifique et tout doux après le bain »</blockquote>
+<blockquote>« Un excellent accueil, un bon travail soigné, endroit agréable pour nos amis les chiens »</blockquote>
+</div><p class="ex">Extraits d’avis publiés sur Google.</p></div></section>
+
+<section><div class="w deux">
+<div><h2>Avant le rendez-vous</h2><p>Une petite liste à cocher, pour que l’appel et la visite aillent vite.</p></div>
+<ul class="ck">
+<li><label><input type="checkbox"><span>Noter la race, l’âge et le poids de votre chien</span></label></li>
+<li><label><input type="checkbox"><span>Regarder s’il a des nœuds, et où</span></label></li>
+<li><label><input type="checkbox"><span>Penser à dire ce qui l’inquiète (séchoir, griffes, bain)</span></label></li>
+<li><label><input type="checkbox"><span>Choisir une photo de la coupe que vous aimez</span></label></li>
+<li><label><input type="checkbox"><span>Signaler un souci de peau ou un traitement</span></label></li>
+</ul></div>
+<div class="w photos" style="margin-top:52px"><div class="ph">Votre photo ici<br>avant</div><div class="ph">Votre photo ici<br>après</div><div class="ph">Votre photo ici<br>le salon</div><div class="ph">Votre photo ici<br>les accessoires</div></div>
+</section>
+
+<section id="venir" style="padding-top:0"><div class="w deux">
+<div><h2>Horaires</h2><table id="h"></table><p class="ex">L’ouverture du lundi varie selon les annuaires (9 h ou 13 h) : à confirmer. Congés (à compléter).</p></div>
+<div><h2>Venir au salon</h2>
+<p><b>18 rue du Faubourg Boutonnet, Montpellier</b></p>
+<p>Au début du faubourg, côté centre-ville. Arrêts de tram à proximité : Place Albert 1er et Louis Blanc. Stationnement (à compléter).</p>
+<p style="margin:16px 0 20px">Téléphone : <a href="tel:+33467633102">04 67 63 31 02</a></p>
+<a class="b" href="https://www.google.com/maps/search/?api=1&query=Ami+Chien+18+Rue+du+Faubourg+Boutonnet+Montpellier" target="_blank" rel="noopener">Voir sur Google Maps</a></div>
+</div></section>
+
+<footer><div class="w"><p><b>Ami Chien</b>, 18 rue du Faubourg Boutonnet, Montpellier</p><p>Maquette de démonstration réalisée par Célian Khadri. Mentions légales (à compléter).</p></div></footer>
+<div class="bar"><a class="b" href="tel:+33467633102">Appeler</a><a class="b s" href="https://www.google.com/maps/dir/?api=1&destination=Ami+Chien+18+Rue+du+Faubourg+Boutonnet+Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+<script>
+const $=i=>document.getElementById(i),J=['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'],
+d=[[540,1080]],H=[[],d,d,d,d,d,[]],F=['01-01','05-01','05-08','07-14','08-15','11-01','11-11','12-25'],
+f=m=>(m/60|0)+' h'+(m%60?' '+m%60:''),pl=a=>a.length?a.map(x=>f(x[0])+' à '+f(x[1])).join(' et '):'Fermé';
+function maj(){
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value])),
+j=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=p.hour*60+ +p.minute,o=H[j].find(x=>m>=x[0]&&m<x[1]),n=H[j].find(x=>m<x[0]);
+if(F.includes(p.month+'-'+p.day)){$('et').textContent='Aujourd’hui : jour férié';$('det').textContent='Appelez avant de venir.'}
+else{$('et').textContent='Aujourd’hui : '+(o?'ouvert':'fermé');
+let k=j,i=0;do{k=(k+1)%7;i++}while(!H[k].length);
+$('det').textContent=o?'Jusqu’à '+f(o[1])+'.':n?'Ouverture à '+f(n[0])+'.':'Prochaine ouverture : '+(i==1?'demain':J[k].toLowerCase())+' à '+f(H[k][0][0])+'.'}
+$('h').innerHTML=[1,2,3,4,5,6,0].map(x=>`<tr${x==j?' class="on"':''}><td>${J[x]}</td><td>${pl(H[x])}</td></tr>`).join('')}
+maj();setInterval(maj,6e4);
+const N='#14344a',tour=(cx,cy,rx,ry,n,r)=>Array.from({length:n},(_,i)=>{const a=i/n*6.283;return `<circle cx="${cx+rx*Math.cos(a)}" cy="${cy+ry*Math.sin(a)}" r="${r}"/>`}).join('');
+function tete(k){const c=k.c,cx=200,cy=165;
+let poil=k.t=='long'?`<path d="M118 130c-22 60-20 110-6 140l18-22 14 26 18-22 20 24 18-24 18 24 20-24 18 22 14-26 18 22c14-30 16-80-6-140z" fill="${c}"/>`:k.t=='frise'?`<g fill="${c}">${tour(cx,cy,82,78,16,25)}</g>`:k.t=='dur'?`<path fill="${c}" d="${Array.from({length:44},(_,i)=>{const a=i/44*6.283,r=i%2?84:110;return (i?'L':'M')+(cx+r*Math.cos(a)).toFixed(0)+' '+(cy+r*.95*Math.sin(a)).toFixed(0)}).join('')}z"/>`:'';
+return `<path d="M128 118 112 62l58 28zM272 118l16-56-58 28z" fill="${c}"/>${poil}<ellipse cx="200" cy="165" rx="86" ry="80" fill="${c}"/><ellipse cx="200" cy="196" rx="46" ry="36" fill="#fff6e6"/><circle cx="166" cy="150" r="9" fill="${N}"/><circle cx="234" cy="150" r="9" fill="${N}"/><circle cx="169" cy="147" r="3" fill="#fff"/><circle cx="237" cy="147" r="3" fill="#fff"/><path d="M186 176h28c4 0 4 6-14 16-18-10-18-16-14-16z" fill="${N}"/><path d="M200 190v10m-20 0c6 10 14 10 20 0 6 10 14 10 20 0" fill="none" stroke="${N}" stroke-width="4" stroke-linecap="round"/><path d="M191 207c0 24 18 24 18 0z" fill="#e58a7c"/>`}
+const K=[{n:'Long',t:'long',c:'#d9a35c',l:['Bain et démêlage complet','Brossage après le séchage','Finition aux ciseaux']},{n:'Frisé',t:'frise',c:'#c98b5a',l:['Bain et séchage','Coupe adaptée à la race','Finition aux ciseaux']},{n:'Dur',t:'dur',c:'#b9a58c',l:['Épilation ou trimming','Bain avec shampoing adapté','Conseil personnalisé']},{n:'Court',t:'court',c:'#c4814a',l:['Bain avec shampoing adapté','Brossage','Coupe des griffes']}];
+$('g').innerHTML=K.map(k=>`<button type="button">Poil ${k.n.toLowerCase()}</button>`).join('');
+const B=[...$('g').children];function ch(i){B.forEach((b,k)=>b.setAttribute('aria-pressed',k==i));$('m').innerHTML=tete(K[i]);$('rt').textContent='Poil '+K[i].n.toLowerCase()+' : à demander';$('rl').innerHTML=K[i].l.map(x=>`<li>${x}</li>`).join('')}
+B.forEach((b,i)=>b.onclick=()=>ch(i));ch(0);
+$('c').innerHTML=`<g fill="#fff" opacity=".85"><circle cx="50" cy="90" r="16"/><circle cx="352" cy="60" r="22"/><circle cx="330" cy="120" r="9"/><circle cx="80" cy="40" r="9"/><circle cx="26" cy="150" r="8"/></g>`+tete({t:'frise',c:'#d8792b'})+`<g fill="#fff"><circle cx="176" cy="70" r="22"/><circle cx="208" cy="58" r="26"/><circle cx="236" cy="74" r="18"/></g><path d="M40 238h320l-26 84a18 18 0 0 1-17 12H83a18 18 0 0 1-17-12z" fill="${N}"/><g fill="#fff">${[50,84,120,158,196,234,272,310,346].map((x,i)=>`<circle cx="${x}" cy="${238-(i%2)*8}" r="${20+i%3*3}"/>`).join('')}</g>`;
+</script>
+</body>
+</html>
