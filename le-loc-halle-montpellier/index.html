@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Le Loc’Halle, primeur et épicerie fine à Montpellier (maquette)</title>
+<meta name="description" content="Maquette de démonstration pour Le Loc’Halle, primeur, crèmerie et épicerie fine, 6 place Carnot à Montpellier.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--prune:#5a2338;--ardoise:#37413f;--store:#b9cdbd;--rose:#f7e8df;--papier:#fffaf5;--tomate:#bd3f25;--ink:#2a2023;--filet:#e3cdc1}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--ink);font:400 17px/1.6 Mulish,system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,44px);color:var(--prune)}p{margin:0 0 1em}a{color:inherit}
+.w{max-width:1060px;margin:0 auto;padding:0 22px}
+.demo{background:var(--prune);color:#fff;text-align:center;font-size:14px;line-height:1.4;padding:9px 16px}
+.devanture{background:var(--rose);position:relative;overflow:hidden;text-align:center}
+.auvent{display:block;width:100%;height:66px}
+.devanture .w{padding-top:30px}
+.plaque{background:var(--ardoise);color:#f7efe2;border-radius:50%;max-width:720px;margin:0 auto;padding:clamp(40px,8vw,74px) 26px;box-shadow:inset 0 0 0 5px var(--ardoise),inset 0 0 0 7px #f7efe2}
+.plaque p{margin:0;font:400 clamp(16px,2.4vw,21px)/1.35 Marcellus,serif}
+h1{font-size:clamp(46px,10.5vw,104px);line-height:1;margin:6px 0 10px}
+.acc{font:400 clamp(23px,3.6vw,32px)/1.25 Marcellus,serif;color:var(--prune);margin:28px auto 8px;max-width:22em}
+.note{margin:0 0 20px}.note b{font-weight:800}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border-radius:28px;font-weight:800;text-decoration:none;border:2px solid var(--prune);color:var(--prune)}
+.b1{background:var(--prune);color:#fff}
+a:focus-visible,button:focus-visible,label:focus-within{outline:3px solid var(--tomate);outline-offset:3px}
+.etal{display:block;width:100%;max-width:900px;margin:30px auto 0}
+.info{background:var(--ardoise);color:#fff}
+.info .w{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+.statut b{display:block;font-size:19px;line-height:1.3}.statut{border-left:6px solid #e58a72;padding-left:14px}.statut.ouvert{border-color:#9ed3a4}
+section{padding:62px 0}
+.duo{display:grid;gap:28px}.duo p{max-width:62ch}
+.ex{color:#6b5a5e;font-size:15px}
+.fond{background:var(--rose)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 12px;margin:22px -4px 8px;scrollbar-width:thin}
+.tabs button{font:800 15px Mulish,sans-serif;border:2px solid var(--ardoise);background:none;color:var(--ardoise);border-radius:50%/50%;min-height:52px;padding:10px 24px;white-space:nowrap;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ardoise);color:#fff}
+.liste{list-style:none;margin:0;padding:0}.liste li{display:flex;justify-content:space-between;gap:20px;padding:15px 4px;border-bottom:1px solid var(--filet)}
+.liste small{display:block;color:#6b5a5e;font-size:15px}.liste span:last-child{white-space:nowrap}
+.fond .liste li{border-color:#dcbfb0}
+.arr{background:var(--ardoise);color:#fbf5ea;border-radius:6px;padding:28px 24px}.arr h3{font-size:27px;margin-bottom:12px}.arr ul{list-style:none;margin:0;padding:0}.arr li{padding:11px 0;border-bottom:1px solid #64716e;display:flex;justify-content:space-between;gap:16px}.arr p{margin:16px 0 0;font-size:15px}
+.courses{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin:20px 0;padding:0;border:0}
+.courses label{display:flex;align-items:center;gap:12px;background:var(--papier);border:1px solid var(--filet);border-radius:6px;padding:12px 14px;min-height:50px;cursor:pointer}
+.courses input{width:21px;height:21px;accent-color:var(--prune);flex:none;margin:0}
+.res{font-weight:600;min-height:3.2em}
+.avis{display:grid;gap:26px;margin-top:26px}.avis blockquote{margin:0;font:400 25px/1.3 Marcellus,serif}
+.photos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px}
+.ph{background:var(--rose);border:1px dashed var(--prune);border-radius:6px;min-height:160px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;font-size:15px;line-height:1.35}.ph b{display:block}
+table{border-collapse:collapse;width:100%;margin-top:18px}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--filet);font-weight:400;vertical-align:top}td{text-align:right;white-space:pre}.auj th,.auj td{background:var(--store);font-weight:800}
+footer{background:var(--prune);color:#fbe9e2;padding:36px 0;font-size:15px}footer p{margin:0 0 6px}
+.barre{position:fixed;left:0;right:0;bottom:0;z-index:9;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--papier);border-top:1px solid var(--filet)}.barre .b{padding:8px}
+@media(max-width:759px){.plaque{border-radius:46%/50%;margin:0 -8px}.etal{width:150%;margin-left:-25%;max-width:none}}
+@media(min-width:760px){body{padding-bottom:0}.barre{display:none}.duo{grid-template-columns:1fr 1fr;gap:56px}.avis{grid-template-columns:repeat(3,1fr);gap:40px}.photos{grid-template-columns:repeat(4,1fr)}section{padding:84px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration — proposition de site, non officielle</div>
+<header class="devanture">
+  <svg class="auvent" aria-hidden="true"><defs><pattern id="av" width="88" height="66" patternUnits="userSpaceOnUse"><path d="M0 0H44V44a22 20 0 0 1-44 0Z" fill="#b9cdbd"/><path d="M44 0H88V44a22 20 0 0 1-44 0Z" fill="#fffaf5"/><path d="M0 44a22 20 0 0 0 44 0a22 20 0 0 0 44 0" fill="none" stroke="#37413f" stroke-opacity=".25" stroke-width="1.5"/></pattern></defs><rect width="100%" height="66" fill="url(#av)"/></svg>
+  <div class="w">
+    <div class="plaque"><p>Primeur, crèmerie</p><h1>Le Loc’Halle</h1><p>Produits de la mer et du terroir, épicerie fine</p></div>
+    <p class="acc">Un peu d’Ailleurs, surtout d’Ici !</p>
+    <p class="note"><b>4,8/5</b> sur Google, 20 avis. « Belle découverte ! »</p>
+    <div class="cta"><a class="b b1" href="tel:+33467648911">Appeler</a><a class="b" href="https://www.google.com/maps/dir/?api=1&amp;destination=Le+Loc%27Halle+6+Place+Carnot+34000+Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+  </div>
+  <svg class="etal" viewBox="0 0 900 190" aria-hidden="true">
+    <defs>
+      <g id="pomme"><circle r="21" fill="#bd3f25"/><path d="M-3-19c1-8 5-12 10-13" fill="none" stroke="#4a3426" stroke-width="3" stroke-linecap="round"/><circle cx="-7" cy="-7" r="5" fill="#fff" fill-opacity=".3"/></g>
+      <g id="orange"><circle r="21" fill="#e58a2a"/><circle cx="2" cy="-15" r="3" fill="#6f7f3a"/><circle cx="-8" cy="-5" r="5" fill="#fff" fill-opacity=".28"/></g>
+      <g id="salade"><path d="M-30 6c-6-18 6-30 16-27 4-12 24-12 28 0 12-3 22 9 16 27-10 16-50 16-60 0Z" fill="#7d9b4e"/><path d="M0 14V-20M-4 8-17-9M4 8 17-9" fill="none" stroke="#c9d8a2" stroke-width="3" stroke-linecap="round"/></g>
+      <g id="auber"><ellipse rx="17" ry="25" fill="#4b2347"/><path d="M-11-19c6-9 16-9 22 0-7 6-15 6-22 0Z" fill="#6f8a45"/><ellipse cx="-6" cy="-1" rx="3.5" ry="9" fill="#fff" fill-opacity=".25"/></g>
+      <g id="caisse"><path d="M0 0H200V62H0Z" fill="#b98652"/><path d="M0 0H200V8H0ZM0 28H200V33H0ZM0 56H200V62H0Z" fill="#8f6236"/><path d="M12 0V62M188 0V62" stroke="#8f6236" stroke-width="8"/></g>
+    </defs>
+    <g><use href="#pomme" x="58" y="98"/><use href="#pomme" x="100" y="92"/><use href="#pomme" x="142" y="98"/><use href="#pomme" x="184" y="93"/><use href="#pomme" x="80" y="116"/><use href="#pomme" x="122" y="116"/><use href="#pomme" x="164" y="116"/></g>
+    <g><use href="#salade" x="284" y="104"/><use href="#salade" x="340" y="98"/><use href="#salade" x="396" y="104"/></g>
+    <g><use href="#orange" x="498" y="98"/><use href="#orange" x="540" y="92"/><use href="#orange" x="582" y="98"/><use href="#orange" x="624" y="93"/><use href="#orange" x="520" y="116"/><use href="#orange" x="562" y="116"/><use href="#orange" x="604" y="116"/></g>
+    <g><use href="#auber" x="716" y="100"/><use href="#auber" x="756" y="94"/><use href="#auber" x="796" y="100"/><use href="#auber" x="836" y="95"/></g>
+    <use href="#caisse" x="22" y="122"/><use href="#caisse" x="240" y="122"/><use href="#caisse" x="460" y="122"/><use href="#caisse" x="678" y="122"/>
+    <path d="M0 187H900" stroke="#5a2338" stroke-width="6"/>
+  </svg>
+</header>
+<div class="info"><div class="w"><div class="statut" id="statut" role="status"><b id="st-t">Aujourd’hui</b><span id="st-s">Voir les horaires ci-dessous</span></div><div>6 place Carnot, 34000 Montpellier<br><a href="tel:+33467648911">04 67 64 89 11</a></div></div></div>
+<main>
+<section><div class="w duo">
+  <h2>L’épicerie de quartier de la place Carnot</h2>
+  <div><p>Le Loc’Halle réunit dans une petite boutique ce qu’on va d’habitude chercher à plusieurs endroits : les fruits et légumes, la crèmerie, les produits de la mer et du terroir, l’épicerie fine.</p>
+  <p>Les produits sont choisis d’abord pour leur goût et leurs qualités nutritionnelles. L’origine locale est privilégiée, en circuit court auprès de producteurs locaux.</p>
+  <p class="ex">Texte d’exemple, à compléter avec l’histoire de la boutique et le nom des producteurs.</p></div>
+</div></section>
+<section class="fond"><div class="w">
+  <h2>Les rayons</h2>
+  <div class="tabs" role="tablist" aria-label="Rayons">
+    <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Primeur</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Crèmerie</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Mer et terroir</button><button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Épicerie fine</button><button role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Boissons</button>
+  </div>
+  <div role="tabpanel" id="p1" aria-labelledby="t1"><ul class="liste"><li><span>Fruits de saison<small>Variétés et origines (à compléter)</small></span><span>— €</span></li><li><span>Légumes de saison<small>Variétés et origines (à compléter)</small></span><span>— €</span></li><li><span>Produits bio<small>Selon les arrivages (à confirmer)</small></span><span>— €</span></li></ul></div>
+  <div role="tabpanel" id="p2" aria-labelledby="t2" hidden><ul class="liste"><li><span>Fromages<small>Dont le fromage à la truffe cité par une cliente (à confirmer)</small></span><span>— €</span></li><li><span>Laitages<small>(à compléter)</small></span><span>— €</span></li><li><span>Œufs<small>(à compléter)</small></span><span>— €</span></li></ul></div>
+  <div role="tabpanel" id="p3" aria-labelledby="t3" hidden><ul class="liste"><li><span>Tielles<small>Citées dans un avis (à confirmer)</small></span><span>— €</span></li><li><span>Filets de truite des Pyrénées<small>Cités dans un avis (à confirmer)</small></span><span>— €</span></li><li><span>Charcuterie<small>(à compléter)</small></span><span>— €</span></li></ul></div>
+  <div role="tabpanel" id="p4" aria-labelledby="t4" hidden><ul class="liste"><li><span>Huile et olives<small>(à compléter)</small></span><span>— €</span></li><li><span>Miel et produits de la ruche<small>(à compléter)</small></span><span>— €</span></li><li><span>Pâtes, farines, légumes secs et biscuits<small>(à compléter)</small></span><span>— €</span></li><li><span>Bocaux et conserves<small>(à compléter)</small></span><span>— €</span></li></ul></div>
+  <div role="tabpanel" id="p5" aria-labelledby="t5" hidden><ul class="liste"><li><span>Vins<small>(à compléter)</small></span><span>— €</span></li><li><span>Boissons artisanales<small>(à compléter)</small></span><span>— €</span></li></ul></div>
+</div></section>
+<section><div class="w duo">
+  <div><h2>Ma liste de courses</h2><p style="margin-top:14px">Cochez ce qu’il vous faut, puis passez un coup de fil pour savoir ce qui est disponible.</p>
+  <fieldset class="courses" id="courses"><legend class="ex" style="padding:0 0 6px">Votre panier</legend>
+  <label><input type="checkbox" value="fruits">Fruits</label><label><input type="checkbox" value="légumes">Légumes</label><label><input type="checkbox" value="fromage">Fromage</label><label><input type="checkbox" value="œufs">Œufs</label><label><input type="checkbox" value="charcuterie">Charcuterie</label><label><input type="checkbox" value="produits de la mer">Produits de la mer</label><label><input type="checkbox" value="miel">Miel</label><label><input type="checkbox" value="vin">Vin</label></fieldset>
+  <p class="res" id="res" aria-live="polite">Votre liste est vide pour l’instant.</p><a class="b b1" href="tel:+33467648911">Appeler la boutique</a></div>
+  <div class="arr"><h3>Les arrivages de la semaine</h3><ul><li><span>Côté fruits</span><span>(à compléter)</span></li><li><span>Côté légumes</span><span>(à compléter)</span></li><li><span>Côté fromages</span><span>(à compléter)</span></li><li><span>Côté mer</span><span>(à compléter)</span></li></ul><p>Cette ardoise reprendrait les nouveautés que vous annoncez sur Facebook.</p></div>
+</div></section>
+<section class="fond"><div class="w">
+  <h2>Ce qu’en disent les clients</h2>
+  <div class="avis"><blockquote>« Meilleure épicerie de Montpellier ! »</blockquote><blockquote>« Des produits frais, de qualité, à des prix convenables. »</blockquote><blockquote>« Toujours souriants et pas avares de conseils »</blockquote></div>
+  <p class="ex" style="margin-top:22px">Extraits d’avis Google.</p>
+  </div></section>
+<section><div class="w"><h2>En images</h2><div class="photos" style="margin-top:22px"><div class="ph"><b>Votre photo ici</b>L’étal devant la boutique</div><div class="ph"><b>Votre photo ici</b>Le rayon fromages</div><div class="ph"><b>Votre photo ici</b>L’épicerie fine</div><div class="ph"><b>Votre photo ici</b>Un producteur</div></div></div></section>
+<section id="venir" style="padding-top:0"><div class="w duo">
+  <div><h2>Horaires</h2><table><tbody id="jours"></tbody></table><p class="ex" style="margin-top:12px">Horaires relevés sur Google, à confirmer : d’autres sites indiquent 9&nbsp;h&nbsp;30 le matin et 19&nbsp;h&nbsp;45 ou 20&nbsp;h le soir.</p></div>
+  <div><h2>Venir</h2><p style="margin-top:18px">6 place Carnot<br>34000 Montpellier</p><p>L’arrêt de tram Place Carnot est tout près de la boutique.</p><p><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=Le+Loc%27Halle+6+Place+Carnot+34000+Montpellier" target="_blank" rel="noopener">Voir sur Google Maps</a></p><p>Téléphone : <a href="tel:+33467648911">04 67 64 89 11</a><br>E-mail : <a href="mailto:lelochalle@gmx.fr">lelochalle@gmx.fr</a><br><a href="https://www.facebook.com/lelochalle/" target="_blank" rel="noopener">Page Facebook</a></p><p>Paiement : carte bancaire, espèces, titres restaurant (à confirmer)</p></div>
+</div></section>
+</main>
+<footer><div class="w"><p><strong>Le Loc’Halle</strong>, 6 place Carnot, 34000 Montpellier</p><p>Maquette de démonstration réalisée par Célian Khadri</p></div></footer>
+<nav class="barre" aria-label="Contact rapide"><a class="b b1" href="tel:+33467648911">Appeler</a><a class="b" href="https://www.google.com/maps/dir/?api=1&amp;destination=Le+Loc%27Halle+6+Place+Carnot+34000+Montpellier" target="_blank" rel="noopener">Itinéraire</a></nav>
+<script>
+var C=[['09:00','13:00'],['16:30','19:30']],H=[[['09:00','13:00']],[],C,C,C,C,C];
+(function(){
+  var J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+  var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+  var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=+p.hour*60+ +p.minute;
+  function mn(h){var a=h.split(':');return +a[0]*60+ +a[1]}
+  function fr(h){return h.replace(/^0/,'').replace(':00','\u00a0h').replace(':','\u00a0h\u00a0')}
+  function pl(l){return l.map(function(c){return fr(c[0])+' à\u00a0'+fr(c[1])}).join('\n')}
+  var tb=document.getElementById('jours');
+  [1,2,3,4,5,6,0].forEach(function(i){var r=document.createElement('tr');if(i===d)r.className='auj';
+    var a=document.createElement('th');a.scope='row';a.textContent=J[i].charAt(0).toUpperCase()+J[i].slice(1)+(i===d?' (aujourd\u2019hui)':'');
+    var b=document.createElement('td');b.textContent=H[i].length?pl(H[i]):'Fermé';r.appendChild(a);r.appendChild(b);tb.appendChild(r)});
+  var box=document.getElementById('statut'),t=document.getElementById('st-t'),s=document.getElementById('st-s');
+  var ferie=['1/1','1/5','8/5','14/7','15/8','1/11','11/11','25/12'].indexOf(p.day+'/'+p.month)>-1;
+  function prochain(){for(var k=1;k<8;k++){var j=(d+k)%7;if(H[j].length)return (k===1?'demain':J[j])+' à '+fr(H[j][0][0])}}
+  var ouv=null,sui=null;H[d].forEach(function(c){if(m>=mn(c[0])&&m<mn(c[1]))ouv=c;else if(m<mn(c[0])&&!sui)sui=c});
+  if(ferie){t.textContent='Aujourd\u2019hui : jour férié';s.textContent='Horaires à vérifier par téléphone';box.className='statut ferme'}
+  else if(ouv){t.textContent='Aujourd\u2019hui : ouvert';s.textContent='Jusqu\u2019à '+fr(ouv[1]);box.className='statut ouvert'}
+  else{t.textContent='Aujourd\u2019hui : fermé'+(H[d].length?' pour le moment':'');s.textContent='Ouvre '+(sui?'à '+fr(sui[0]):prochain());box.className='statut ferme'}
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function act(x,f){tabs.forEach(function(q){var o=q===x;q.setAttribute('aria-selected',o);q.tabIndex=o?0:-1;document.getElementById(q.getAttribute('aria-controls')).hidden=!o});if(f)x.focus()}
+  tabs.forEach(function(x,i){x.addEventListener('click',function(){act(x)});x.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();act(tabs[(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length],true)}})});
+})();
+
+document.getElementById('courses').addEventListener('change',function(){var l=[].map.call(this.querySelectorAll('input:checked'),function(i){return i.value});document.getElementById('res').textContent=l.length?'À demander : '+l.join(', ')+'.':'Votre liste est vide pour l’instant.'});
+</script>
+</body></html>
