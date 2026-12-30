@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cachou, prêt-à-porter féminin à Montpellier (maquette)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--mur:#e9dfcf;--clair:#f9f5ed;--reglisse:#26221f;--porte:#7c2328;--jasmin:#55663f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif;color:var(--reglisse);background:var(--clair);padding-bottom:72px}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(1.9rem,5vw,2.9rem);margin-bottom:.6em}
+h3{font-size:1.3rem}
+a{color:inherit}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+section{padding:64px 0}
+.demo{background:var(--porte);color:#fff;text-align:center;font-size:.85rem;padding:8px 16px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px;max-width:1080px;margin:auto}
+.nav b{font:400 1.5rem Gloock,serif}
+.nav div{display:none;gap:24px}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+.hero{background:var(--mur);padding:0;overflow:hidden}
+.hero .w{display:grid;gap:28px;padding-top:40px}
+.hero h1{font-size:clamp(4rem,19vw,8.5rem);line-height:.9;margin-bottom:.18em}
+.hero p.a{font-size:1.25rem;line-height:1.45;max-width:26em}
+.note{margin:18px 0 24px;padding-left:16px;border-left:3px solid var(--porte);max-width:30em}
+.note small{display:block;opacity:.8}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:2px;border:1.5px solid var(--reglisse);text-decoration:none;font:600 1rem "Instrument Sans",sans-serif;background:none;color:var(--reglisse);cursor:pointer}
+.b.p{background:var(--reglisse);color:#fff}
+.b:hover{background:var(--porte);border-color:var(--porte);color:#fff}
+:focus-visible{outline:3px solid var(--porte);outline-offset:3px}
+.hero svg{display:block;width:100%;height:auto;align-self:end}
+.jour{background:var(--reglisse);color:var(--clair);padding:22px 0}
+.jour .w{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+.jour strong{font:400 1.45rem Gloock,serif}
+.deux{display:grid;gap:32px}
+.ex{font-size:.88rem;opacity:.75;margin-top:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{min-height:46px;padding:0 18px;border:1.5px solid var(--reglisse);background:none;color:inherit;font:600 1rem "Instrument Sans",sans-serif;cursor:pointer;border-radius:2px}
+.tabs button[aria-selected=true]{background:var(--reglisse);color:#fff}
+.liste{list-style:none;padding:0;columns:1}
+.liste li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px dashed #a99a85;break-inside:avoid}
+.liste span:last-child{white-space:nowrap}
+.marques{background:var(--jasmin);color:#fff;overflow:hidden}
+.pas{display:flex;flex-wrap:wrap;gap:12px;padding:0;list-style:none;margin:8px 0 18px}
+.pas li{background:var(--reglisse);padding:10px 20px;border-radius:40px;font:400 1.15rem Gloock,serif}
+.mot{background:var(--mur)}
+fieldset{border:0;padding:0;margin-bottom:20px}
+legend{font-weight:600;margin-bottom:10px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch label{position:relative;cursor:pointer}
+.ch input{position:absolute;opacity:0}
+.ch span{display:flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--reglisse);border-radius:40px;background:var(--clair)}
+.ch input:checked+span{background:var(--porte);border-color:var(--porte);color:#fff}
+.ch input:focus-visible+span{outline:3px solid var(--porte);outline-offset:3px}
+.carte{background:var(--clair);padding:28px 24px;border:1.5px solid var(--reglisse);align-self:start}
+.carte p{font:400 1.45rem/1.35 Gloock,serif;margin:10px 0 20px}
+.avis{display:grid;gap:28px}
+.avis blockquote{font:400 1.45rem/1.32 Gloock,serif;padding-top:18px;border-top:3px solid var(--porte)}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:44px}
+.ph{background:var(--mur);min-height:170px;display:grid;place-items:center;text-align:center;padding:16px;border:1.5px dashed #8d7d67;font-size:.95rem}
+.ph:first-child{grid-column:1/-1;min-height:220px}
+table{width:100%;border-collapse:collapse}
+td{padding:11px 10px;border-bottom:1px solid #cfc2ad;vertical-align:top}
+td:last-child{text-align:right}
+tr.on{background:var(--reglisse);color:#fff;font-weight:600}
+footer{background:var(--reglisse);color:var(--clair);padding:36px 0;font-size:.95rem}
+.bar{position:fixed;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;z-index:9}
+.bar a{display:grid;place-items:center;min-height:60px;background:var(--porte);color:#fff;font-weight:600;text-decoration:none}
+.bar a+a{background:var(--reglisse)}
+@media(min-width:820px){
+body{padding-bottom:0}.bar{display:none}.nav div{display:flex}
+section{padding:92px 0}.hero{padding:0}
+.hero .w{grid-template-columns:1fr 1.05fr;padding-top:56px}.hero .t{padding-bottom:64px}
+.deux{grid-template-columns:1fr 1fr;gap:64px}.liste{columns:2;column-gap:56px}
+.avis{grid-template-columns:repeat(3,1fr)}
+.photos{grid-template-columns:2fr 1fr 1fr}.ph:first-child{grid-column:auto}.ph{min-height:260px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration : proposition de site, non officielle</div>
+<nav class="nav" aria-label="Menu"><b>Cachou</b><div><a href="#rayons">La boutique</a><a href="#marques">Les marques</a><a href="#mot">Avant de passer</a><a href="#venir">Horaires et accès</a></div></nav>
+
+<header class="hero"><div class="w">
+<div class="t">
+<h1>Cachou</h1>
+<p class="a">Prêt-à-porter féminin et accessoires, rue des Sœurs Noires, au cœur de Montpellier. Boutique indépendante depuis 1991.</p>
+<div class="note">« Aide judicieuse pour un mariage en juillet ! »<small>Avis Google. Note de la boutique : 4,2 sur 5 (11 avis)</small></div>
+<div class="btns"><a class="b p" href="tel:+33467607033">Appeler</a><a class="b" href="https://www.google.com/maps/dir/?api=1&destination=Boutique+Cachou+4+Rue+des+Soeurs+Noires+34000+Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+</div>
+<svg viewBox="0 0 560 430" role="img" aria-label="Dessin d'une devanture de pierre claire, avec une porte rouge et du jasmin grimpant">
+<rect width="560" height="430" fill="#d9cbb5"/>
+<g stroke="#c4b397" stroke-width="2"><path d="M0 60h560M0 130h150M0 200h30M130 200h40M0 270h30M130 270h40M0 340h30M130 340h40M70 0v60M220 0v60M390 0v60M150 60v40M500 60v40"/></g>
+<path d="M34 410V190a46 46 0 0 1 92 0v220z" fill="#7c2328"/><path d="M80 150v260M46 230h26v60H46zM88 230h26v60H88zM46 310h26v70H46zM88 310h26v70H88z" fill="none" stroke="#571518" stroke-width="3"/><circle cx="90" cy="300" r="4" fill="#e9c46a"/>
+<rect x="178" y="112" width="332" height="298" fill="#26221f"/><rect x="164" y="98" width="360" height="38" fill="#3a3430"/>
+<rect x="194" y="152" width="190" height="236" fill="#f4e3bd"/><rect x="400" y="152" width="94" height="258" fill="#ead3a2"/><path d="M412 280v44" stroke="#26221f" stroke-width="5"/>
+<path d="M206 184h166" stroke="#26221f" stroke-width="4"/>
+<g stroke="#26221f" stroke-width="2"><path d="M232 184v12M276 184v12M320 184v12M354 184v12"/></g>
+<path d="M220 196h24l-5 34 14 84h-42l14-84z" fill="#55663f"/><path d="M258 196h36l12 58-12 4-4-22v52h-28v-52l-4 22-12-4z" fill="#7c2328"/><path d="M308 196h24l-4 30 12 92h-40l12-92z" fill="#b98a52"/><path d="M344 196h22v110h-22z" fill="#8aa0a6"/>
+<path d="M206 356h70v32h-70z" fill="#a5763f"/><path d="M222 356c0-22 38-22 38 0" fill="none" stroke="#a5763f" stroke-width="5"/><path d="M300 388c0-16 8-22 20-16 10 6 26 6 34 16z" fill="#fff"/>
+<path d="M530 412c-14-70 16-120-6-190s-10-110-40-134-90 6-150-8" fill="none" stroke="#55663f" stroke-width="5"/>
+<path d="M160 412c10-60-12-110 4-170s0-100 26-138" fill="none" stroke="#55663f" stroke-width="5"/>
+<g id="f" fill="#55663f"></g><rect y="408" width="560" height="22" fill="#a99a85"/></svg>
+</div></header>
+
+<div class="jour" aria-live="polite"><div class="w"><strong id="et">Horaires du jour</strong><span id="det"></span></div></div>
+
+<section><div class="w deux">
+<h2>Une petite adresse de l’Écusson, loin des grandes enseignes</h2>
+<div><p>Derrière sa devanture de pierre, Cachou choisit ses pièces parmi des marques françaises et italiennes. Vêtements, sacs, baskets, foulards : la boutique mêle le quotidien et les grandes occasions, et prend le temps de conseiller.</p>
+<p class="ex">Texte d’exemple, à remplacer par le vôtre (votre histoire, votre façon de choisir les collections).</p></div>
+</div></section>
+
+<section id="rayons" style="padding-top:0"><div class="w">
+<h2>Dans la boutique</h2>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true">Vêtements</button><button role="tab" aria-selected="false">Sacs et accessoires</button><button role="tab" aria-selected="false">Chaussures</button></div>
+<ul class="liste" id="l" role="tabpanel"></ul>
+<p class="ex">Prix et pièces de la saison (à compléter).</p>
+</div></section>
+
+<section class="marques" id="marques"><div class="w">
+<h2>Les marques de l’automne-hiver</h2>
+<ul class="pas"><li>Hartford</li><li>Diega</li><li>Not Shy</li><li>0039 Italy</li><li>Roberta Pieri</li><li>Bella Jones</li><li>May June</li><li>Whyci</li><li>Jardin Privé</li><li>Siyu</li><li>Universel</li></ul>
+<p>Liste reprise de votre affiche d’octobre 2026 sur Instagram. Elle se mettrait à jour à chaque saison.</p>
+</div></section>
+
+<section class="mot" id="mot"><div class="w deux">
+<div><h2>Avant de passer</h2>
+<p style="margin-bottom:24px">Deux choix, et vous savez quoi demander en boutique ou au téléphone.</p>
+<fieldset><legend>C’est pour…</legend><div class="ch" id="q1"></div></fieldset>
+<fieldset><legend>Je cherche…</legend><div class="ch" id="q2"></div></fieldset></div>
+<div class="carte"><b>Votre demande</b><p id="ph" aria-live="polite"></p><a class="b p" href="tel:+33467607033">Appeler le 04 67 60 70 33</a></div>
+</div></section>
+
+<section><div class="w">
+<h2>Ce que disent les clientes</h2>
+<div class="avis"><blockquote>« Très bon choix de vêtements, toujours de très bon goût. »</blockquote><blockquote>« Merci mesdames pour votre accueil sympathique, je recommande et reviendrai ! »</blockquote><blockquote>« L’un des meilleurs endroits pour faire du shopping pour les vêtements féminins à Montpellier »</blockquote></div>
+<p class="ex">Extraits d’avis publiés sur Google.</p>
+<div class="photos"><div class="ph">Votre photo ici<br>la devanture</div><div class="ph">Votre photo ici<br>les portants</div><div class="ph">Votre photo ici<br>une tenue de la saison</div></div>
+</div></section>
+
+<section id="venir" style="background:var(--mur)"><div class="w deux">
+<div><h2>Horaires</h2><table id="h"></table><p class="ex">Jours fériés, soldes et congés (à compléter).</p></div>
+<div><h2>Venir</h2>
+<p><b>4 rue des Sœurs Noires, 34000 Montpellier</b></p>
+<p>Dans l’Écusson, tout près de l’église Saint-Roch et à quelques minutes à pied de la place de la Comédie (arrêt de tram Comédie).</p>
+<p style="margin:16px 0 22px">Téléphone : <a href="tel:+33467607033">04 67 60 70 33</a><br>Instagram : <a href="https://www.instagram.com/cachou.boutique/" target="_blank" rel="noopener">@cachou.boutique</a></p>
+<a class="b p" href="https://www.google.com/maps/search/?api=1&query=Boutique+Cachou+4+Rue+des+Soeurs+Noires+34000+Montpellier" target="_blank" rel="noopener">Voir sur Google Maps</a></div>
+</div></section>
+
+<footer><div class="w"><p><b>Cachou</b>, 4 rue des Sœurs Noires, 34000 Montpellier</p><p>Maquette de démonstration réalisée par Célian Khadri. Mentions légales (à compléter).</p></div></footer>
+<div class="bar"><a href="tel:+33467607033">Appeler</a><a href="https://www.google.com/maps/dir/?api=1&destination=Boutique+Cachou+4+Rue+des+Soeurs+Noires+34000+Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+<script>
+const $=i=>document.getElementById(i),J=['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'],
+d=[[600,780],[840,1140]],H=[[],[[840,1140]],d,d,d,d,d],
+F=['01-01','05-01','05-08','07-14','08-15','11-01','11-11','12-25'],
+f=m=>(m/60|0)+' h'+(m%60?' '+m%60:''),pl=a=>a.length?a.map(x=>f(x[0])+' à '+f(x[1])).join(' et '):'Fermé';
+function maj(){
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value])),
+j=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=p.hour*60+ +p.minute,o=H[j].find(x=>m>=x[0]&&m<x[1]),n=H[j].find(x=>m<x[0]);
+if(F.includes(p.month+'-'+p.day)){$('et').textContent='Aujourd’hui : jour férié';$('det').textContent='Appelez avant de passer.'}
+else{$('et').textContent='Aujourd’hui : '+(o?'ouvert':'fermé');
+let k=j,i=0;do{k=(k+1)%7;i++}while(!H[k].length);
+$('det').textContent=o?'Jusqu’à '+f(o[1])+'.':n?'Ouverture à '+f(n[0])+'.':'Prochaine ouverture : '+(i==1?'demain':J[k].toLowerCase())+' à '+f(H[k][0][0])+'.'}
+$('h').innerHTML=[1,2,3,4,5,6,0].map(x=>`<tr${x==j?' class="on"':''}><td>${J[x]}</td><td>${pl(H[x])}</td></tr>`).join('')}
+maj();setInterval(maj,6e4);
+const R=[['Tenues de la saison','Pulls, dont cachemire','Tenues de cérémonie','Autres pièces (à compléter)'],['Sacs','Foulards et écharpes','Ceintures','Bijoux','Collants et chaussettes'],['Baskets','Chaussures femme']],T=[...document.querySelectorAll('.tabs button')];
+function on(i){T.forEach((b,k)=>b.setAttribute('aria-selected',k==i));$('l').innerHTML=R[i].map(x=>`<li><span>${x}</span><span>— €</span></li>`).join('')}
+T.forEach((b,i)=>b.onclick=()=>on(i));on(0);
+const O=[['Un mariage','un mariage'],['Tous les jours','tous les jours'],['Le travail','le travail'],['Un cadeau','un cadeau']],P=[['Une tenue complète','une tenue complète'],['Un pull','un pull'],['Un sac','un sac'],['Des baskets','des baskets'],['Un foulard','un foulard']];
+const mk=(id,a)=>$(id).innerHTML=a.map((x,i)=>`<label><input type="radio" name="${id}" value="${x[1]}"${i?'':' checked'}><span>${x[0]}</span></label>`).join('');
+mk('q1',O);mk('q2',P);
+const v=n=>document.querySelector(`[name=${n}]:checked`).value,ec=()=>$('ph').textContent=`« Bonjour, je cherche ${v('q2')} pour ${v('q1')}. Qu’avez-vous en ce moment ? »`;
+document.addEventListener('change',ec);ec();
+$('f').innerHTML=[[528,380],[522,330],[534,280],[526,230],[518,180],[506,130],[480,92],[440,84],[400,90],[360,84],[164,370],[156,320],[166,270],[162,220],[170,170],[182,120]].map(([x,y],i)=>`<ellipse cx="${x-9}" cy="${y}" rx="11" ry="6" transform="rotate(${i*37} ${x} ${y})"/><ellipse cx="${x+9}" cy="${y+10}" rx="11" ry="6" transform="rotate(${i*53} ${x} ${y})"/><circle cx="${x}" cy="${y-6}" r="5" fill="#fff"/>`).join('');
+</script>
+</body>
+</html>
