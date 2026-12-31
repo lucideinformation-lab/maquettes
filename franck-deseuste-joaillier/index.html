@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Franck Deseuste, joaillier créateur à Montpellier (maquette de démonstration)</title>
+<meta name="description" content="Maquette de démonstration pour Franck Deseuste, joaillier créateur, 16 rue du Palais des Guilhem à Montpellier.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Tenor+Sans&display=swap" rel="stylesheet">
+<style>
+:root{--papier:#c7cfcc;--papier2:#dbe1de;--mine:#22292b;--trait:#5c696a;--or:#8a6414;--orclair:#e0b95c;--emeraude:#0c5a45;--blanc:#fbfcfa}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Spectral,Georgia,serif;font-size:1.1rem;line-height:1.6;color:var(--mine);background:var(--papier2);padding-bottom:76px}
+h1,h2,h3,.btn,.demo,button,.cote{font-family:"Tenor Sans",Optima,sans-serif;font-weight:400}
+h1,h2,h3{line-height:1.14;text-wrap:balance}
+h2{font-size:clamp(1.75rem,5vw,2.6rem);margin-bottom:.9rem}
+h3{font-size:1.3rem}
+a{color:inherit}
+.w{max-width:1060px;margin:0 auto;padding:0 20px}
+section{padding:60px 0;overflow:hidden}
+.demo{background:var(--mine);color:#fff;text-align:center;font-size:.9rem;padding:10px 16px}
+/* accueil : une planche de dessin de joaillier */
+.hero{background:var(--papier);overflow:hidden}
+.hero .w{display:grid;gap:8px;padding-top:40px;padding-bottom:36px}
+.hero h1{font-size:clamp(2.7rem,12vw,5.2rem);line-height:1}
+.hero .m{font-size:1.25rem;margin-top:12px;max-width:30ch}
+.note{margin-top:18px}
+.note b{font-family:"Tenor Sans";font-weight:400;font-size:1.35rem}
+blockquote{font-style:italic}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;text-decoration:none;border:1.5px solid var(--mine)}
+.b1{background:var(--mine);color:#fff}
+.btn:hover{background:var(--emeraude);border-color:var(--emeraude);color:#fff}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.planche{width:100%;max-width:500px;height:auto;justify-self:center;display:block}
+/* atelier */
+.atelier .w{display:grid;gap:30px}
+.etat{background:var(--blanc);padding:22px;border-top:4px solid var(--trait)}
+.etat.ouvert{border-color:var(--emeraude)}
+.etat strong{display:block;font-family:"Tenor Sans";font-weight:400;font-size:1.8rem;line-height:1.2}
+.etat.ouvert strong{color:var(--emeraude)}
+.petit{font-size:1rem;color:#48555a}
+.txt p{max-width:60ch}.txt p+p{margin-top:12px}
+/* étapes */
+.etapes{background:var(--blanc)}
+.etapes ol{list-style:none;padding:0;display:grid;gap:30px;margin-top:26px}
+.etapes svg{width:104px;height:104px;display:block;margin-bottom:10px}
+/* prestations */
+.liste{list-style:none;padding:0;max-width:760px}
+.liste li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:16px 0;border-bottom:1px solid #a9b4b1}
+.liste span{font-family:"Tenor Sans";font-size:1.15rem}
+.liste p{grid-column:1/-1}
+/* pierres */
+.pierres{background:var(--mine);color:#eef1ef}
+.pierres .g{display:grid;gap:26px;margin-top:22px}
+.boutons{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.boutons button{background:none;border:1.5px solid transparent;color:inherit;font-size:.92rem;cursor:pointer;padding:8px 2px;min-height:48px}
+.boutons button svg{width:100%;max-width:92px;display:block;margin:0 auto 8px}
+.boutons button[aria-pressed=true]{border-color:var(--orclair)}
+.fiche h3{font-size:1.7rem;margin-bottom:8px}
+.fiche p+p{margin-top:8px}
+.dur{height:8px;background:#46515a;margin:14px 0 6px;position:relative;max-width:420px}
+.dur i{position:absolute;inset:0 auto 0 0;background:var(--orclair)}
+/* bijoux de famille */
+.famille label{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-bottom:1px solid #a9b4b1;cursor:pointer;max-width:680px}
+.famille input{width:24px;height:24px;margin-top:3px;accent-color:var(--emeraude);flex:none}
+.photos{display:grid;gap:14px;margin-top:40px}
+.ph{height:210px;border:1.5px dashed var(--trait);display:grid;place-items:center;text-align:center;background:var(--papier);padding:14px}
+/* avis */
+.avis{background:var(--emeraude);color:#fff}
+.avis ul{list-style:none;padding:0;display:grid;gap:28px}
+.avis li{font-size:1.3rem;line-height:1.4;font-style:italic}
+.avis small{display:block;font-style:normal;font-size:1rem;margin-top:6px;color:#cfe3db}
+.infos .w{display:grid;gap:44px}
+table{border-collapse:collapse;width:100%;max-width:470px}
+td{padding:9px 8px;border-bottom:1px solid #a9b4b1;vertical-align:top}
+td:last-child{text-align:right}
+tr.auj td{background:var(--mine);color:#fff}
+.infos p+p{margin-top:12px}
+.infos .btn{margin-top:18px}
+footer{background:var(--mine);color:#dfe5e3;padding:30px 0;font-size:1rem}
+.barre{position:fixed;inset:auto 0 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:var(--blanc);border-top:1.5px solid var(--mine);z-index:5}
+.barre .btn{padding:8px}
+@media(min-width:860px){
+body{padding-bottom:0}.barre{display:none}
+section{padding:86px 0}
+.hero .w{grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding-top:50px;padding-bottom:50px}
+.planche{max-width:none}
+.atelier .w{grid-template-columns:1fr 340px;gap:70px;align-items:start}
+.etapes ol{grid-template-columns:repeat(3,1fr);gap:44px}
+.pierres .g{grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.photos{grid-template-columns:1fr 1.6fr 1fr}.ph{height:260px}
+.avis ul{grid-template-columns:repeat(3,1fr);gap:44px}
+.infos .w{grid-template-columns:1fr 1fr;gap:70px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration — proposition de site, non officielle</div>
+
+<header class="hero">
+ <div class="w">
+  <div>
+   <h1>Franck Deseuste</h1>
+   <p class="m">Joaillier créateur. Bijoux dessinés et fabriqués sur mesure, rue du Palais des Guilhem à Montpellier.</p>
+   <p class="note"><b>4,6 / 5</b> sur Google, 11 avis</p>
+   <blockquote>« Un travail exceptionnel d'une très haute technicité. »</blockquote>
+   <div class="btns"><a class="btn b1" href="tel:+33643330308">Appeler</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Deseuste+Franck+16+Rue+du+Palais+des+Guilhem+34000+Montpellier">Itinéraire</a></div>
+  </div>
+  <svg class="planche" viewBox="0 0 500 440" role="img" aria-label="Dessin d'une bague vue de face et de sa pierre vue de dessus, comme sur une planche de joaillier">
+   <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f6e2a8"/><stop offset=".45" stop-color="#d0a03c"/><stop offset="1" stop-color="#8a6414"/></linearGradient></defs>
+   <g stroke="#8d9a98" stroke-width="1" stroke-dasharray="7 6"><path d="M190 14V430M20 268H372"/></g>
+   <!-- anneau -->
+   <ellipse cx="200" cy="284" rx="124" ry="124" fill="none" stroke="#7f8b89" stroke-width="22" opacity=".35"/>
+   <circle cx="190" cy="268" r="118" fill="none" stroke="url(#g)" stroke-width="22"/>
+   <circle cx="190" cy="268" r="129" fill="none" stroke="#5f4308" stroke-width="1.4"/><circle cx="190" cy="268" r="107" fill="none" stroke="#5f4308" stroke-width="1.4"/>
+   <path d="M96 210a110 110 0 0 1 28-36" fill="none" stroke="#fffbe9" stroke-width="5" stroke-linecap="round"/>
+   <!-- chaton et pierre de profil -->
+   <path d="M142 158l20-60h56l20 60" fill="none" stroke="url(#g)" stroke-width="9" stroke-linejoin="round"/>
+   <g stroke="#063b2d" stroke-width="1.6" stroke-linejoin="round"><path d="M128 88l24-32h76l24 32-62 66z" fill="#12795c"/><path d="M128 88h124l-24-32h-76z" fill="#2f9c7b"/><path d="M152 56l14 32 24-32 24 32 14-32" fill="#7cc9ad"/><path d="M166 88l24 66 24-66z" fill="#0c5a45"/></g>
+   <path d="M140 80l-7 26M240 80l7 26" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+   <!-- cotes -->
+   <g stroke="#22292b" stroke-width="1.3" fill="none"><path d="M83 268h214M83 262v12M297 262v12M128 30h124M128 24v12M252 24v12"/></g>
+   <!-- pierre vue de dessus -->
+   <g transform="translate(410 128)" stroke="#063b2d" stroke-width="1.6" stroke-linejoin="round"><path d="M-36-62h72l22 22v80l-22 22h-72l-22-22v-80z" fill="#12795c"/><path d="M-28-46h56l14 14v64l-14 14h-56l-14-14v-64z" fill="#2f9c7b"/><path d="M-20-30h40l8 8v44l-8 8h-40l-8-8v-44z" fill="#7cc9ad"/><path d="M-36-62l16 32M36-62l-16 32M58-40l-30 18M58 40l-30-18M36 62L20 30M-36 62l16-32M-58 40l30-18M-58-40l30 18" fill="none"/></g>
+   <g stroke="#22292b" stroke-width="1.3"><path d="M352 212h116M352 206v12M468 206v12"/></g>
+   <!-- nuancier de matières -->
+   <g stroke="#5c696a" stroke-width="1"><rect x="376" y="268" width="92" height="30" fill="#d9b04c"/><rect x="376" y="304" width="92" height="30" fill="#e9edec"/><rect x="376" y="340" width="92" height="30" fill="#aab2b3"/></g>
+  </svg>
+ </div>
+</header>
+
+<section class="atelier">
+ <div class="w">
+  <div class="txt">
+   <h2>Un magasin et son atelier, au cœur de l'Écusson</h2>
+   <p>Franck Deseuste travaille au 16 rue du Palais des Guilhem depuis 1996. La boutique est aussi l'atelier : on y parle de son projet avec celui qui fabrique le bijou.</p>
+   <p>Il travaille l'or, l'argent et le platine, avec l'émeraude, le rubis, le saphir, et des pierres moins connues comme la tourmaline.</p>
+   <p class="petit">Texte d'exemple, à relire. Le parcours et la formation sont (à compléter) avec vous.</p>
+  </div>
+  <div class="etat" id="etat" aria-live="polite"><span>Aujourd'hui</span><strong id="etatT">Voir les horaires</strong><p id="etatD"></p><p class="petit">Horaires habituels, hors jours fériés et congés.</p></div>
+ </div>
+</section>
+
+<section class="etapes">
+ <div class="w">
+  <h2>Comment naît un bijou sur mesure</h2>
+  <ol>
+   <li><svg viewBox="0 0 100 100" fill="none" stroke="#22292b" stroke-width="2.4" aria-hidden="true"><path d="M12 22h50v34H34L22 68V56H12z"/><path d="M70 38h18v32h-8v11L68 70H46v-8"/></svg><h3>On en parle</h3><p>L'occasion, la personne qui le portera, le métal, la pierre, le budget.</p></li>
+   <li><svg viewBox="0 0 100 100" fill="none" stroke="#22292b" stroke-width="2.4" aria-hidden="true"><circle cx="44" cy="62" r="25"/><path d="M32 40l6-12h12l6 12"/><path d="M92 12L62 60l-4 14 11-9L98 17z" fill="#e0b95c"/></svg><h3>Il dessine</h3><p>Un dessin permet de voir le bijou avant de le fabriquer.</p></li>
+   <li><svg viewBox="0 0 100 100" fill="none" stroke="#22292b" stroke-width="2.4" aria-hidden="true"><circle cx="50" cy="60" r="30" stroke="#8a6414" stroke-width="8"/><path d="M34 22l8-12h16l8 12-16 16z" fill="#2f9c7b"/></svg><h3>Il fabrique</h3><p>La pièce est réalisée en métal précieux. Délais : (à compléter).</p></li>
+  </ol>
+ </div>
+</section>
+
+<section>
+ <div class="w">
+  <h2>Ce que fait l'atelier</h2>
+  <ul class="liste">
+   <li><span>Création sur mesure</span><b>— €</b><p>Bague de fiançailles ou autre bijou, à partir d'un dessin.</p></li>
+   <li><span>Transformation de bijoux</span><b>— €</b><p>Vos bijoux de famille peuvent servir de matière pour une nouvelle pièce.</p></li>
+   <li><span>Réparation</span><b>— €</b><p>Y compris sur des bijoux anciens. Demandez conseil à l'atelier.</p></li>
+  </ul>
+  <p class="petit" style="margin-top:14px">Liste et tarifs (à compléter), ou mention « sur devis » si vous préférez.</p>
+ </div>
+</section>
+
+<section class="pierres">
+ <div class="w">
+  <h2>Quelle pierre pour tous les jours ?</h2>
+  <p>Plus une pierre est dure, mieux elle résiste aux rayures. Touchez une pierre pour comparer.</p>
+  <div class="g"><div class="boutons" id="boutons"></div><div class="fiche" id="fiche" aria-live="polite"></div></div>
+ </div>
+</section>
+
+<section class="famille">
+ <div class="w">
+  <h2>Avant de passer à l'atelier</h2>
+  <p>Si vous voulez transformer ou réparer un bijou, cochez ce que vous avez déjà.</p>
+  <div style="margin-top:14px">
+   <label><input type="checkbox"><span>Les bijoux à transformer ou à réparer, même cassés ou dépareillés</span></label>
+   <label><input type="checkbox"><span>Leurs papiers, si vous les avez : facture, certificat de la pierre</span></label>
+   <label><input type="checkbox"><span>Une ou deux images de bijoux qui vous plaisent</span></label>
+   <label><input type="checkbox"><span>La taille de doigt, ou une bague qui va bien à la personne</span></label>
+   <label><input type="checkbox"><span>La date à laquelle vous en avez besoin et votre budget</span></label>
+  </div>
+  <div class="photos"><div class="ph">Votre photo ici<br>(l'établi)</div><div class="ph">Votre photo ici<br>(une création, en gros plan)</div><div class="ph">Votre photo ici<br>(la vitrine)</div></div>
+ </div>
+</section>
+
+<section class="avis">
+ <div class="w">
+  <h2>Avis de clients</h2>
+  <ul>
+   <li>« Il a effectué un très beau travail sur une bague ancienne »<small>Avis Google, août 2024</small></li>
+   <li>« il reste très peu d'artisans avec un tel niveau d'exigence »<small>Avis Google, août 2024</small></li>
+   <li>« Un professionnel accueillant et souriant »<small>Avis Google, mai 2022</small></li>
+  </ul>
+ </div>
+</section>
+
+<section class="infos">
+ <div class="w">
+  <div>
+   <h2>Horaires</h2>
+   <table id="horaires"><tbody></tbody></table>
+   <p class="petit" style="margin-top:12px">À confirmer : certains annuaires indiquent une ouverture sans pause le samedi.</p>
+  </div>
+  <div>
+   <h2>Venir</h2>
+   <p>16 rue du Palais des Guilhem, 34000 Montpellier</p>
+   <p>Dans le centre historique, à quelques pas de la place des Martyrs de la Résistance (la place de la Préfecture).</p>
+   <p>Téléphone : <a href="tel:+33643330308">06 43 33 03 08</a></p>
+   <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Deseuste+Franck+16+Rue+du+Palais+des+Guilhem+34000+Montpellier">Ouvrir dans Google Maps</a>
+  </div>
+ </div>
+</section>
+
+<footer><div class="w"><p>Franck Deseuste, 16 rue du Palais des Guilhem, 34000 Montpellier</p><p>Maquette de démonstration réalisée par Célian Khadri</p></div></footer>
+<nav class="barre" aria-label="Accès rapide"><a class="btn b1" href="tel:+33643330308">Appeler</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Deseuste+Franck+16+Rue+du+Palais+des+Guilhem+34000+Montpellier">Itinéraire</a></nav>
+
+<script>
+const J=['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
+const S=[[600,750],[840,1140]],H={0:[],1:S,2:S,3:[],4:S,5:S,6:S};
+const h=m=>Math.floor(m/60)+'h'+(m%60?String(m%60).padStart(2,'0'):'');
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=+p.hour*60+ +p.minute;
+(function(){
+ const e=document.getElementById('etat'),t=document.getElementById('etatT'),x=document.getElementById('etatD');
+ const c=H[d].find(r=>m>=r[0]&&m<r[1]);
+ if(c){e.classList.add('ouvert');t.textContent='Ouvert';x.textContent="Jusqu'à "+h(c[1])+'.';return}
+ t.textContent='Fermé en ce moment';
+ const n=H[d].find(r=>m<r[0]);
+ if(n){x.textContent="Ouvre aujourd'hui à "+h(n[0])+'.';return}
+ for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k].length){x.textContent='Ouvre '+(i===1?'demain':J[k].toLowerCase())+' à '+h(H[k][0][0])+'.';return}}
+})();
+document.querySelector('#horaires tbody').innerHTML=[1,2,3,4,5,6,0].map(k=>`<tr${k===d?' class="auj"':''}><td>${J[k]}</td><td>${H[k].length?H[k].map(r=>h(r[0])+' à '+h(r[1])).join('<br>'):'Fermé'}</td></tr>`).join('');
+const P=[
+['Émeraude',['#0c5a45','#12795c','#2f9c7b','#7cc9ad'],'7,5 à 8',78,'Verte, souvent traversée de petites inclusions. Elle craint les chocs : en bague, un sertissage protecteur est une bonne idée.'],
+['Rubis',['#6d0a22','#a3132f','#cf3850','#f08d9a'],'9',90,'Rouge. Très résistant aux rayures, il convient bien à une bague portée tous les jours.'],
+['Saphir',['#10265c','#1c3f91','#3f68c4','#94b3ea'],'9',90,'Bleu le plus souvent, mais il existe dans d\'autres couleurs. Aussi dur que le rubis.'],
+['Tourmaline',['#7a1f52','#b0397b','#5f9e6c','#c4e0a8'],'7 à 7,5',73,'Rose, verte, parfois les deux dans la même pierre. À porter avec un peu plus de soin.']];
+const forme=(c,i)=>{const T=i===0?['M26 10h48l14 14v52l-14 14H26L12 76V24z','M32 22h36l9 9v38l-9 9H32l-9-9V31z','M38 34h24l5 5v22l-5 5H38l-5-5V39z']:i===3?['M36 6h28l12 14v60L64 94H36L24 80V20z','M40 18h20l7 9v46l-7 9H40l-7-9V27z','M44 32h12l4 5v26l-4 5H44l-4-5V37z']:['M50 6l31 13 13 31-13 31-31 13-31-13L6 50l13-31z','M50 18l23 9 9 23-9 23-23 9-23-9-9-23 9-23z','M50 32l13 5 5 13-5 13-13 5-13-5-5-13 5-13z'];
+return `<svg viewBox="0 0 100 100" aria-hidden="true" stroke="#fff" stroke-opacity=".45" stroke-width="1"><path d="${T[0]}" fill="${c[1]}"/><path d="${T[1]}" fill="${c[2]}"/><path d="${T[2]}" fill="${c[3]}"/><path d="M50 6v26M50 68v26M6 50h26M68 50h26" ${i===0||i===3?'stroke-opacity="0"':''}/></svg>`};
+const B=document.getElementById('boutons'),F=document.getElementById('fiche');
+const voir=i=>{const q=P[i];F.innerHTML=`<h3>${q[0]}</h3><p>${q[4]}</p><div class="dur"><i style="width:${q[3]}%"></i></div><p>Dureté : ${q[2]} sur 10 (échelle de Mohs)</p>`;[...B.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i))};
+P.forEach((q,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML=forme(q[1],i)+q[0];b.onclick=()=>voir(i);B.append(b)});voir(0);
+</script>
+</body>
+</html>
