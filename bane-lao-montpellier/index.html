@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bane Lao, restaurant laotien à Montpellier (maquette de démonstration)</title>
+<meta name="description" content="Maquette de démonstration pour le restaurant laotien Bane Lao, 4 rue Rhin et Danube à Montpellier.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--table:#163540;--table2:#1d4350;--bambou:#d2a354;--herbe:#3f7038;--radis:#c62f5f;--riz:#f8f3e7;--encre:#1b2a2e}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{font-family:Karla,system-ui,sans-serif;font-size:1.06rem;line-height:1.6;color:var(--encre);background:var(--riz);padding-bottom:76px}
+h1,h2,h3{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(1.8rem,5vw,2.7rem);margin-bottom:.8rem}
+h3{font-size:1.25rem}
+a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+.demo{background:var(--bambou);color:#241803;text-align:center;font-weight:700;font-size:.9rem;padding:9px 16px}
+section{padding:60px 0;overflow:hidden}
+/* accueil : une table en bois bleu vue de dessus */
+.hero{background:var(--table);color:var(--riz);padding:0;overflow:hidden;position:relative;
+background-image:repeating-linear-gradient(90deg,transparent 0 118px,rgba(0,0,0,.28) 118px 121px)}
+.hero .w{display:grid;gap:10px;padding-top:44px;padding-bottom:30px}
+.hero h1{font-size:clamp(3.4rem,15vw,6.6rem);line-height:.95}
+.hero .quoi{font-size:1.2rem;margin-top:14px;max-width:32ch}
+.note{margin-top:18px}
+.note b{color:var(--bambou);font-size:1.25rem}
+.hero blockquote{margin-top:6px;font-style:italic;max-width:36ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid transparent}
+.b1{background:var(--bambou);color:#241803}
+.b2{border-color:var(--riz);color:var(--riz)}
+.btn:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid var(--radis);outline-offset:3px}
+.scene{width:100%;max-width:520px;justify-self:center;height:auto;display:block}
+.tresse{height:22px;background-color:var(--bambou);
+background-image:repeating-linear-gradient(45deg,rgba(70,40,0,.38) 0 3px,transparent 3px 11px),repeating-linear-gradient(-45deg,rgba(70,40,0,.38) 0 3px,transparent 3px 11px)}
+/* aujourd'hui */
+.jour{background:#fff}
+.jour .w{display:grid;gap:26px}
+.etat{border:3px solid var(--table);border-radius:12px;padding:22px;background:var(--riz)}
+.etat strong{display:block;font-family:Caprasimo,serif;font-weight:400;font-size:1.9rem;line-height:1.15}
+.etat.ouvert strong{color:var(--herbe)}
+.etat.ferme strong{color:var(--radis)}
+.petit{font-size:.95rem;color:#4a5a5e}
+.pres p{max-width:62ch}
+.pres p+p{margin-top:12px}
+/* envies */
+.envies{background:var(--herbe);color:#fff}
+.choix{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px}
+.choix button,.onglets button{font:inherit;font-weight:700;min-height:46px;padding:8px 18px;border-radius:8px;cursor:pointer}
+.choix button{background:transparent;color:#fff;border:2px solid #fff}
+.choix button[aria-pressed=true]{background:#fff;color:var(--herbe)}
+.reponse{background:rgba(0,0,0,.2);border-radius:12px;padding:22px;min-height:150px;max-width:720px}
+.reponse h3{font-size:1.5rem;margin-bottom:8px}
+/* carte */
+.onglets{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.onglets button{background:transparent;color:var(--encre);border:2px solid var(--table)}
+.onglets button[aria-selected=true]{background:var(--table);color:var(--riz)}
+.plats{list-style:none;padding:0;max-width:760px}
+.plats li{display:flex;gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px solid #d8cdb4}
+.plats i{flex:1;border-bottom:2px dotted #b9a77e;transform:translateY(-4px);min-width:20px}
+.plats span:last-child{white-space:nowrap;font-weight:700}
+/* photos */
+.photos{display:grid;gap:14px;grid-template-columns:repeat(2,1fr);margin-top:34px}
+.ph{aspect-ratio:4/3;border:2px dashed #a08444;border-radius:10px;display:grid;place-items:center;text-align:center;padding:12px;background:#f1e7cf;color:#5b4615;font-size:.98rem}
+.ph:first-child{grid-column:1/-1;aspect-ratio:16/8}
+/* avis */
+.avis{background:var(--table);color:var(--riz)}
+.avis ul{list-style:none;padding:0;display:grid;gap:26px}
+.avis li{border-left:5px solid var(--bambou);padding-left:18px;font-size:1.2rem;line-height:1.45}
+.avis small{display:block;margin-top:6px;font-size:.92rem;color:#c9d6d8}
+/* infos */
+.infos .w{display:grid;gap:40px}
+table{width:100%;border-collapse:collapse;max-width:480px}
+td{padding:9px 10px;border-bottom:1px solid #d8cdb4;vertical-align:top}
+td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+tr.auj td{background:var(--bambou);font-weight:700}
+.acces p+p{margin-top:12px}
+.acces .btn{border-color:var(--table);margin-top:18px}
+footer{background:#0f262e;color:#d9e2e3;padding:30px 0;font-size:.96rem}
+footer p+p{margin-top:6px}
+.barre{position:fixed;inset:auto 0 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;background:var(--riz);border-top:2px solid var(--table);z-index:5}
+.barre .btn{padding:8px}
+.barre .b2{color:var(--table);border-color:var(--table)}
+@media(min-width:860px){
+body{padding-bottom:0}.barre{display:none}
+section{padding:84px 0}.hero{padding:0}
+.hero .w{grid-template-columns:1.05fr 1fr;align-items:center;padding-top:56px;padding-bottom:56px;gap:30px}
+.scene{max-width:none}
+.jour .w{grid-template-columns:360px 1fr;gap:60px;align-items:start}
+.photos{grid-template-columns:2fr 1fr 1fr}.ph,.ph:first-child{grid-column:auto;aspect-ratio:auto;height:250px}
+.avis ul{grid-template-columns:repeat(3,1fr)}
+.infos .w{grid-template-columns:1fr 1fr;gap:70px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration — proposition de site, non officielle</div>
+
+<header class="hero">
+ <div class="w">
+  <div>
+   <h1>Bane Lao</h1>
+   <p class="quoi">Restaurant laotien, rue Rhin et Danube à Montpellier. Laps aux herbes, soupes, nems et riz gluant.</p>
+   <p class="note"><b>4,5 / 5</b> sur Google, 319 avis</p>
+   <blockquote>« C'est toujours un plaisir d'aller manger dans ce restaurant »</blockquote>
+   <div class="btns"><a class="btn b1" href="tel:+33467923217">Appeler pour réserver</a><a class="btn b2" href="https://www.google.com/maps/dir/?api=1&amp;destination=Restaurant+Bane+Lao+4+Rue+Rhin+et+Danube+34000+Montpellier">Itinéraire</a></div>
+  </div>
+  <svg class="scene" viewBox="0 0 520 430" role="img" aria-label="Dessin d'une table vue de dessus : une assiette de lap, un bol de riz et un petit panier tressé de riz gluant">
+   <defs>
+    <pattern id="tr" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#d2a354"/><path d="M0 4h8M8 12h8" stroke="#8d6421" stroke-width="5"/><path d="M12 0v8M4 8v8" stroke="#efcd8b" stroke-width="5"/></pattern>
+   </defs>
+   <!-- panier de riz gluant -->
+   <circle cx="398" cy="118" r="98" fill="#0d252d" opacity=".5" transform="translate(8 10)"/>
+   <circle cx="398" cy="118" r="98" fill="url(#tr)"/><circle cx="398" cy="118" r="98" fill="none" stroke="#8d6421" stroke-width="6"/>
+   <circle cx="398" cy="118" r="70" fill="#8d6421"/>
+   <path d="M340 112c2-34 32-54 64-50 36 4 58 30 53 62-5 31-34 48-63 46-32-2-56-27-54-58z" fill="#fbf8ef"/>
+   <g stroke="#d9d0ba" stroke-width="4" stroke-linecap="round"><path d="M368 96l9 4M392 84l8-4M420 96l8 5M382 124l9-3M412 126l7 6M396 148l9-3M364 132l6 6M434 122l7-4M404 106l8 2"/></g>
+   <!-- bol bleu et blanc -->
+   <circle cx="118" cy="96" r="76" fill="#0d252d" opacity=".5" transform="translate(7 9)"/>
+   <circle cx="118" cy="96" r="76" fill="#fff"/><circle cx="118" cy="96" r="67" fill="none" stroke="#2f5fa3" stroke-width="8" stroke-dasharray="14 7"/>
+   <circle cx="118" cy="96" r="54" fill="#e7c98d"/>
+   <circle cx="100" cy="84" r="13" fill="#f6ead0"/><circle cx="136" cy="104" r="15" fill="#f6ead0"/><circle cx="112" cy="122" r="11" fill="#f6ead0"/>
+   <g fill="#3f7038"><circle cx="128" cy="76" r="5"/><circle cx="90" cy="110" r="5"/><circle cx="146" cy="82" r="4"/><circle cx="116" cy="100" r="4"/></g>
+   <!-- assiette de lap -->
+   <ellipse cx="232" cy="302" rx="196" ry="112" fill="#0d252d" opacity=".5" transform="translate(8 12)"/>
+   <ellipse cx="232" cy="302" rx="196" ry="112" fill="#fff"/><ellipse cx="232" cy="302" rx="180" ry="98" fill="none" stroke="#dfe6e6" stroke-width="4"/>
+   <path d="M150 300c0-50 60-74 118-68 62 6 108 34 104 76-4 40-62 60-120 56-58-3-102-22-102-64z" fill="#c98f55"/>
+   <g fill="#e0b27c"><circle cx="196" cy="282" r="14"/><circle cx="240" cy="262" r="13"/><circle cx="286" cy="276" r="15"/><circle cx="328" cy="296" r="13"/><circle cx="262" cy="312" r="15"/><circle cx="212" cy="324" r="13"/><circle cx="300" cy="332" r="13"/><circle cx="182" cy="306" r="11"/></g>
+   <g fill="#3f7038"><path id="f" d="M222 288c10-18 26-20 36-14-4 14-20 22-36 14z"/><path d="M296 304c14-14 30-12 38-3-9 12-25 14-38 3z"/><path d="M176 330c4-18 18-26 31-23 0 15-13 26-31 23z"/><path d="M252 346c10-12 25-13 34-6-6 12-21 16-34 6z"/><path d="M270 248c12-9 26-6 32 3-10 9-24 9-32-3z"/></g>
+   <g fill="none" stroke="#c62f5f" stroke-width="5" stroke-linecap="round"><path d="M236 334c8-10 22-10 28 0M190 262c8-9 20-8 25 1M318 268c9-7 20-3 24 6"/></g>
+   <!-- radis et concombre -->
+   <g><circle cx="96" cy="262" r="21" fill="#6a9a4a"/><circle cx="96" cy="262" r="16" fill="#dcebb9"/><circle cx="76" cy="296" r="21" fill="#6a9a4a"/><circle cx="76" cy="296" r="16" fill="#dcebb9"/><circle cx="92" cy="332" r="21" fill="#6a9a4a"/><circle cx="92" cy="332" r="16" fill="#dcebb9"/><circle cx="126" cy="310" r="15" fill="#c62f5f"/><circle cx="126" cy="310" r="11" fill="#fff3f5"/><circle cx="124" cy="278" r="15" fill="#c62f5f"/><circle cx="124" cy="278" r="11" fill="#fff3f5"/></g>
+   <!-- baguettes -->
+   <g stroke-linecap="round" stroke-width="9"><path d="M464 236L478 414" stroke="#8d6421"/><path d="M490 234L496 414" stroke="#d2a354"/></g>
+  </svg>
+ </div>
+</header>
+<div class="tresse" aria-hidden="true"></div>
+
+<section class="jour">
+ <div class="w">
+  <div class="etat" id="etat" aria-live="polite"><span>Aujourd'hui</span><strong id="etatT">Voir les horaires</strong><p id="etatD"></p><p class="petit">Horaires habituels, hors jours fériés et congés.</p></div>
+  <div class="pres">
+   <h2>Une petite salle, une cuisine faite maison</h2>
+   <p>Bane Lao est un petit restaurant laotien du centre de Montpellier, à deux pas de l'arrêt de tram Observatoire. Les habitués viennent pour les laps, les soupes et le riz gluant servi dans son petit panier.</p>
+   <p>La salle est petite : mieux vaut appeler avant de venir. Les plats se prennent aussi à emporter.</p>
+   <p class="petit">Texte d'exemple. L'histoire de la maison est (à compléter) avec vous.</p>
+  </div>
+ </div>
+</section>
+
+<section class="envies">
+ <div class="w">
+  <h2>De quoi avez-vous envie ?</h2>
+  <p>Pour une première visite, ou pour changer du plat habituel.</p>
+  <div class="choix" id="choix">
+   <button type="button" data-e="0" aria-pressed="true">Frais et parfumé</button>
+   <button type="button" data-e="1" aria-pressed="false">Une soupe</button>
+   <button type="button" data-e="2" aria-pressed="false">À partager</button>
+   <button type="button" data-e="3" aria-pressed="false">Un plat chaud</button>
+  </div>
+  <div class="reponse" id="reponse" aria-live="polite"></div>
+ </div>
+</section>
+
+<section>
+ <div class="w">
+  <h2>La carte</h2>
+  <p>Des plats que les clients citent dans leurs avis. La carte complète et les prix sont (à compléter).</p>
+  <div class="onglets" role="tablist" aria-label="Rubriques de la carte" id="onglets"></div>
+  <ul class="plats" id="plats" role="tabpanel"></ul>
+  <div class="photos"><div class="ph">Votre photo ici<br>(un lap, vu de dessus)</div><div class="ph">Votre photo ici<br>(le panier de riz gluant)</div><div class="ph">Votre photo ici<br>(la salle ou la terrasse)</div></div>
+ </div>
+</section>
+
+<section class="avis">
+ <div class="w">
+  <h2>Ce que disent les clients</h2>
+  <ul>
+   <li>« Tout est fait maison, de la soupe, aux raviolis frits »<small>Avis Google, 2023</small></li>
+   <li>« Cuisine excellente, on se sent comme à la maison et l'accueil est agréable. »<small>Avis Google, octobre 2026</small></li>
+   <li>« Très bon rapport qualité prix, service impeccable »<small>Avis Google, septembre 2026</small></li>
+  </ul>
+ </div>
+</section>
+
+<section class="infos">
+ <div class="w">
+  <div>
+   <h2>Horaires</h2>
+   <table id="horaires"><tbody></tbody></table>
+   <p class="petit" style="margin-top:12px">Horaires de la fiche Google, à confirmer : un autre annuaire indique aussi une ouverture le mardi et le mercredi soir.</p>
+  </div>
+  <div class="acces">
+   <h2>Venir</h2>
+   <p><b>4 rue Rhin et Danube, 34000 Montpellier</b></p>
+   <p>Tram : arrêt Observatoire, tout près. La gare Saint-Roch est à une dizaine de minutes à pied.</p>
+   <p>Le restaurant est dans une petite rue, un peu caché : gardez l'itinéraire ouvert jusqu'à la porte.</p>
+   <p>Téléphone : <a href="tel:+33467923217">04 67 92 32 17</a></p>
+   <p>Moyens de paiement : (à compléter).</p>
+   <a class="btn b2" style="color:var(--table)" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Bane+Lao+4+Rue+Rhin+et+Danube+34000+Montpellier">Ouvrir dans Google Maps</a>
+  </div>
+ </div>
+</section>
+
+<footer><div class="w"><p>Bane Lao, 4 rue Rhin et Danube, 34000 Montpellier</p><p>Maquette de démonstration réalisée par Célian Khadri</p></div></footer>
+<nav class="barre" aria-label="Accès rapide"><a class="btn b1" href="tel:+33467923217">Appeler</a><a class="btn b2" href="https://www.google.com/maps/dir/?api=1&amp;destination=Restaurant+Bane+Lao+4+Rue+Rhin+et+Danube+34000+Montpellier">Itinéraire</a></nav>
+
+<script>
+const J=['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
+const S=[[720,840],[1140,1290]],H={0:[],1:[],2:[],3:[],4:S,5:S,6:S};
+const h=m=>Math.floor(m/60)+'h'+(m%60?String(m%60).padStart(2,'0'):'');
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=+p.hour*60+ +p.minute;
+(function(){
+ const e=document.getElementById('etat'),t=document.getElementById('etatT'),x=document.getElementById('etatD');
+ const c=H[d].find(r=>m>=r[0]&&m<r[1]);
+ if(c){e.classList.add('ouvert');t.textContent='Ouvert';x.textContent="Jusqu'à "+h(c[1])+'.';return}
+ e.classList.add('ferme');t.textContent='Fermé en ce moment';
+ const n=H[d].find(r=>m<r[0]);
+ if(n){x.textContent="Ouvre aujourd'hui à "+h(n[0])+'.';return}
+ for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k].length){x.textContent='Ouvre '+(i===1?'demain':J[k].toLowerCase())+' à '+h(H[k][0][0])+'.';return}}
+})();
+document.querySelector('#horaires tbody').innerHTML=[1,2,3,4,5,6,0].map(k=>`<tr${k===d?' class="auj"':''}><td>${J[k]}</td><td>${H[k].length?H[k].map(r=>h(r[0])+' à '+h(r[1])).join('<br>'):'Fermé'}</td></tr>`).join('');
+const E=[['Le lap','Une salade de viande hachée aux herbes, au poulet ou au bœuf. C\'est le plat dont les clients parlent le plus. À prendre avec du riz gluant.'],['Les soupes','La soupe Bane Lao, ou la soupe de raviolis aux crevettes.'],['L\'assiette Bane Lao','Citée par plusieurs habitués pour goûter à tout : nems, samoussas et raviolis frits.'],['Curry, basilic thaï ou nouilles','Le poulet curry, le poulet au basilic thaï, la seiche sautée au basilic thaï, ou le pad thaï si vous préférez les nouilles.']];
+const R=document.getElementById('reponse');
+const envie=i=>R.innerHTML=`<h3>${E[i][0]}</h3><p>${E[i][1]}</p>`;envie(0);
+document.getElementById('choix').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;document.querySelectorAll('#choix button').forEach(q=>q.setAttribute('aria-pressed',q===b));envie(+b.dataset.e)});
+const C={'Entrées':['Nems','Raviolis frits','Samoussas au bœuf','Assiette Bane Lao'],'Soupes':['Soupe Bane Lao','Soupe de raviolis aux crevettes'],'Laps et riz':['Lap de poulet','Lap de bœuf','Riz gluant'],'Plats':['Poulet curry','Poulet au basilic thaï','Seiche sautée au basilic thaï','Porc au caramel','Pad thaï','Mi sao au poulet']};
+const O=document.getElementById('onglets'),P=document.getElementById('plats');
+const carte=n=>{P.innerHTML=C[n].map(q=>`<li><span>${q}</span><i></i><span>— €</span></li>`).join('');[...O.children].forEach(b=>b.setAttribute('aria-selected',b.textContent===n))};
+Object.keys(C).forEach(n=>{const b=document.createElement('button');b.type='button';b.role='tab';b.textContent=n;b.onclick=()=>carte(n);O.append(b)});carte('Entrées');
+</script>
+</body>
+</html>
