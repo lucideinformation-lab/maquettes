@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>La Kitchenette, restaurant à Port Marianne, Montpellier (maquette)</title>
+<meta name="description" content="Maquette de démonstration pour La Kitchenette, restaurant de cuisine maison et cosmopolite à Port Marianne, Montpellier.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Shrikhand&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#f4a9b8;--rose2:#fbdbe1;--rg:#c4202f;--m:#bfe3d3;--mf:#1e5b4b;--n:#35131b;--bl:#fffaf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 Figtree,Arial,sans-serif;color:var(--n);background:var(--bl)}
+h1,h2,.sh{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(2rem,5vw,3.2rem);color:var(--rg)}h3{font-size:1.25rem;margin:0 0 6px}p{margin:0 0 1em}a{color:inherit}
+.w{width:min(1100px,100% - 40px);margin-inline:auto}section{padding:70px 0;overflow:hidden}
+.demo{background:var(--n);color:#fff;text-align:center;font-size:.86rem;padding:9px 16px}
+/* la façade : store menthe, mur rose, nappe à carreaux */
+header{background:var(--rose);overflow:hidden;position:relative}
+.store{height:74px;background:repeating-linear-gradient(90deg,var(--mf) 0 44px,#fff 44px 88px);-webkit-mask:linear-gradient(#000 0 0) 0 0/100% 52px no-repeat,radial-gradient(circle at 22px 0,#000 21.5px,transparent 22px) 0 52px/44px 22px repeat-x;mask:linear-gradient(#000 0 0) 0 0/100% 52px no-repeat,radial-gradient(circle at 22px 0,#000 21.5px,transparent 22px) 0 52px/44px 22px repeat-x}
+.nappe{height:96px;background-color:#fff;background-image:linear-gradient(90deg,#c4202f8c 50%,transparent 0),linear-gradient(#c4202f8c 50%,transparent 0);background-size:32px 32px;border-top:6px solid #fff}
+.hero{text-align:center;padding:34px 0 52px}
+h1{font-size:clamp(3.3rem,12.5vw,8.6rem);color:var(--rg);line-height:.98}
+.acc{font-size:clamp(1.15rem,2.5vw,1.5rem);line-height:1.4;max-width:34ch;margin:20px auto 26px}
+.bt{display:flex;flex-wrap:wrap;gap:12px}.hero .bt{justify-content:center}
+.b1,.b2{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:10px;font-weight:700;text-decoration:none;white-space:nowrap}.b1{background:var(--rg);color:#fff}.b1:hover{background:#a31522}.b2{background:#fff;color:var(--n)}.b2:hover{background:var(--rose2)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mf);outline-offset:3px}
+.sous{display:grid;grid-template-columns:1fr 1.5fr;gap:0;max-width:860px;margin:38px auto 0;background:#fff;border-radius:16px;text-align:left;overflow:hidden}
+.etat{padding:24px 26px;background:var(--m);display:grid;align-content:center}.etat b{font-size:1.15rem}.etat i{display:none}.etat.ouvert{background:var(--mf);color:#fff}
+.cit{padding:24px 28px}.cit p{margin:0}.cit p+p{margin-top:8px;font-size:.95rem}
+.ex{font-size:.92rem;color:#76505a}
+.pres{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
+.photo{background:radial-gradient(circle,var(--rose) 4px,transparent 5px) 0 0/26px 26px,radial-gradient(circle,var(--mf) 3px,transparent 4px) 13px 13px/26px 26px,var(--rose2);border-radius:16px;min-height:220px;display:grid;place-items:center;padding:18px;text-align:center}.photo span{background:#fff;padding:10px 16px;border-radius:8px;font-weight:600}
+.carte{background:var(--rose2)}.menu{background:#fff;border-radius:18px;padding:38px 44px 30px;margin-top:30px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px 26px;border-bottom:2px solid var(--rose2);margin-bottom:12px}[role=tab]{font:600 1.08rem Figtree,Arial,sans-serif;color:var(--n);background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;padding:10px 2px;min-height:46px;cursor:pointer}[role=tab][aria-selected=true]{border-color:var(--rg);color:var(--rg)}
+.l{list-style:none;margin:0;padding:0}.l li{display:flex;align-items:baseline;gap:12px;padding:12px 0;font-size:1.1rem}.l li:before{content:"";order:1;flex:1;border-bottom:2px dotted #d9a3af}.l span{order:2;white-space:nowrap}
+.demi{background:var(--mf);color:#fff}.demi .w{display:grid;grid-template-columns:auto 1fr;gap:52px;align-items:center}.demi h2{color:var(--rose)}.demi p{max-width:52ch;margin:16px 0 0;font-size:1.1rem}
+.ass{width:210px;height:210px;border-radius:50%;background:conic-gradient(var(--rose) 0 50%,var(--mf) 0);border:16px solid #fff;outline:3px solid var(--m);position:relative}
+.sem{width:100%;border-collapse:separate;border-spacing:0 8px;margin-top:24px}.sem th,.sem td{padding:14px 18px;text-align:left;font-weight:500}.sem thead th{padding:0 18px;color:#76505a;font-size:.95rem}.sem tbody th{font-weight:700;border-radius:10px 0 0 10px}.sem tbody td:last-child{border-radius:0 10px 10px 0}.sem tbody tr>*{background:var(--rose2)}.sem tbody tr.non>*{background:#f3eeec;color:#76505a}.sem tbody tr.jour>*{background:var(--rg);color:#fff}
+.mots{display:grid;grid-template-columns:1fr 1fr;gap:28px 64px;margin-top:30px}.mots blockquote{margin:0;font-size:1.2rem;line-height:1.5}.mots .sh{grid-column:1/-1;font-size:clamp(1.5rem,3.8vw,2.5rem);line-height:1.25;color:var(--mf)}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.venir{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:26px}dl{margin:0}dt{font-weight:700;margin-top:16px}dt:first-child{margin-top:0}dd{margin:2px 0 0}
+footer{background:var(--n);color:#fbe9ec;padding:42px 0;font-size:.96rem}footer p{margin:0 0 6px}.bar{display:none}
+@media(max-width:780px){section{padding:54px 0}.pres,.venir,.mots,.sous,.demi .w{grid-template-columns:minmax(0,1fr)}.pres,.venir{gap:32px}.nappe{height:64px}.hero{padding:22px 0 38px}.menu{padding:22px 20px}.demi .w{gap:28px}.ass{width:150px;height:150px;border-width:12px}.ph{grid-template-columns:1fr 1fr}.ph .photo:first-child{grid-column:span 2}.ph .photo{min-height:170px}.sem th,.sem td{padding:12px 10px}.sem thead th{padding:0 10px}
+.bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;background:#fff;padding:10px 14px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--rose);z-index:9}.bar .b2{border:2px solid var(--rg);color:var(--rg)}footer{padding-bottom:110px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="demo">Maquette de démonstration — proposition de site, non officielle</div>
+<header><div class="store"></div><div class="w hero"><h1>La Kitchenette</h1><p class="acc">Cuisine de cœur, maison et cosmopolite, à Port Marianne.</p>
+<div class="bt"><a class="b1" href="tel:+33983393919">Appeler pour réserver</a><a class="b2" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Kitchenette%2C%2040%20All%C3%A9e%20Alberto%20Giacometti%2C%2034000%20Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+<div class="sous"><div class="etat" id="etat" role="status"><i></i><b>Horaires</b><span>Voir plus bas</span></div><div class="cit"><p>« un accueil toujours souriant et chaleureux, même en plein coup de feu »</p><p><strong>4,7 sur 5</strong>, 349 avis Google (relevé du 1er janvier 2027)</p></div></div></div><div class="nappe"></div></header>
+<main>
+<section><div class="w pres"><div><h2>On s’assoit ici, on mange un peu partout</h2><br><p>Derrière la façade rose de l’allée Alberto Giacometti, les assiettes regardent vers l’Asie autant que vers la France. Les clients parlent de plats copieux, de produits frais et d’une décoration qui fait voyager.</p><p>Sur place, en terrasse ou à emporter.</p><p class="ex">Texte d’exemple, à remplacer par votre histoire (à compléter).</p></div><div class="photo" style="min-height:330px"><span>Votre photo ici<br>la façade et la terrasse</span></div></div></section>
+<section class="carte" id="carte"><div class="w"><h2>À la carte</h2><div class="menu" data-onglets><div class="tabs" role="tablist" aria-label="La carte"><button role="tab" id="t1" aria-controls="p1">Salades et bols</button><button role="tab" id="t2" aria-controls="p2">Plats</button><button role="tab" id="t3" aria-controls="p3">Desserts</button></div>
+<ul class="l" id="p1" role="tabpanel" aria-labelledby="t1"><li>Salade thaï<span>— €</span></li><li>Salade burrata<span>— €</span></li><li>Poke bowl saumon<span>— €</span></li></ul>
+<ul class="l" id="p2" role="tabpanel" aria-labelledby="t2" hidden><li>Plat du jour<span>— €</span></li><li>Tartare<span>— €</span></li><li>Poisson thaï<span>— €</span></li><li>Curry végétarien<span>— €</span></li></ul>
+<ul class="l" id="p3" role="tabpanel" aria-labelledby="t3" hidden><li>Cheesecake citron gingembre<span>— €</span></li><li>Moelleux au chocolat<span>— €</span></li><li>Tarte aux framboises<span>— €</span></li></ul>
+<p class="ex" style="margin:16px 0 0">Plats cités par les clients en ligne. Carte actuelle, prix et allergènes (à compléter).</p></div></div></section>
+<section class="demi"><div class="w"><div class="ass" aria-hidden="true"></div><div><h2>Le demi-dessert, pour ne pas choisir</h2><p>Une petite faim de sucré, ou l’envie d’en goûter deux ? Les desserts existent aussi en demi-portion. Une idée citée par les clients dans leurs avis. Desserts concernés et prix (à compléter).</p></div></div></section>
+<section id="semaine"><div class="w"><h2>La semaine à La Kitchenette</h2>
+<table class="sem"><thead><tr><th>Jour</th><th>Midi</th><th>Soir</th></tr></thead><tbody>
+<tr data-j="1"><th scope="row">Lundi</th><td>12h à 15h</td><td>—</td></tr><tr data-j="2"><th scope="row">Mardi</th><td>12h à 15h</td><td>—</td></tr><tr data-j="3"><th scope="row">Mercredi</th><td>12h à 15h</td><td>19h30 à 23h</td></tr><tr data-j="4"><th scope="row">Jeudi</th><td>12h à 15h</td><td>19h30 à 23h</td></tr><tr data-j="5"><th scope="row">Vendredi</th><td>12h à 15h</td><td>19h30 à 23h</td></tr><tr data-j="6" class="non"><th scope="row">Samedi</th><td>Fermé</td><td>Fermé</td></tr><tr data-j="0" class="non"><th scope="row">Dimanche</th><td>Fermé</td><td>Fermé</td></tr></tbody></table>
+<p>Un client parle aussi des <strong>mercredis carpaccio</strong> (à confirmer). Ce tableau peut accueillir vos rendez-vous de la semaine.</p><p class="ex">Horaires relevés sur Google et sur votre page Facebook. Jours fériés : à confirmer.</p></div></section>
+<section style="background:var(--m)"><div class="w"><h2>Ce que disent les clients</h2><div class="mots"><blockquote class="sh">« De bons petits plats savoureux, gourmands et généreux de l’entrée au dessert. »</blockquote><blockquote>« des plats originaux préparés avec des produits frais et de qualité ! »</blockquote><blockquote>« Service impeccable, aussi agréable qu’efficace »</blockquote></div><p style="margin:22px 0 0">Extraits d’avis Google.</p>
+<div class="ph"><div class="photo"><span>Votre photo ici<br>un plat du jour</span></div><div class="photo"><span>Votre photo ici<br>la salle</span></div><div class="photo"><span>Votre photo ici<br>les desserts</span></div></div></div></section>
+<section id="venir"><div class="w"><h2>Venir à La Kitchenette</h2><div class="venir"><dl><dt>Adresse</dt><dd>40 allée Alberto Giacometti, 34000 Montpellier</dd><dt>Le repère</dt><dd>À côté du parc Georges Charpak, dans le quartier Port Marianne</dd><dt>En tram</dt><dd>Arrêt Mondial 98, puis quelques minutes à pied</dd><dt>Téléphone</dt><dd><a href="tel:+33983393919">09 83 39 39 19</a></dd><dt>Stationnement</dt><dd>(à compléter)</dd></dl>
+<div><p class="sh" style="font-size:1.7rem;color:var(--mf)">Une table en terrasse ? Un repas à emporter ?</p><p>Un coup de fil suffit, aux heures d’ouverture.</p><div class="bt"><a class="b1" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Kitchenette%2C%2040%20All%C3%A9e%20Alberto%20Giacometti%2C%2034000%20Montpellier" target="_blank" rel="noopener">Ouvrir dans Google Maps</a></div><br><p>Les nouvelles du restaurant sont aussi sur <a href="https://www.facebook.com/people/la-kitchenette/100055273125300/" target="_blank" rel="noopener">Facebook</a>.</p></div></div></div></section>
+</main>
+<footer><div class="w"><p class="sh" style="font-size:1.7rem">La Kitchenette</p><p>40 allée Alberto Giacometti, 34000 Montpellier</p><p>Mentions légales (à compléter)</p><br><p>Maquette de démonstration réalisée par Célian Khadri</p></div></footer>
+<div class="bar"><a class="b1" href="tel:+33983393919">Appeler</a><a class="b2" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Kitchenette%2C%2040%20All%C3%A9e%20Alberto%20Giacometti%2C%2034000%20Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+<script>(function(){
+var H=[[], [[720, 900]], [[720, 900]], [[720, 900], [1170, 1380]], [[720, 900], [1170, 1380]], [[720, 900], [1170, 1380]], []],F=['01-01','05-01','05-08','07-14','08-15','11-01','11-11','12-25'];
+var J=['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
+function f(m){var h=Math.floor(m/60),n=m%60;return h+'h'+(n?(n<10?'0':'')+n:'')}
+function maj(){
+ var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=+p.hour*60+ +p.minute,t,s,c='ferme';
+ if(F.indexOf(p.month+'-'+p.day)>-1){t='Aujourd\u2019hui : jour férié';s='Horaires à confirmer par téléphone'}
+ else{var o=H[d],cur=null,nx=null;o.forEach(function(x){if(m>=x[0]&&m<x[1])cur=x;else if(m<x[0]&&!nx)nx=x});
+  if(cur){t='Aujourd\u2019hui : ouvert';s='Jusqu\u2019à '+f(cur[1]);c='ouvert'}
+  else if(nx){t='Aujourd\u2019hui : fermé pour l\u2019instant';s='Ouvre à '+f(nx[0])}
+  else{for(var i=1;i<8&&!H[(d+i)%7].length;i++);t='Aujourd\u2019hui : fermé';s='Prochaine ouverture : '+(i===1?'demain':J[(d+i)%7].toLowerCase())+' à '+f(H[(d+i)%7][0][0])}}
+ var e=document.getElementById('etat');e.className='etat '+c;e.querySelector('b').textContent=t;e.querySelector('span').textContent=s;
+ document.querySelectorAll('[data-j]').forEach(function(r){r.classList.toggle('jour',+r.dataset.j===d)});
+}
+maj();setInterval(maj,60000);
+document.querySelectorAll('[data-onglets]').forEach(function(g){var b=[].slice.call(g.querySelectorAll('[role=tab]'));
+ function sel(k){b.forEach(function(x,i){var on=i===k;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
+ b.forEach(function(x,i){x.onclick=function(){sel(i)};x.onkeydown=function(e){var n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(n){var k=(i+n+b.length)%b.length;sel(k);b[k].focus()}}});sel(0)});
+})();
+</script></body></html>
