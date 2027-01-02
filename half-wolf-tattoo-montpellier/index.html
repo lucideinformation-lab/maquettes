@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Half Wolf Tattoo, studio de tatouage à Montpellier (maquette)</title>
+<meta name="description" content="Maquette de site pour Half Wolf Tattoo, studio de tatouage au 5 rue du Bayle, dans l'Écusson à Montpellier.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bevan&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--noir:#14110F;--papier:#F7F4EC;--rouge:#C4261D;--vert:#1E6654;--jaune:#EDB73F}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--papier);color:var(--noir);font:400 18px/1.55 Barlow,system-ui,sans-serif;padding-bottom:74px}
+h1,h2,h3{font-family:Bevan,Georgia,serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}h2{font-size:clamp(1.8rem,5vw,2.9rem)}h3{font-size:1.3rem}
+p{margin:0 0 1em}a{color:inherit}.w{max-width:1120px;margin:0 auto;padding:0 20px}section{padding:64px 0;overflow:hidden}
+.demo{background:var(--rouge);color:#fff;text-align:center;font-size:.9rem;padding:8px 16px;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;font-weight:700;text-decoration:none;border:3px solid currentColor;font-size:1rem;font-family:inherit;cursor:pointer;background:none;color:inherit}
+.b1{background:var(--rouge);color:#fff;border-color:var(--rouge)}.btn:hover{filter:brightness(.9)}:focus-visible{outline:3px solid var(--jaune);outline-offset:3px}
+header{overflow:hidden;background:linear-gradient(90deg,var(--noir) 50%,var(--papier) 50%)}
+.loup{display:block;width:min(330px,78vw);margin:0 auto;padding:30px 0 10px}
+.titre{display:grid;grid-template-columns:1fr 1fr;font-size:clamp(2.35rem,11.5vw,7.6rem);line-height:1;padding-bottom:26px}
+.titre span:first-child{text-align:right;color:var(--papier);padding-right:.13em}.titre span+span{padding-left:.13em}
+.sous{background:var(--noir);color:var(--papier);padding:30px 0 36px}
+.acc{font-size:clamp(1.15rem,3.2vw,1.45rem);line-height:1.4;max-width:30em}.cta{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 26px}
+.infos{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center}.note b{font:400 1.9rem/1 Bevan,serif;color:var(--jaune);margin-right:8px}
+.statut{border:3px solid var(--jaune);padding:8px 16px;line-height:1.3}.statut strong{display:block}.statut.ouvert{border-color:#3FA685}.statut.ferme{border-color:#E4574E}
+.pres{display:grid;gap:34px}
+.cadre{border:12px solid var(--noir);outline:2px solid var(--noir);outline-offset:-20px;background:#fff;min-height:230px;display:grid;place-items:center;text-align:center;padding:26px;font-weight:700}.cadre small{display:block;font-weight:400;font-size:.95rem}
+.vague{display:block;width:100%;height:42px}
+.noir{background:var(--noir);color:var(--papier)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 24px}.tabs button{font:600 1rem Barlow,sans-serif;min-height:46px;padding:8px 16px;border:2px solid var(--papier);background:none;color:inherit;cursor:pointer}.tabs [aria-selected=true]{background:var(--jaune);border-color:var(--jaune);color:var(--noir)}
+.pan{display:grid;gap:24px}.pan[hidden]{display:none}.pan .cadre{color:var(--noir);border-color:#5A4634}.prix{display:flex;justify-content:space-between;gap:16px;border-top:1px solid rgba(247,244,236,.35);border-bottom:1px solid rgba(247,244,236,.35);padding:12px 0}
+fieldset{border:0;padding:0;margin:0 0 24px}legend{font-weight:700;margin-bottom:10px;padding:0}.choix{display:flex;flex-wrap:wrap;gap:8px}.choix input{position:absolute;opacity:0}.choix span{display:inline-block;padding:10px 16px;border:2px solid var(--noir);cursor:pointer;font-weight:500}.choix input:checked+span{background:var(--vert);color:#fff;border-color:var(--vert)}.choix input:focus-visible+span{outline:3px solid var(--jaune);outline-offset:2px}.choix label{position:relative}
+.projet{display:grid;gap:30px;margin-top:28px}.fiche{background:#fff;border:3px solid var(--noir);padding:24px}.fiche p{font-size:1.15rem}
+.mur{display:grid;gap:16px;grid-template-columns:1fr 1fr;margin-top:30px}.mur .cadre{min-height:170px;padding:22px 14px;border-width:9px;outline-offset:-15px}
+.avis{background:var(--vert);color:#fff}.avis .g{display:grid;gap:28px;margin-top:28px}.avis blockquote{margin:0;font:400 1.3rem/1.35 Bevan,serif}
+.deux{display:grid;gap:40px}table{width:100%;border-collapse:collapse;margin-top:18px}td{padding:11px 10px;border-bottom:1px solid rgba(20,17,15,.25)}td:last-child{text-align:right;font-variant-numeric:tabular-nums}tr.jour td{background:var(--jaune);font-weight:700}
+footer{background:var(--noir);color:var(--papier);padding:34px 0}footer p{margin:0 0 6px}
+.barre{position:fixed;inset:auto 0 0 0;display:grid;grid-template-columns:1fr 1fr;z-index:9}.barre a{padding:18px 8px;text-align:center;font-weight:700;text-decoration:none;background:var(--rouge);color:#fff}.barre a+a{background:var(--jaune);color:var(--noir)}
+@media(min-width:800px){body{padding-bottom:0}.barre{display:none}section{padding:92px 0}.pres{grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}.pan{grid-template-columns:1fr 1fr;gap:48px;align-items:center}.projet{grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}.mur{grid-template-columns:repeat(4,1fr)}.avis .g{grid-template-columns:repeat(3,1fr)}.deux{grid-template-columns:1fr 1fr;gap:70px}.mur .cadre{min-height:230px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="demo">Maquette de démonstration — proposition de site, non officielle</div>
+<header>
+<svg class="loup" viewBox="0 0 400 420" role="img" aria-label="Dessin d'une tête de loup en deux moitiés"><defs>
+<pattern id="sei" width="44" height="22" patternUnits="userSpaceOnUse"><g fill="#F7F4EC" stroke="#14110F" stroke-width="2.6"><g id="e"><circle cx="0" cy="22" r="21"/><circle cx="0" cy="22" r="14"/><circle cx="0" cy="22" r="7"/></g><use href="#e" x="44"/><use href="#e" x="22" y="11"/><use href="#e" y="22"/><use href="#e" x="44" y="22"/></g></pattern>
+<path id="d" d="M200 96 L160 84 L96 14 L78 120 L44 176 L66 192 L30 236 L62 246 L44 292 L92 294 L100 330 L134 326 L158 372 L200 398 Z"/></defs>
+<use href="#d" fill="#F7F4EC"/>
+<path d="M98 48 L140 96 L96 128 Z" fill="#C4261D"/>
+<path d="M200 130 L176 118 L120 142 L96 190 L120 200 L104 236 L142 246 L160 300 L200 318 Z" fill="#14110F"/>
+<path d="M108 190 L178 212 L164 232 L128 220 Z" fill="#EDB73F"/><circle cx="153" cy="215" r="8" fill="#14110F"/>
+<path d="M200 236 L182 256 L168 300 L200 318 Z" fill="#F7F4EC"/><path d="M200 312 L166 306 L176 336 L200 348 Z" fill="#C4261D"/>
+<path d="M62 176l34 8M56 232l44-2M84 282l44-14M128 318l24-22" stroke="#14110F" stroke-width="7" stroke-linecap="round"/>
+<g transform="matrix(-1 0 0 1 400 0)"><use href="#d" fill="url(#sei)" stroke="#14110F" stroke-width="7" stroke-linejoin="round"/>
+<path d="M98 48 L140 96 L96 128 Z" fill="#1E6654" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+<path d="M104 184 L182 210 L166 238 L124 224 Z" fill="#F7F4EC" stroke="#14110F" stroke-width="6" stroke-linejoin="round"/><circle cx="152" cy="215" r="9" fill="#14110F"/>
+<path d="M200 312 L166 306 L176 336 L200 348 Z" fill="#14110F"/></g><path d="M200 96V398" stroke="#14110F" stroke-width="5"/></svg>
+<h1 class="titre" aria-label="Half Wolf Tattoo"><span>Half</span><span>Wolf</span></h1></header>
+<div class="sous"><div class="w"><p class="acc">Studio de tatouage au cœur de l'Écusson, à Montpellier. Plusieurs artistes, plusieurs styles, et du temps pour écouter votre projet.</p>
+<div class="cta"><a class="btn b1" href="tel:+33499069940">Appeler le 04 99 06 99 40</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Half+Wolf+Tattoo+5+Rue+du+Bayle+34000+Montpellier" target="_blank" rel="noopener">Itinéraire</a></div>
+<div class="infos"><div class="note"><b>4,9/5</b>117 avis Google</div><div id="statut" class="statut"><strong id="etat">Horaires</strong><span id="etat-detail">Voir plus bas</span></div></div>
+<p style="margin:22px 0 0">« Top ! Accueil, contact, écoute, réalisation. » <span style="opacity:.8">Avis Google, 2026</span></p></div></div>
+<main>
+<section><div class="w pres"><div><h2>Pourquoi « mi-loup » ?</h2><p style="margin-top:18px">Half wolf, c'est « mi-loup » en anglais. Un clin d'œil au nom de famille du fondateur du studio, raconté au magazine Tattoo Life. La plupart des gens ne le remarquent pas tout de suite.</p><p>Aujourd'hui, le studio réunit plusieurs artistes au 5 rue du Bayle. Les clients parlent d'un lieu chaleureux, d'une belle décoration et de tatoueurs à l'écoute.</p><p><em>Texte d'exemple, à remplacer par les mots de l'équipe (à compléter).</em></p></div>
+<div class="cadre"><div>Votre photo ici<small>L'intérieur du studio</small></div></div></div></section>
+<section class="noir" id="styles"><div class="w"><h2>Les styles du studio</h2><div class="tabs" role="tablist" aria-label="Styles de tatouage"><button role="tab" id="t1" aria-controls="p1" aria-selected="true">Traditionnel</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Japonais</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Néo-traditionnel</button><button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Illustratif</button><button role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Fine line</button><button role="tab" id="t6" aria-controls="p6" aria-selected="false" tabindex="-1">Noir et gris</button></div>
+<div class="pan" id="p1" role="tabpanel" aria-labelledby="t1"><div><h3>Traditionnel</h3><p style="margin-top:12px">Contours épais, couleurs franches, motifs qui se lisent de loin. Le style de prédilection du fondateur, avec le japonais.</p><div class="prix"><span>Sur devis, selon la taille et le détail</span><strong>— €</strong></div></div><div class="cadre"><div>Votre photo ici<small>Un tatouage traditionnel</small></div></div></div><div class="pan" id="p2" role="tabpanel" aria-labelledby="t2" hidden><div><h3>Japonais</h3><p style="margin-top:12px">De grandes compositions inspirées de l'estampe, pensées pour suivre le corps.</p><div class="prix"><span>Sur devis, selon la taille et le détail</span><strong>— €</strong></div></div><div class="cadre"><div>Votre photo ici<small>Un tatouage japonais</small></div></div></div><div class="pan" id="p3" role="tabpanel" aria-labelledby="t3" hidden><div><h3>Néo-traditionnel</h3><p style="margin-top:12px">La base du traditionnel, avec plus de détails, de volumes et de couleurs.</p><div class="prix"><span>Sur devis, selon la taille et le détail</span><strong>— €</strong></div></div><div class="cadre"><div>Votre photo ici<small>Un tatouage néo-traditionnel</small></div></div></div><div class="pan" id="p4" role="tabpanel" aria-labelledby="t4" hidden><div><h3>Illustratif</h3><p style="margin-top:12px">Un dessin qui se rapproche de l'illustration, construit autour de votre idée.</p><div class="prix"><span>Sur devis, selon la taille et le détail</span><strong>— €</strong></div></div><div class="cadre"><div>Votre photo ici<small>Un tatouage illustratif</small></div></div></div><div class="pan" id="p5" role="tabpanel" aria-labelledby="t5" hidden><div><h3>Fine line</h3><p style="margin-top:12px">Des lignes fines et un rendu léger.</p><div class="prix"><span>Sur devis, selon la taille et le détail</span><strong>— €</strong></div></div><div class="cadre"><div>Votre photo ici<small>Un tatouage fine line</small></div></div></div><div class="pan" id="p6" role="tabpanel" aria-labelledby="t6" hidden><div><h3>Noir et gris</h3><p style="margin-top:12px">Des ombrages et des dégradés, sans couleur.</p><div class="prix"><span>Sur devis, selon la taille et le détail</span><strong>— €</strong></div></div><div class="cadre"><div>Votre photo ici<small>Un tatouage noir et gris</small></div></div></div>
+<p style="margin:26px 0 0">Styles relevés dans la presse et les annuaires de tatoueurs. Liste et artistes à confirmer avec le studio.</p></div></section>
+<section id="projet"><div class="w"><h2>Préparez votre projet</h2><p style="margin-top:14px;max-width:38em">Trois choix, et vous avez une phrase claire à dire au téléphone ou sur place. Rien n'est envoyé.</p>
+<div class="projet"><form id="f"><fieldset><legend>Le style</legend><div class="choix" data-n="s"></div></fieldset><fieldset><legend>L'emplacement</legend><div class="choix" data-n="e"></div></fieldset><fieldset><legend>La taille</legend><div class="choix" data-n="t"></div></fieldset></form>
+<div class="fiche"><h3>Votre projet en une phrase</h3><p id="res" aria-live="polite" style="margin-top:14px"></p><p style="font-size:1rem">Pensez aussi à apporter des images qui vous plaisent. Délais, acompte et conditions : (à compléter).</p><a class="btn b1" href="tel:+33499069940">Appeler pour en parler</a></div></div></div></section>
+<section style="padding-top:0"><div class="w"><h2>Sur les murs</h2><div class="mur"><div class="cadre"><div>Votre photo ici<small>Tatouage</small></div></div><div class="cadre"><div>Votre photo ici<small>Planche de flashs</small></div></div><div class="cadre"><div>Votre photo ici<small>Tatouage</small></div></div><div class="cadre"><div>Votre photo ici<small>L'équipe</small></div></div></div><p style="margin-top:20px">Le travail du studio est à suivre sur Instagram : <a href="https://www.instagram.com/halfwolftattoo" target="_blank" rel="noopener">@halfwolftattoo</a></p></div></section>
+<section class="avis"><div class="w"><h2>Ce que disent les clients</h2><div class="g"><blockquote>« Les artistes sont à l'écoute, la réalisation est au top »</blockquote><blockquote>« Un salon de tatouage chaleureux et hyper accueillant ! »</blockquote><blockquote>« Très bon shop avec une belle décoration. »</blockquote></div><p style="margin:24px 0 0">Extraits d'avis Google publiés en 2025.</p></div></section>
+<section id="acces"><div class="w deux"><div><h2>Horaires</h2><table><tr data-jour="1"><td>Lundi</td><td>Fermé</td></tr><tr data-jour="2"><td>Mardi</td><td>10h30 à 18h</td></tr><tr data-jour="3"><td>Mercredi</td><td>10h30 à 18h</td></tr><tr data-jour="4"><td>Jeudi</td><td>10h30 à 18h</td></tr><tr data-jour="5"><td>Vendredi</td><td>10h30 à 19h</td></tr><tr data-jour="6"><td>Samedi</td><td>10h30 à 18h</td></tr><tr data-jour="0"><td>Dimanche</td><td>Fermé</td></tr></table><p style="margin-top:14px">Horaires relevés sur la fiche Google, à confirmer.</p></div>
+<div><h2>Venir au studio</h2><p style="margin-top:18px"><strong>5 rue du Bayle<br>34000 Montpellier</strong></p><p>Dans l'Écusson, en zone piétonne. En tram, descendez à Comédie puis continuez à pied par la rue de la Loge. En voiture, le parking Foch Préfecture est le plus central.</p><p>Téléphone : <a href="tel:+33499069940">04 99 06 99 40</a></p><a class="btn b1" href="https://www.google.com/maps/search/?api=1&query=Half+Wolf+Tattoo+5+Rue+du+Bayle+34000+Montpellier" target="_blank" rel="noopener">Voir sur Google Maps</a></div></div></section>
+</main>
+<footer><div class="w"><p><strong>Half Wolf Tattoo</strong>, 5 rue du Bayle, 34000 Montpellier</p><p>Maquette de démonstration réalisée par Célian Khadri</p></div></footer>
+<nav class="barre" aria-label="Accès rapide"><a href="tel:+33499069940">Appeler</a><a href="https://www.google.com/maps/dir/?api=1&destination=Half+Wolf+Tattoo+5+Rue+du+Bayle+34000+Montpellier" target="_blank" rel="noopener">Itinéraire</a></nav>
+<script>(function(){
+var H=[[], [], [[630, 1080]], [[630, 1080]], [[630, 1080]], [[630, 1140]], [[630, 1080]]],J=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+function now(){var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value});return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),m:+o.hour*60+ +o.minute}}
+function f(m){var h=Math.floor(m/60),n=m%60;return h+'h'+(n?(n<10?'0':'')+n:'')}
+function up(){var n=now(),t=H[n.d],open=null,next=null;t.forEach(function(r){if(n.m>=r[0]&&n.m<r[1])open=r;else if(n.m<r[0]&&!next)next=r});
+var s=document.getElementById('etat'),d=document.getElementById('etat-detail'),b=document.getElementById('statut');
+if(open){s.textContent="Aujourd'hui : ouvert";d.textContent="Jusqu'à "+f(open[1]);b.className='statut ouvert'}
+else{b.className='statut ferme';s.textContent="Aujourd'hui : fermé"+(t.length?' pour le moment':'');
+if(next)d.textContent='Ouvre à '+f(next[0]);else for(var i=1;i<8;i++){var k=(n.d+i)%7;if(H[k].length){d.textContent='Ouvre '+(i==1?'demain':J[k])+' à '+f(H[k][0][0]);break}}}
+document.querySelectorAll('[data-jour]').forEach(function(r){r.classList.toggle('jour',+r.dataset.jour===n.d)})}
+up();setInterval(up,60000);
+document.querySelectorAll('[role=tablist]').forEach(function(l){var b=[].slice.call(l.querySelectorAll('[role=tab]'));
+function go(x){b.forEach(function(y){var on=y===x;y.setAttribute('aria-selected',on);y.tabIndex=on?0:-1;document.getElementById(y.getAttribute('aria-controls')).hidden=!on})}
+b.forEach(function(x,i){x.addEventListener('click',function(){go(x)});x.addEventListener('keydown',function(e){var k=e.key=='ArrowRight'?1:e.key=='ArrowLeft'?-1:0;if(k){var y=b[(i+k+b.length)%b.length];go(y);y.focus()}})})})
+})();
+
+(function(){var O={s:['traditionnel','japonais','néo-traditionnel','illustratif','fine line','noir et gris','pas encore décidé'],e:['bras','avant-bras','jambe','dos','torse','autre'],t:['petit (moins de 10 cm)','moyen (10 à 20 cm)','grand (plus de 20 cm)']};
+Object.keys(O).forEach(function(k){var b=document.querySelector('[data-n='+k+']');O[k].forEach(function(v,i){var l=document.createElement('label'),n=document.createElement('input'),s=document.createElement('span');n.type='radio';n.name=k;n.value=v;n.checked=!i;s.textContent=v.charAt(0).toUpperCase()+v.slice(1);l.append(n,s);b.append(l)})});
+var f=document.getElementById('f');function r(){var s=f.elements.s.value,e=f.elements.e.value,t=f.elements.t.value.split(' (');document.getElementById('res').textContent='« Bonjour, j\'aimerais un '+t[0]+' tatouage ('+t[1].replace(')','')+')'+(s=='pas encore décidé'?', je n\'ai pas encore choisi le style':', style '+s)+(e=='autre'?'. Je voudrais un conseil pour l\'emplacement':', '+(e=='avant-bras'?'sur l\'avant-bras':e=='jambe'?'sur la jambe':'sur le '+e))+'. »'}f.addEventListener('change',r);r()})();
+</script></body></html>
